@@ -69,7 +69,7 @@ export default function TermsPage() {
               <div>
                 <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-4">5. Service Availability & SLA</h2>
                 <p>
-                  We strive for 99.9% uptime across our production infrastructure. Scheduled maintenance windows will be communicated in advance via our changelog and status pages.
+                  We strive for high availability across our production infrastructure. Scheduled maintenance windows are communicated in advance via email and our changelog.
                 </p>
               </div>
 

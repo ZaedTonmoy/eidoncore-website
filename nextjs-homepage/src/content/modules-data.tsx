@@ -1249,8 +1249,8 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
     ],
     stats: [
       { value: "AES-256", label: "Database Encryption" },
-      { value: "SOC 2", label: "Ready Architecture" },
-      { value: "99.9", suffix: "%", label: "Platform Uptime SLA" },
+      { value: "Isolated", label: "Multi-Tenant Data" },
+      { value: "OAuth 2.1", label: "PKCE AI Auth" },
       { value: "2FA", label: "Hardware & App Auth" },
     ],
     features: [
@@ -1315,8 +1315,8 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       },
       {
         icon: <CheckCircle2 size={20} className="text-indigo-600" />,
-        title: "SOC 2 Ready",
-        description: "Engineered to satisfy stringent enterprise compliance audits.",
+        title: "OAuth 2.1 & PKCE",
+        description: "Scoped token authentication with automatic rotation for AI tools.",
       },
       {
         icon: <Eye size={20} className="text-purple-600" />,
@@ -1325,7 +1325,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       },
       {
         icon: <Globe size={20} className="text-teal-600" />,
-        title: "GDPR Compliant",
+        title: "Privacy-First Controls",
         description: "Built-in data export, deletion, and consent mechanisms.",
       },
     ],

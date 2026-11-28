@@ -24,16 +24,6 @@ const ARTICLES = [
     href: "/blog/what-is-agency-management-software/",
   },
   {
-    title: "How to Set Up Recurring Invoicing for Retainer Clients",
-    tag: "Best Practice",
-    readTime: "5 min read",
-    date: "Feb 2026",
-    isoDate: "2026-02-01",
-    summary:
-      "Retainer billing shouldn't be manual. Learn how to automate monthly credit card charging via Stripe Connect — set it once, and collect funds on autopilot.",
-    href: "/invoicing/",
-  },
-  {
     title: "Why Every Agency Needs a White-Label Client Portal",
     tag: "Strategy",
     readTime: "5 min read",
@@ -42,26 +32,6 @@ const ARTICLES = [
     summary:
       "A branded portal under your own domain isn't a vanity luxury — it centralizes deliverables, approvals, files, tickets, and invoices under your agency brand.",
     href: "/blog/white-label-client-portal-for-agencies/",
-  },
-  {
-    title: "Data Security Best Practices for Digital Agencies",
-    tag: "Security",
-    readTime: "5 min read",
-    date: "Jan 2026",
-    isoDate: "2026-01-12",
-    summary:
-      "Your clients trust you with confidential code, brand assets, and customer lists. Here is how modern agencies enforce 2FA, tenant isolation, and audit logs.",
-    href: "/security/",
-  },
-  {
-    title: "Automating Agency Operations: A Practical Playbook",
-    tag: "Productivity",
-    readTime: "7 min read",
-    date: "Jan 2026",
-    isoDate: "2026-01-05",
-    summary:
-      "Manual task reassignments and overdue invoice chasing drain agency momentum. Discover high-converting trigger-and-action rules that save 10+ hours weekly.",
-    href: "/automations/",
   },
   {
     title: "How Agencies Use MCP AI Workflows to Automate Operations",
@@ -110,7 +80,7 @@ export default function BlogPage() {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Agency Insights & Playbooks — Eidoncore",
-    description: "Actionable strategies, workflow automations, and operational best practices from agency operators who scaled past $1M ARR.",
+    description: "Practical guides on agency operations, white-label client portals, automated onboarding, and AI workflows.",
     itemListElement: ARTICLES.map((post, idx) => ({
       "@type": "ListItem",
       position: idx + 1,
@@ -137,7 +107,7 @@ export default function BlogPage() {
           ]}
           eyebrow="The Agency Playbook"
           title="Agency Insights & Playbooks"
-          description="Actionable strategies, workflow automations, and operational best practices from agency operators who scaled past $1M ARR."
+          description="Practical guides on agency operations, white-label client portals, automated onboarding, and AI workflows."
         />
 
         {/* Blog Post Grid (Platform modules box style & slow reveal) */}
