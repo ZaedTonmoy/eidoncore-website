@@ -66,6 +66,7 @@ const LEADERS = [
   {
     name: "Zaed Bin Abedin Tonmoy",
     role: "Founder & CEO",
+    href: "/about/zaed/",
     bio: "Engineer turned founder with 6+ years in tech. Designed, architected, and built Eidoncore end-to-end — from database schema to pixel-perfect UI. Also founded Creation Wave LLC.",
     image: "/images/team-zaed-modern.webp",
     highlights: ["Product Architecture", "UI / UX Systems", "Growth & Strategy", "Agency Ops"],
@@ -73,6 +74,7 @@ const LEADERS = [
   {
     name: "Md Sakib Shahariar Tanoy",
     role: "CTO & Head of Development",
+    href: "/about/sakib/",
     bio: "Leading Eidoncore's technical architecture and development. Expert in web systems, security protocols, high-concurrency databases, and building resilient infrastructure.",
     image: "/images/team-tanoy-modern.webp",
     highlights: ["Distributed Systems", "Database Security", "Real-time Infrastructure", "API Architecture"],
@@ -244,9 +246,10 @@ export default function AboutPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
               {LEADERS.map((leader) => (
-                <div
+                <Link
                   key={leader.name}
-                  className="group relative bg-white border border-[#E2E8F0] hover:border-slate-300 rounded-3xl p-4 sm:p-5 flex flex-col justify-between shadow-2xs hover:shadow-xl transition-all duration-300 overflow-hidden"
+                  href={leader.href}
+                  className="group relative bg-white border border-[#E2E8F0] hover:border-[#3F72AF]/40 rounded-3xl p-4 sm:p-5 flex flex-col justify-between shadow-2xs hover:shadow-xl transition-all duration-300 overflow-hidden"
                 >
                   <div>
                     {/* Studio Portrait Showcase Container */}
@@ -275,18 +278,24 @@ export default function AboutPage() {
                     </div>
                   </div>
 
-                  {/* Minimal Specialization Pills */}
-                  <div className="mt-6 pt-4 px-1.5 border-t border-slate-100 flex flex-wrap items-center gap-1.5">
-                    {leader.highlights.map((tag) => (
-                      <span
-                        key={tag}
-                        className="text-[11px] font-medium text-slate-600 bg-slate-50/80 px-2.5 py-1 rounded-md border border-slate-200/60 transition-colors group-hover:border-slate-300 whitespace-nowrap"
-                      >
-                        {tag}
-                      </span>
-                    ))}
+                  {/* Minimal Specialization Pills & Profile Link */}
+                  <div className="mt-6 pt-4 px-1.5 border-t border-slate-100 flex flex-col gap-3">
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {leader.highlights.map((tag) => (
+                        <span
+                          key={tag}
+                          className="text-[11px] font-medium text-slate-600 bg-slate-50/80 px-2.5 py-1 rounded-md border border-slate-200/60 transition-colors group-hover:border-slate-300 whitespace-nowrap"
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#3F72AF] group-hover:underline">
+                      <span>View Profile</span>
+                      <ArrowRight size={12} className="group-hover:translate-x-0.5 transition-transform" />
+                    </span>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
           </div>

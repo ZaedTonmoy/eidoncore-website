@@ -198,5 +198,13 @@
   "blog/important-agency-kpis-utilization-margin": {
     "title": "Important Agency KPIs: Utilization & Margin — Eidoncore",
     "description": "Learn the core KPIs every digital agency owner should monitor—including billable utilization, project budget burndown, client health, and on-time delivery."
+  },
+  "about/zaed": {
+    "title": "Zaed Bin Abedin Tonmoy — Founder & CEO, Eidoncore",
+    "description": "Meet Zaed Bin Abedin Tonmoy, Founder & CEO of Eidoncore, Inc. — engineer turned founder leading product architecture, UI/UX systems, and agency operations."
+  },
+  "about/sakib": {
+    "title": "Md Sakib Shahariar Tanoy — CTO & Head of Development, Eidoncore",
+    "description": "Meet Md Sakib Shahariar Tanoy, CTO & Head of Development at Eidoncore, Inc. — leading distributed systems, database security, APIs, and MCP infrastructure."
   }
 }
