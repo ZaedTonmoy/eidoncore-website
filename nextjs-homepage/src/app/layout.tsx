@@ -36,7 +36,11 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   icons: {
-    icon: "/images/favicon-32.png",
+    icon: [
+      { url: "/images/favicon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/images/favicon-16.png", sizes: "16x16", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
     apple: "/images/apple-touch-icon.png",
   },
   robots: {
