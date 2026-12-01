@@ -1414,7 +1414,9 @@ export default function HeroAppWindow() {
 
               {/* AI Copilot Button */}
               <button
+                type="button"
                 ref={copilotToggleRef}
+                aria-label="Toggle AI Copilot"
                 onClick={() => setCopilotOpen(!copilotOpen)}
                 className={`flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold transition-all border shadow-2xs ${
                   copilotOpen
@@ -1438,6 +1440,8 @@ export default function HeroAppWindow() {
               {/* Notification Dropdown Trigger */}
               <div className="relative">
                 <button
+                  type="button"
+                  aria-label="Toggle notifications"
                   onClick={() => {
                     setNotificationOpen(!notificationOpen);
                     setProfileOpen(false);
@@ -1810,9 +1814,9 @@ export default function HeroAppWindow() {
                 {/* Row 3: Cockpit Heading & Clocks */}
                 <div className="pt-2.5 sm:pt-3 pb-3 sm:pb-4 flex flex-col lg:flex-row lg:items-center justify-between gap-3 sm:gap-4">
                   <div>
-                    <h3 className="text-lg sm:text-2xl font-bold tracking-tight text-white leading-tight">
+                    <div className="text-lg sm:text-2xl font-bold tracking-tight text-white leading-tight">
                       Mission Control
-                    </h3>
+                    </div>
                     <p className="mt-1 text-[10.5px] sm:text-[11px] text-[#94A3B8] max-w-xl leading-normal">
                       <strong className="text-white font-semibold">Good Morning, Julian.</strong> Revenue, delivery and priorities at a glance.
                     </p>
