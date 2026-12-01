@@ -25,7 +25,23 @@ export function getOrganizationSchema() {
     image: `${BASE_URL}/images/og-image.webp`,
     description:
       "All-in-one AI-native agency management platform connecting white-label client portals, project delivery, billing, CRM, and autonomous workflows.",
+    email: "hello@eidoncore.com",
     foundingDate: "2024",
+    founder: {
+      "@type": "Person",
+      name: "Zaed Bin Abedin Tonmoy",
+      jobTitle: "Founder & CEO",
+      url: `${BASE_URL}/about/zaed/`,
+    },
+    knowsAbout: [
+      "Agency Management Software",
+      "White-Label Client Portals",
+      "Project Management",
+      "CRM",
+      "Invoicing & Billing",
+      "Model Context Protocol (MCP)",
+      "AI Agency Workflows",
+    ],
     // Hidden until official social accounts are created:
     // sameAs: [
     //   "https://twitter.com/eidoncore",
@@ -295,6 +311,46 @@ export function getBlogPostingSchema(article: {
       "@type": "Organization",
       name: article.author || "Eidoncore Editorial Team",
       url: BASE_URL,
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": articleUrl,
+    },
+    image: `${BASE_URL}/images/og-image.webp`,
+  };
+}
+
+export function getArticleSchema(article: {
+  title: string;
+  description: string;
+  path: string;
+  datePublished?: string;
+  dateModified?: string;
+  type?: string | string[];
+}) {
+  const normalizedPath = article.path.startsWith("/") ? article.path : `/${article.path}`;
+  const articleUrl = article.path.startsWith("http")
+    ? article.path
+    : `${BASE_URL}${normalizedPath}`;
+  const published = article.datePublished || "2026-03-01";
+  const modified = article.dateModified || published;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": article.type || "Article",
+    headline: article.title,
+    description: article.description,
+    url: articleUrl,
+    datePublished: published,
+    dateModified: modified,
+    publisher: {
+      "@id": `${BASE_URL}/#organization`,
+    },
+    author: {
+      "@type": "Organization",
+      "@id": `${BASE_URL}/#organization`,
+      name: "Eidoncore",
+      url: `${BASE_URL}/`,
     },
     mainEntityOfPage: {
       "@type": "WebPage",

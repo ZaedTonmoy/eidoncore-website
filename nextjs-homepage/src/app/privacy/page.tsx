@@ -6,11 +6,23 @@ import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
+import JsonLd from "@/components/JsonLd";
+import { getArticleSchema } from "@/lib/schema";
 import { Shield, Lock, Eye, CheckCircle2 } from "lucide-react";
 
 export default function PrivacyPage() {
   return (
     <div className="min-h-screen bg-white text-[#0B0B0F] flex flex-col antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F]">
+      <JsonLd
+        schema={getArticleSchema({
+          title: "Privacy Policy — Eidoncore",
+          description:
+            "Last updated: March 1, 2026. At Eidoncore, your privacy matters. We maintain strict tenant isolation, zero third-party tracking, and GDPR-compliant data standards.",
+          path: "/privacy/",
+          datePublished: "2026-03-01",
+          dateModified: "2026-03-01",
+        })}
+      />
       <Navbar />
 
       <main id="main-content" className="flex-1">

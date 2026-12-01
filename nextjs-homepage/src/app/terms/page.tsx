@@ -6,11 +6,23 @@ import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
+import JsonLd from "@/components/JsonLd";
+import { getArticleSchema } from "@/lib/schema";
 import { FileCheck, Shield, AlertCircle } from "lucide-react";
 
 export default function TermsPage() {
   return (
     <div className="min-h-screen bg-white text-[#0B0B0F] flex flex-col antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F]">
+      <JsonLd
+        schema={getArticleSchema({
+          title: "Terms of Service — Eidoncore",
+          description:
+            "Last updated: March 1, 2026. Please read these terms carefully before accessing or using Eidoncore's agency management platform and API services.",
+          path: "/terms/",
+          datePublished: "2026-03-01",
+          dateModified: "2026-03-01",
+        })}
+      />
       <Navbar />
 
       <main id="main-content" className="flex-1">
