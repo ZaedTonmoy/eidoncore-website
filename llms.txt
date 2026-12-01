@@ -68,6 +68,12 @@ Eidoncore eliminates agency tool fragmentation by combining client portals, proj
 - [Automated Agency Onboarding Workflows](https://eidoncore.com/blog/automated-agency-onboarding-workflows/): Blueprint for automating proposals, intake forms, project spinup, and kickoff invoices.
 - [Important Agency KPIs: Utilization & Margin](https://eidoncore.com/blog/important-agency-kpis-utilization-margin/): How agency owners track billable utilization, budget burndowns, and on-time delivery.
 
+## Leadership & Company
+
+- [About Eidoncore](https://eidoncore.com/about/): Built by agency operators to unify fragmented client delivery, billing, and AI workflows under Eidoncore, Inc.
+- [Zaed Bin Abedin Tonmoy](https://eidoncore.com/about/zaed/): Founder & CEO of Eidoncore, Inc.
+- [Md Sakib Shahariar Tanoy](https://eidoncore.com/about/sakib/): CTO & Head of Development at Eidoncore, Inc.
+
 ## Full Context Document
 
 - [Full LLM Context Sheet](https://eidoncore.com/llms-full.txt): Comprehensive technical specifications, entity schemas, and operational parameters for deep AI reasoning.
