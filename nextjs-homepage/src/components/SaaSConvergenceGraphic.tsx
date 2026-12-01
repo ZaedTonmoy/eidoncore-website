@@ -227,8 +227,9 @@ export default function SaaSConvergenceGraphic() {
             <Image
               src="/images/logo.png"
               alt="Eidoncore Logo Mark"
-              fill
-              className="object-contain"
+              width={56}
+              height={56}
+              className="w-full h-full object-contain"
               priority
             />
           </div>

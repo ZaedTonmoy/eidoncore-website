@@ -106,9 +106,9 @@ export default function TrustBento() {
                   {card.icon}
                 </div>
                 <div>
-                  <h3 className="text-sm sm:text-base font-bold text-[#0F172A] group-hover:text-[#3F72AF] transition-colors">
+                  <h2 className="text-sm sm:text-base font-bold text-[#0F172A] group-hover:text-[#3F72AF] transition-colors">
                     {card.title}
-                  </h3>
+                  </h2>
                   <p className="mt-1 text-xs text-[#64748B] leading-relaxed">
                     {card.desc}
                   </p>
