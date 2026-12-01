@@ -182,7 +182,7 @@ function TestimonialsContent() {
                 <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow-sm relative shrink-0">
                   <Image
                     src={active.avatar}
-                    alt=""
+                    alt={active.name}
                     width={48}
                     height={48}
                     className="object-cover w-full h-full"
@@ -225,7 +225,7 @@ function TestimonialsContent() {
             >
               <Image
                 src={t.avatar}
-                alt=""
+                alt={t.name}
                 width={44}
                 height={44}
                 className="object-cover w-full h-full"

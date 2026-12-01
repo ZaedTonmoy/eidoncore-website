@@ -1335,7 +1335,7 @@ export default function HeroAppWindow() {
             <div className="flex items-center gap-2">
               <img
                 src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
-                alt=""
+                alt="Julian Vance"
                 className="w-6 h-6 rounded-full object-cover shrink-0 border border-slate-200 shadow-2xs"
               />
               <div className="leading-tight">
@@ -1625,7 +1625,7 @@ export default function HeroAppWindow() {
                 >
                   <img
                     src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
-                    alt=""
+                    alt="Julian Vance"
                     className="w-6 h-6 rounded-full object-cover shrink-0 ring-1 ring-slate-200"
                   />
                   <span className="text-xs font-semibold text-[#0F172A] hidden sm:inline">Julian Vance</span>
@@ -1644,7 +1644,7 @@ export default function HeroAppWindow() {
                       <div className="p-3.5 rounded-xl border border-slate-100 bg-[#FAFAFA] flex items-center gap-3 mb-1">
                         <img
                           src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
-                          alt=""
+                          alt="Julian Vance"
                           className="w-12 h-12 rounded-full object-cover ring-2 ring-indigo-200/60 shadow-xs shrink-0"
                         />
                         <div className="flex-1 min-w-0">
