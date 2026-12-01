@@ -27,7 +27,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Eidoncore — AI-Powered Agency Management Platform",
+  title: "Eidoncore | AI-Powered Agency Management Platform",
   description:
     "The all-in-one system for client portals, projects, billing, CRM, and autonomous AI workflows — beautifully unified in a single platform.",
   metadataBase: new URL("https://eidoncore.com"),
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Eidoncore — AI-Powered Agency Management Platform",
+    title: "Eidoncore | AI-Powered Agency Management Platform",
     description:
       "The all-in-one system for client portals, projects, billing, CRM, and autonomous AI workflows — beautifully unified in a single platform.",
     url: "https://eidoncore.com",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Eidoncore — AI-Powered Agency Management Platform",
+    title: "Eidoncore | AI-Powered Agency Management Platform",
     description:
       "The all-in-one system for client portals, projects, billing, CRM, and autonomous AI workflows — beautifully unified in a single platform.",
     images: ["https://eidoncore.com/images/og-image.webp"],

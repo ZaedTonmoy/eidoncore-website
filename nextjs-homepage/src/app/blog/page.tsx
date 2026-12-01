@@ -79,7 +79,7 @@ export default function BlogPage() {
   const blogListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Agency Insights & Playbooks — Eidoncore",
+    name: "Agency Insights & Playbooks | Eidoncore",
     description: "Practical guides on agency operations, white-label client portals, automated onboarding, and AI workflows.",
     itemListElement: ARTICLES.map((post, idx) => ({
       "@type": "ListItem",
