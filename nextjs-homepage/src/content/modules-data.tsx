@@ -80,7 +80,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
           "Instant client onboarding workflows",
           "Cross-module intelligence and search",
         ],
-        image: "/images/02-dashboard-command-palette-modal.png",
+        image: "/images/02-dashboard-command-palette-modal.webp",
       },
       {
         idx: "03",
@@ -880,7 +880,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
           "Cross-module triggers spanning CRM, tasks, and billing",
           "Real-time execution log and error monitoring",
         ],
-        image: "/images/02-dashboard-command-palette-modal.png",
+        image: "/images/02-dashboard-command-palette-modal.webp",
       },
       {
         idx: "02",
@@ -1294,7 +1294,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
           "GDPR & CCPA compliance tools (Right to be Forgotten)",
           "OAuth 2.1 PKCE security for all API and MCP tokens",
         ],
-        image: "/images/02-dashboard-command-palette-modal.png",
+        image: "/images/02-dashboard-command-palette-modal.webp",
       },
     ],
     bentoCards: [
@@ -1931,7 +1931,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
           "Customer portal integration for updating credit cards on file",
           "Full multi-currency support covering 135+ international currencies",
         ],
-        image: "/images/02-dashboard-command-palette-modal.png",
+        image: "/images/02-dashboard-command-palette-modal.webp",
       },
       {
         idx: "02",
@@ -2040,7 +2040,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
           "Internal team notes invisible to clients",
           "Canned response templates for frequent client questions",
         ],
-        image: "/images/28-tickets-support-inbox-active-queue-1.png",
+        image: "/images/28-tickets-support-inbox-active-queue-1.webp",
       },
       {
         idx: "03",

@@ -84,7 +84,7 @@ const TOUR_STEPS = [
     title: "5. Automate Repetitive Work",
     desc: "Trigger actions when milestones are reached, invoices are paid, or tasks are assigned. Zero code or Zapier subscription needed.",
     icon: <Zap size={20} className="text-purple-600" />,
-    image: "/images/02-dashboard-command-palette-modal.png",
+    image: "/images/02-dashboard-command-palette-modal.webp",
     points: [
       "Visual Trigger → Condition → Action rule builder",
       "Automated Slack alerts for team milestones",
