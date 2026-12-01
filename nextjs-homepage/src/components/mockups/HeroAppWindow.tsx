@@ -1371,7 +1371,7 @@ export default function HeroAppWindow() {
                 {currentView === "messages" && <MessageSquare size={13} />}
                 {(currentView === "invoices" || currentView === "invoice-detail") && <Receipt size={13} />}
               </div>
-              <h2 className="hidden sm:block text-sm font-bold text-[#0F172A] tracking-tight capitalize truncate">
+              <div className="hidden sm:block text-sm font-bold text-[#0F172A] tracking-tight capitalize truncate">
                 {currentView === "dashboard"
                   ? "Dashboard"
                   : currentView === "offerings-services" || currentView === "offerings-products"
@@ -1385,7 +1385,7 @@ export default function HeroAppWindow() {
                   : currentView === "invoice-detail"
                   ? `Invoice #${selectedInvoiceId}`
                   : currentView}
-              </h2>
+              </div>
             </div>
 
             {/* Center Search Bar */}
@@ -1470,7 +1470,7 @@ export default function HeroAppWindow() {
                       {/* Header */}
                       <div className="px-4 pt-3.5 pb-2.5 flex items-center justify-between">
                         <div className="flex items-center gap-2">
-                          <h3 className="font-bold text-sm text-[#0F172A]">Notifications</h3>
+                          <div className="font-bold text-sm text-[#0F172A]">Notifications</div>
                           {unreadNotificationCount > 0 && (
                             <span className="w-5 h-5 rounded-full bg-indigo-50 text-indigo-600 text-[11px] font-bold flex items-center justify-center">
                               {unreadNotificationCount}
@@ -1581,9 +1581,9 @@ export default function HeroAppWindow() {
 
                               {/* Content */}
                               <div className="flex-1 min-w-0">
-                                <h4 className="text-xs font-bold text-[#0F172A] leading-snug group-hover:text-blue-600 transition-colors">
+                                <div className="text-xs font-bold text-[#0F172A] leading-snug group-hover:text-blue-600 transition-colors">
                                   {n.title}
-                                </h4>
+                                </div>
                                 <p className="text-[11px] text-slate-500 leading-snug mt-1">
                                   {n.description}
                                 </p>
@@ -1652,7 +1652,7 @@ export default function HeroAppWindow() {
                           className="w-12 h-12 rounded-full object-cover ring-2 ring-indigo-200/60 shadow-xs shrink-0"
                         />
                         <div className="flex-1 min-w-0">
-                          <h4 className="font-bold text-sm text-[#0F172A] leading-tight truncate">Julian Vance</h4>
+                          <div className="font-bold text-sm text-[#0F172A] leading-tight truncate">Julian Vance</div>
                           <p className="text-xs text-slate-500 leading-tight mt-0.5 truncate">julian@aetheris.design</p>
                           <span className="inline-block mt-1.5 px-2.5 py-0.5 rounded-full text-[10.5px] font-semibold bg-indigo-50 text-indigo-600 border border-indigo-100">
                             Agency Owner
@@ -2162,9 +2162,9 @@ export default function HeroAppWindow() {
                   <span className="px-1.5 py-0.5 bg-[#0F172A] text-white font-mono text-[9px] rounded font-bold uppercase tracking-wider">
                     FIN
                   </span>
-                  <h3 className="text-sm font-bold text-[#0F172A] tracking-tight">
+                  <div className="text-sm font-bold text-[#0F172A] tracking-tight">
                     Finance
-                  </h3>
+                  </div>
                   <span className="text-xs text-[#64748B]">
                     This Month · Oct 1 – 31, 2026
                   </span>
@@ -2184,7 +2184,7 @@ export default function HeroAppWindow() {
                             PFD 1
                           </span>
                           <div>
-                            <h4 className="text-xs font-bold text-[#0F172A]">Total revenue</h4>
+                            <div className="text-xs font-bold text-[#0F172A]">Total revenue</div>
                             <span className="text-[10px] text-[#64748B]">All recognized revenue channels</span>
                           </div>
                         </div>
@@ -2506,7 +2506,7 @@ export default function HeroAppWindow() {
                             PFD 2
                           </span>
                           <div>
-                            <h4 className="text-xs font-bold text-[#0F172A]">Monthly recurring revenue</h4>
+                            <div className="text-xs font-bold text-[#0F172A]">Monthly recurring revenue</div>
                             <span className="text-[10px] text-[#64748B]">Normalized monthly revenue</span>
                           </div>
                         </div>
@@ -2707,7 +2707,7 @@ export default function HeroAppWindow() {
                             FIN 3
                           </span>
                           <div>
-                            <h4 className="text-xs font-bold text-[#0F172A]">Receivables</h4>
+                            <div className="text-xs font-bold text-[#0F172A]">Receivables</div>
                             <span className="text-[10px] text-[#64748B]">Current balances, grouped by due date</span>
                           </div>
                         </div>
@@ -2812,7 +2812,7 @@ export default function HeroAppWindow() {
                             FIN 4
                           </span>
                           <div>
-                            <h4 className="text-xs font-bold text-[#0F172A]">Cash flow</h4>
+                            <div className="text-xs font-bold text-[#0F172A]">Cash flow</div>
                             <span className="text-[10px] text-[#64748B]">Invoiced vs collected · last 6 months</span>
                           </div>
                         </div>
@@ -2901,9 +2901,9 @@ export default function HeroAppWindow() {
                   <span className="px-1.5 py-0.5 bg-[#0F172A] text-white font-mono text-[9px] rounded font-bold uppercase">
                     SYS
                   </span>
-                  <h3 className="text-sm font-bold text-[#0F172A] tracking-tight">
+                  <div className="text-sm font-bold text-[#0F172A] tracking-tight">
                     Cautions & instruments
-                  </h3>
+                  </div>
                   <span className="text-xs text-[#64748B]">
                     Live alerts and calibrated business ratios
                   </span>
@@ -2919,7 +2919,7 @@ export default function HeroAppWindow() {
                           <span className="px-1.5 py-0.5 bg-slate-100 text-slate-600 font-mono text-[9px] rounded font-bold uppercase">
                             CAUT
                           </span>
-                          <h4 className="text-xs font-bold text-[#0F172A]">Master caution</h4>
+                          <div className="text-xs font-bold text-[#0F172A]">Master caution</div>
                           <span className="text-[10px] font-mono font-bold px-1.5 py-0.2 rounded-full bg-blue-50 text-blue-600 border border-blue-200">
                             4
                           </span>
@@ -3042,7 +3042,7 @@ export default function HeroAppWindow() {
                             INST
                           </span>
                           <div>
-                            <h4 className="text-xs font-bold text-[#0F172A]">Business instruments</h4>
+                            <div className="text-xs font-bold text-[#0F172A]">Business instruments</div>
                             <span className="text-[10px] text-[#64748B]">
                               Calibrated 0–100 ratios from real counts — never targets or forecasts
                             </span>
@@ -3226,9 +3226,9 @@ export default function HeroAppWindow() {
                   <span className="px-1.5 py-0.5 bg-[#0F172A] text-white font-mono text-[9px] rounded font-bold uppercase">
                     DLV
                   </span>
-                  <h3 className="text-sm font-bold text-[#0F172A] tracking-tight">
+                  <div className="text-sm font-bold text-[#0F172A] tracking-tight">
                     Delivery telemetry
-                  </h3>
+                  </div>
                   <span className="text-xs text-[#64748B]">
                     Schedule, status and follow-up
                   </span>
@@ -3245,7 +3245,7 @@ export default function HeroAppWindow() {
                             DLV 1
                           </span>
                           <div>
-                            <h4 className="text-xs font-bold text-[#0F172A]">Flight plan</h4>
+                            <div className="text-xs font-bold text-[#0F172A]">Flight plan</div>
                             <span className="text-[10px] text-[#64748B]">Active projects by schedule · bar fill = completed tasks</span>
                           </div>
                         </div>
@@ -3438,7 +3438,7 @@ export default function HeroAppWindow() {
                             DLV 2
                           </span>
                           <div>
-                            <h4 className="text-xs font-bold text-[#0F172A]">Work in motion</h4>
+                            <div className="text-xs font-bold text-[#0F172A]">Work in motion</div>
                             <span className="text-[10px] text-[#64748B]">To do, in progress and in review</span>
                           </div>
                         </div>
@@ -3565,9 +3565,9 @@ export default function HeroAppWindow() {
                   <span className="px-1.5 py-0.5 bg-[#0F172A] text-white font-mono text-[9px] rounded font-bold uppercase">
                     CRW
                   </span>
-                  <h3 className="text-sm font-bold text-[#0F172A] tracking-tight">
+                  <div className="text-sm font-bold text-[#0F172A] tracking-tight">
                     Crew & throughput
-                  </h3>
+                  </div>
                   <span className="text-xs text-[#64748B]">
                     Last 14 days · Sep 25 – Oct 8
                   </span>
@@ -3584,7 +3584,7 @@ export default function HeroAppWindow() {
                             CRW 1
                           </span>
                           <div>
-                            <h4 className="text-xs font-bold text-[#0F172A]">Crew load</h4>
+                            <div className="text-xs font-bold text-[#0F172A]">Crew load</div>
                             <span className="text-[10px] text-[#64748B]">Hours logged per person · last 14 days</span>
                           </div>
                         </div>
@@ -3753,7 +3753,7 @@ export default function HeroAppWindow() {
                             CRW 2
                           </span>
                           <div>
-                            <h4 className="text-xs font-bold text-[#0F172A]">Throughput</h4>
+                            <div className="text-xs font-bold text-[#0F172A]">Throughput</div>
                             <span className="text-[10px] text-[#64748B]">Tasks created vs completed · last 14 days</span>
                           </div>
                         </div>
@@ -3840,9 +3840,9 @@ export default function HeroAppWindow() {
                   <span className="px-1.5 py-0.5 bg-[#0F172A] text-white font-mono text-[9px] rounded font-bold uppercase">
                     COM
                   </span>
-                  <h3 className="text-sm font-bold text-[#0F172A] tracking-tight">
+                  <div className="text-sm font-bold text-[#0F172A] tracking-tight">
                     Clients & support
-                  </h3>
+                  </div>
                   <span className="text-xs text-[#64748B]">
                     Tickets, proposals and relationship health
                   </span>
@@ -3859,7 +3859,7 @@ export default function HeroAppWindow() {
                             COM 1
                           </span>
                           <div>
-                            <h4 className="text-xs font-bold text-[#0F172A]">Support comms</h4>
+                            <div className="text-xs font-bold text-[#0F172A]">Support comms</div>
                             <span className="text-[10px] text-[#64748B]">Ticket traffic · last 14 days</span>
                           </div>
                         </div>
@@ -3927,7 +3927,7 @@ export default function HeroAppWindow() {
                             COM 2
                           </span>
                           <div>
-                            <h4 className="text-xs font-bold text-[#0F172A]">Client pipeline</h4>
+                            <div className="text-xs font-bold text-[#0F172A]">Client pipeline</div>
                             <span className="text-[10px] text-[#64748B]">Proposals awaiting decision, CRM stages and relationship health</span>
                           </div>
                         </div>
@@ -5438,9 +5438,9 @@ export default function HeroAppWindow() {
                               </div>
                               <div className="min-w-0 flex-1">
                                 <span className="text-[10px] text-[#64748B] block truncate leading-tight">{proj.client}</span>
-                                <h4 className="text-[11.5px] font-semibold text-[#0F172A] leading-snug line-clamp-2 mt-0.5">
+                                <div className="text-[11.5px] font-semibold text-[#0F172A] leading-snug line-clamp-2 mt-0.5">
                                   {proj.title}
-                                </h4>
+                                </div>
                               </div>
                             </div>
 
@@ -5715,9 +5715,9 @@ export default function HeroAppWindow() {
                                   </div>
 
                                   {/* Title */}
-                                  <h4 className="font-semibold text-xs text-[#0F172A] leading-snug line-clamp-2">
+                                  <div className="font-semibold text-xs text-[#0F172A] leading-snug line-clamp-2">
                                     {proj.title}
-                                  </h4>
+                                  </div>
 
                                   {/* Health & Tasks */}
                                   <div className="flex items-center justify-between text-[9px]">
@@ -6690,9 +6690,9 @@ export default function HeroAppWindow() {
                       className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5 cursor-pointer"
                     >
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#F59E0B] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Arcturus Robotics: Brand style guide and typography tokens
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#F0EFFE] text-[#4338CA] rounded-lg text-[11px] font-medium">brand</span>
@@ -6746,9 +6746,9 @@ export default function HeroAppWindow() {
                     >
                       {/* Left Accent Inset Stripe */}
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#E05252] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Driver hours of service (HOS) ELD remaining clock...
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#EAFBF3] text-[#0D7A4D] rounded-lg text-[11px] font-medium">eld</span>
@@ -6801,9 +6801,9 @@ export default function HeroAppWindow() {
                       className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5 cursor-pointer"
                     >
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#F59E0B] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Prescription PDF download formatting on mobile Safari
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#F0EFFE] text-[#4338CA] rounded-lg text-[11px] font-medium">mobile</span>
@@ -6855,9 +6855,9 @@ export default function HeroAppWindow() {
                       className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5 cursor-pointer"
                     >
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#F59E0B] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Dispute & chargeback upload documentation portal
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#F0EFFE] text-[#4338CA] rounded-lg text-[11px] font-medium">disputes</span>
@@ -6932,9 +6932,9 @@ export default function HeroAppWindow() {
                       className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5 cursor-pointer"
                     >
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#E05252] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Update WebRTC audio level visualizer with high-contrast...
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#FEF7E6] text-[#8C6B1F] rounded-lg text-[11px] font-medium">webrtc</span>
@@ -6987,9 +6987,9 @@ export default function HeroAppWindow() {
                       className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5 cursor-pointer"
                     >
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#F59E0B] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Driver dispatch web app: offline map tiles caching with...
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#EAFBF3] text-[#0D7A4D] rounded-lg text-[11px] font-medium">pwa</span>
@@ -7047,9 +7047,9 @@ export default function HeroAppWindow() {
                       className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5 cursor-pointer"
                     >
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#E05252] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Kroma Mobile SDK: Stripe merchant authentication flow
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#F0EFFE] text-[#4338CA] rounded-lg text-[11px] font-medium">mobile</span>
@@ -7124,9 +7124,9 @@ export default function HeroAppWindow() {
                       className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5 cursor-pointer"
                     >
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#E05252] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         HIPAA compliance audit trail viewer for clinic administrators
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#FEECEC] text-[#991B1B] rounded-lg text-[11px] font-medium">hipaa</span>
@@ -7179,9 +7179,9 @@ export default function HeroAppWindow() {
                       className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5 cursor-pointer"
                     >
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#E05252] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Automated geofence exit push notification latency audit
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#E0F2FE] text-[#0369A1] rounded-lg text-[11px] font-medium">geofence</span>
@@ -7234,9 +7234,9 @@ export default function HeroAppWindow() {
                       className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5 cursor-pointer"
                     >
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#E05252] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Robot emergency stop (E-STOP) physical button telemetry integration
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-slate-100 text-slate-700 rounded-lg text-[11px] font-medium">hardware</span>
@@ -7311,9 +7311,9 @@ export default function HeroAppWindow() {
                       className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5 cursor-pointer"
                     >
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#10B981] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Merchant checkout dark theme component library export
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#E0F2FE] text-[#0369A1] rounded-lg text-[11px] font-medium">dark-mode</span>
@@ -7370,9 +7370,9 @@ export default function HeroAppWindow() {
                       className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5 cursor-pointer"
                     >
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#10B981] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Merchant checkout dark theme component library export
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#E0F2FE] text-[#0369A1] rounded-lg text-[11px] font-medium">dark-mode</span>
@@ -7412,9 +7412,9 @@ export default function HeroAppWindow() {
                     {/* Card 2: High-contrast night mode color palette */}
                     <div className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5">
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#10B981] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         High-contrast night mode color palette for truck in-cabin...
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#E0F2FE] text-[#0369A1] rounded-lg text-[11px] font-medium">night-mode</span>
@@ -7449,9 +7449,9 @@ export default function HeroAppWindow() {
                     {/* Card 3: Design token audit: verify typography hierarchy */}
                     <div className="p-3.5 pl-4 bg-white border border-[#E2E8F0] rounded-2xl shadow-xs hover:shadow-sm transition-shadow relative overflow-hidden flex flex-col gap-2.5">
                       <div className="absolute left-0 top-3.5 bottom-3.5 w-1 bg-[#10B981] rounded-r-md" />
-                      <h4 className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                      <div className="font-bold text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                         Design token audit: verify cross-platform typography hierarchy
-                      </h4>
+                      </div>
                       {/* Tags */}
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="px-2.5 py-0.5 bg-[#F0EFFE] text-[#4338CA] rounded-lg text-[11px] font-medium">tokens</span>
@@ -7596,9 +7596,9 @@ export default function HeroAppWindow() {
                               className="w-9 h-9 rounded-full object-cover shrink-0 border border-slate-100"
                             />
                             <div>
-                              <h4 className="font-bold text-[13px] text-[#0F172A] leading-tight">
+                              <div className="font-bold text-[13px] text-[#0F172A] leading-tight">
                                 {teammate.name}
-                              </h4>
+                              </div>
                               <span className="text-[11px] text-[#64748B]">
                                 {teammate.active} active · {teammate.overdue} overdue
                               </span>
@@ -7880,9 +7880,9 @@ export default function HeroAppWindow() {
                           >
                             {service.type}
                           </span>
-                          <h3 className="font-bold text-[13.5px] text-[#0F172A] mt-2 mb-1 line-clamp-1 group-hover:text-blue-600 transition-colors">
+                          <div className="font-bold text-[13.5px] text-[#0F172A] mt-2 mb-1 line-clamp-1 group-hover:text-blue-600 transition-colors">
                             {service.title}
-                          </h3>
+                          </div>
                           <p
                             className={`text-xs text-[#64748B] leading-relaxed line-clamp-2 min-h-[34px] ${
                               service.isItalicDesc ? "italic text-slate-400" : ""
@@ -8207,9 +8207,9 @@ export default function HeroAppWindow() {
                           >
                             {prod.type}
                           </span>
-                          <h3 className="font-bold text-[13.5px] text-[#0F172A] mt-2 mb-1 line-clamp-1 group-hover:text-blue-600 transition-colors">
+                          <div className="font-bold text-[13.5px] text-[#0F172A] mt-2 mb-1 line-clamp-1 group-hover:text-blue-600 transition-colors">
                             {prod.title}
-                          </h3>
+                          </div>
                           <p className="text-xs text-[#64748B] leading-relaxed line-clamp-2 min-h-[34px]">
                             {prod.description}
                           </p>
@@ -8352,9 +8352,9 @@ export default function HeroAppWindow() {
                     <span className="text-[10px] font-mono uppercase text-[#94A3B8] font-semibold tracking-wider">
                       THE PEOPLE BEHIND THE WORK
                     </span>
-                    <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mt-0.5 tracking-tight">
+                    <div className="text-xl sm:text-2xl font-bold text-[#0F172A] mt-0.5 tracking-tight">
                       Great work starts with your team.
-                    </h2>
+                    </div>
                     <p className="text-xs text-[#64748B] mt-1">
                       Find the right person, make room for focused work, and keep everyone moving together.
                     </p>
@@ -8453,7 +8453,7 @@ export default function HeroAppWindow() {
                     {/* Subtitle & Grid/List Toggle */}
                     <div className="flex items-center justify-between">
                       <div>
-                        <h3 className="font-bold text-xs text-[#0F172A]">Your people</h3>
+                        <div className="font-bold text-xs text-[#0F172A]">Your people</div>
                         <p className="text-[11px] text-[#94A3B8]">A little more connected. A lot more in sync.</p>
                       </div>
 
@@ -8545,9 +8545,9 @@ export default function HeroAppWindow() {
                             {/* Name & Role */}
                             <div className="mt-2.5">
                               <div className="flex items-center gap-1.5">
-                                <h4 className="font-bold text-[13px] text-[#0F172A] group-hover:text-indigo-600 transition-colors">
+                                <div className="font-bold text-[13px] text-[#0F172A] group-hover:text-indigo-600 transition-colors">
                                   {member.name}
-                                </h4>
+                                </div>
                                 {member.isYou && (
                                   <span className="px-1.5 py-0.2 rounded bg-[#EEF2FF] text-[#4F46E5] text-[10px] font-semibold">
                                     You
@@ -8592,9 +8592,9 @@ export default function HeroAppWindow() {
                           TEAM COPILOT
                         </span>
                       </div>
-                      <h4 className="font-bold text-xs text-[#0F172A] mt-1.5">
+                      <div className="font-bold text-xs text-[#0F172A] mt-1.5">
                         A little help, a better handoff.
-                      </h4>
+                      </div>
                       <p className="text-[11.5px] text-[#64748B] mt-1 leading-relaxed">
                         Use your team&apos;s available context to plan onboarding, clarify responsibilities, and prepare handoffs.
                       </p>
@@ -8977,9 +8977,9 @@ export default function HeroAppWindow() {
                                     </div>
 
                                     {/* Line 2: Ticket Title */}
-                                    <h4 className="font-bold text-xs sm:text-[13px] text-[#0F172A] leading-snug line-clamp-2">
+                                    <div className="font-bold text-xs sm:text-[13px] text-[#0F172A] leading-snug line-clamp-2">
                                       {tkt.title}
-                                    </h4>
+                                    </div>
 
                                     {/* Line 3: Type Tag & Organization */}
                                     <div className="flex items-center gap-2 flex-wrap text-xs">
@@ -9434,7 +9434,7 @@ export default function HeroAppWindow() {
                 <div className="w-[260px] sm:w-[280px] border-r border-[#E2E8F0] flex flex-col shrink-0 bg-white select-none">
                   {/* Sidebar Header */}
                   <div className="p-3.5 border-b border-[#F1F5F9] flex items-center justify-between">
-                    <h3 className="font-bold text-sm text-[#0F172A]">Messages</h3>
+                    <div className="font-bold text-sm text-[#0F172A]">Messages</div>
                     <button className="text-[#64748B] hover:text-[#0F172A] p-1 rounded hover:bg-slate-50 transition-colors">
                       <Edit3 size={15} />
                     </button>
@@ -9605,9 +9605,9 @@ export default function HeroAppWindow() {
                         </div>
                       )}
                       <div className="min-w-0">
-                        <h4 className="font-bold text-xs sm:text-sm text-[#0F172A] truncate">
+                        <div className="font-bold text-xs sm:text-sm text-[#0F172A] truncate">
                           {currentChannel.fullTitle}
-                        </h4>
+                        </div>
                         <span className="text-[11px] text-[#64748B] block truncate">
                           {currentChannel.subtitle}
                         </span>
@@ -10081,9 +10081,9 @@ export default function HeroAppWindow() {
                         <Bell size={16} />
                       </div>
                       <div>
-                        <h4 className="text-xs font-semibold text-[#1E3A8A]">
+                        <div className="text-xs font-semibold text-[#1E3A8A]">
                           Turn on automatic reminders?
-                        </h4>
+                        </div>
                         <p className="text-[11px] text-[#3B82F6] mt-0.5">
                           Automatic reminders get you paid sooner. Preview who would be emailed in the next 7 days.
                         </p>
@@ -10378,7 +10378,7 @@ export default function HeroAppWindow() {
 
                       {/* Line Items Table */}
                       <div className="flex flex-col gap-3">
-                        <h3 className="text-sm font-bold text-[#0F172A]">Line Items</h3>
+                        <div className="text-sm font-bold text-[#0F172A]">Line Items</div>
                         <div className="border border-[#E2E8F0] rounded-lg overflow-hidden">
                           <table className="w-full text-left border-collapse text-xs">
                             <thead>
@@ -10459,7 +10459,7 @@ export default function HeroAppWindow() {
                     {/* Widget 1: Payments (0) */}
                     <div className="bg-white rounded-xl border border-[#E2E8F0] shadow-2xs p-4 flex flex-col gap-3">
                       <div className="flex items-center justify-between">
-                        <h3 className="text-xs font-bold text-[#0F172A]">Payments (0)</h3>
+                        <div className="text-xs font-bold text-[#0F172A]">Payments (0)</div>
                         <button className="text-xs font-medium text-[#0F172A] bg-white border border-[#E2E8F0] hover:bg-slate-50 px-2.5 py-1 rounded-md shadow-2xs transition-colors">
                           + Record Payment
                         </button>
@@ -10479,7 +10479,7 @@ export default function HeroAppWindow() {
                           <div className="w-6 h-6 rounded-md bg-slate-100 flex items-center justify-center text-slate-600">
                             <Bell size={13} />
                           </div>
-                          <h3 className="text-xs font-bold text-[#0F172A]">Reminders</h3>
+                          <div className="text-xs font-bold text-[#0F172A]">Reminders</div>
                           <span className="bg-slate-100 text-slate-600 text-[10px] px-1.5 py-0.5 rounded font-medium">
                             Standard
                           </span>
@@ -10526,10 +10526,10 @@ export default function HeroAppWindow() {
                     <div className="bg-white rounded-xl border border-[#E2E8F0] shadow-2xs p-4 flex flex-col gap-2">
                       <div className="flex items-center gap-2">
                         <Eye size={14} className="text-[#64748B]" />
-                        <h3 className="text-xs font-bold text-[#0F172A]">Views</h3>
+                        <div className="text-xs font-bold text-[#0F172A]">Views</div>
                       </div>
                       <div className="pt-1">
-                        <h4 className="text-xs font-bold text-[#0F172A]">Not viewed yet</h4>
+                        <div className="text-xs font-bold text-[#0F172A]">Not viewed yet</div>
                         <p className="text-[11px] text-[#64748B] mt-1 leading-relaxed">
                           Counts when the client opens the pay link, the client portal or the PDF. Link scanners and your team never count.
                         </p>
@@ -10578,7 +10578,7 @@ export default function HeroAppWindow() {
                         <Sparkles size={14} />
                       </div>
                       <div>
-                        <h4 className="text-xs font-bold text-[#0F172A] leading-none">AI Copilot</h4>
+                        <div className="text-xs font-bold text-[#0F172A] leading-none">AI Copilot</div>
                         <span className="text-[10px] text-[#64748B]">Project Manager</span>
                       </div>
                     </div>
@@ -10598,9 +10598,9 @@ export default function HeroAppWindow() {
 
                   {/* Greeting & Scope (Screenshot 01) */}
                   <div>
-                    <h3 className="text-sm font-bold text-[#0F172A]">
+                    <div className="text-sm font-bold text-[#0F172A]">
                       Good evening, Julian
-                    </h3>
+                    </div>
                     <p className="text-[11px] text-[#64748B] mt-0.5">
                       Ask about Dashboard or anything else you can access.
                     </p>
@@ -10888,9 +10888,9 @@ export default function HeroAppWindow() {
               {/* Ticket Title & Status Action Bar */}
               <div className="px-6 py-4 border-b border-[#E2E8F0] bg-[#FAFAFA]/70 shrink-0 flex flex-col gap-3">
                 <div className="flex items-start justify-between gap-4">
-                  <h2 className="text-base sm:text-lg font-bold text-[#0F172A] leading-snug">
+                  <div className="text-base sm:text-lg font-bold text-[#0F172A] leading-snug">
                     {selectedTicket.title}
-                  </h2>
+                  </div>
                   <button className="flex items-center gap-1 text-xs font-medium text-slate-600 hover:text-slate-900 px-2 py-1 rounded border border-slate-200 bg-white hover:bg-slate-50 transition-colors shrink-0">
                     <Edit3 size={12} /> Edit
                   </button>
@@ -11202,9 +11202,9 @@ export default function HeroAppWindow() {
 
                   {/* Task Title */}
                   <div>
-                    <h1 className="text-lg sm:text-xl font-bold text-[#0F172A] leading-snug">
+                    <div className="text-lg sm:text-xl font-bold text-[#0F172A] leading-snug">
                       {selectedTask.title}
-                    </h1>
+                    </div>
                   </div>
 
                   {/* 2-Column Metadata Grid */}
