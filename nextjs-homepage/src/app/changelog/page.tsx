@@ -106,8 +106,8 @@ export default function ChangelogPage() {
             href: "https://register.eidoncore.com/",
           }}
           ctaSecondary={{
-            label: "View GitHub Repo",
-            href: "https://github.com/ZaedTonmoy/cw_agency",
+            label: "Read Documentation",
+            href: "/docs/",
           }}
         />
 

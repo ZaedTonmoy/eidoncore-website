@@ -99,6 +99,59 @@ export default function CustomersPage() {
               href: "/features/",
             }}
           />
+
+          <section className="py-16 md:py-24 bg-[#FAFAFB] border-b border-[#E7E7EA]">
+            <div className="max-w-[1000px] mx-auto px-4 sm:px-6">
+              <div className="max-w-2xl mb-12">
+                <SectionBadge text="Why Agencies Switch" />
+                <h2 className="mt-4 text-2xl sm:text-3xl font-bold tracking-tight text-[#0B0B0F]">
+                  One Operating System Instead of Five Disconnected Tools
+                </h2>
+                <p className="mt-3 text-sm sm:text-base text-[#6B6F76] leading-relaxed">
+                  Growing digital, creative, and consulting agencies typically outgrow patchwork stacks of spreadsheets, standalone project trackers, separate billing apps, and shared email inboxes. Eidoncore brings all 21 operational modules into a single shared workspace with flat team pricing.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div className="bg-white border border-[#E2E8F0] rounded-2xl p-6">
+                  <div className="w-10 h-10 rounded-xl bg-[#3F72AF]/10 flex items-center justify-center mb-4">
+                    <Shield size={18} className="text-[#3F72AF]" />
+                  </div>
+                  <h3 className="text-base font-bold text-[#0F172A] mb-2">
+                    White-Label Client Portals
+                  </h3>
+                  <p className="text-sm text-[#64748B] leading-relaxed">
+                    Serve clients under your own custom CNAME domain with branded login screens, shared deliverables, proposal e-signatures, and real-time project visibility.
+                  </p>
+                </div>
+
+                <div className="bg-white border border-[#E2E8F0] rounded-2xl p-6">
+                  <div className="w-10 h-10 rounded-xl bg-[#3F72AF]/10 flex items-center justify-center mb-4">
+                    <Clock size={18} className="text-[#3F72AF]" />
+                  </div>
+                  <h3 className="text-base font-bold text-[#0F172A] mb-2">
+                    Connected Delivery &amp; Billing
+                  </h3>
+                  <p className="text-sm text-[#64748B] leading-relaxed">
+                    Link CRM organizations, intake forms, tasks, time tracking, and Stripe-powered invoicing in one database so approved proposals and milestones flow straight into billing.
+                  </p>
+                </div>
+
+                <div className="bg-white border border-[#E2E8F0] rounded-2xl p-6">
+                  <div className="w-10 h-10 rounded-xl bg-[#3F72AF]/10 flex items-center justify-center mb-4">
+                    <Sparkles size={18} className="text-[#3F72AF]" />
+                  </div>
+                  <h3 className="text-base font-bold text-[#0F172A] mb-2">
+                    MCP-Native AI Workspace
+                  </h3>
+                  <p className="text-sm text-[#64748B] leading-relaxed">
+                    Connect Claude, Cursor, or Windsurf using OAuth 2.1 to query client statuses, draft updates, summarize tickets, and automate repetitive agency operations across 111+ tools.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
           <CTA />
         </main>
         <Footer />
