@@ -13,7 +13,7 @@ export function getOrganizationSchema() {
     "@id": `${BASE_URL}/#organization`,
     name: "Eidoncore",
     legalName: "Eidoncore, Inc.",
-    url: BASE_URL,
+    url: `${BASE_URL}/`,
     logo: {
       "@type": "ImageObject",
       "@id": `${BASE_URL}/#logo`,

@@ -127,7 +127,7 @@ export default function ScreenshotComingSoon({
               </div>
 
               <Link
-                href="/demo"
+                href="/demo/"
                 className="text-[#3F72AF] hover:text-[#112D4E] font-semibold flex items-center gap-1 text-[11px] group transition-colors"
               >
                 <span>Request live demo</span>

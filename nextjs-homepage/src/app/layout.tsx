@@ -11,7 +11,6 @@ import {
 import {
   getOrganizationSchema,
   getWebSiteSchema,
-  getSoftwareApplicationSchema,
 } from "@/lib/schema";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -95,7 +94,6 @@ export default function RootLayout({
       <head>
         <JsonLd schema={getOrganizationSchema()} />
         <JsonLd schema={getWebSiteSchema()} />
-        <JsonLd schema={getSoftwareApplicationSchema()} />
       </head>
       <body className="font-sans bg-white text-[#0B0B0F] antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F] overflow-x-clip">
         <Script
