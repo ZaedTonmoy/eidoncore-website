@@ -114,7 +114,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/" className="flex items-center group py-1 rounded-md" aria-label="Eidoncore home">
           <img
-            src="/images/Eidoncore-Black.png"
+            src="/images/Eidoncore-Logo.webp"
             alt="Eidoncore"
             width={98}
             height={28}

@@ -7,6 +7,7 @@ import { siteContent } from "@/content/site-content";
 import AnimatedHeading from "./AnimatedHeading";
 
 const HeroAppWindow = dynamic(() => import("./mockups/HeroAppWindow"), {
+  ssr: false,
   loading: () => (
     <div className="h-[520px] sm:h-[620px] rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC]" />
   ),

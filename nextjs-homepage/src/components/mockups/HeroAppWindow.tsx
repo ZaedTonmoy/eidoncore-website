@@ -623,7 +623,7 @@ export default function HeroAppWindow() {
       org: taskInfo?.org || "Arcturus Robotics",
       health: taskInfo?.health || "Stalled",
       assigneeName: taskInfo?.assigneeName || "Chloe Bennett",
-      assigneeAvatar: taskInfo?.assigneeAvatar || "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+      assigneeAvatar: taskInfo?.assigneeAvatar || "/images/avatar-julian.webp",
       dueDate: taskInfo?.dueDate || "Nov 5, 2026",
       estimate: taskInfo?.estimate || "9.6 h",
       timeLogged: taskInfo?.timeLogged || "0m Logged",
@@ -649,7 +649,7 @@ export default function HeroAppWindow() {
       {
         id: "rep-1",
         senderName: ticketInfo?.assigneeName || "Chloe Bennett",
-        senderAvatar: ticketInfo?.assigneeAvatar || "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+        senderAvatar: ticketInfo?.assigneeAvatar || "/images/avatar-julian.webp",
         badge: "Team",
         badgeType: "team",
         timestamp: "(edited) Sep 1",
@@ -665,7 +665,7 @@ export default function HeroAppWindow() {
       type: ticketInfo?.type || "Support",
       org: ticketInfo?.org || "Nebula Health",
       assigneeName: ticketInfo?.assigneeName || "Chloe Bennett",
-      assigneeAvatar: ticketInfo?.assigneeAvatar || "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+      assigneeAvatar: ticketInfo?.assigneeAvatar || "/images/avatar-julian.webp",
       createdDate: ticketInfo?.createdDate || "Sep 1, 2026",
       description: ticketInfo?.description || "Our marketing agency needs SVG exports of all telehealth iconography for the upcoming launch campaign.",
       replies: Array.isArray(ticketInfo?.replies) ? ticketInfo.replies : defaultReplies,
@@ -1334,7 +1334,7 @@ export default function HeroAppWindow() {
           >
             <div className="flex items-center gap-2">
               <img
-                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+                src="/images/avatar-julian.webp"
                 alt="Julian Vance"
                 className="w-6 h-6 rounded-full object-cover shrink-0 border border-slate-200 shadow-2xs"
               />
@@ -1565,7 +1565,7 @@ export default function HeroAppWindow() {
                               ) : (
                                 <div className="relative shrink-0 mt-0.5">
                                   <img
-                                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80"
+                                    src="/images/avatar-julian.webp"
                                     alt="User"
                                     className="w-8 h-8 rounded-xl object-cover"
                                   />
@@ -1624,7 +1624,7 @@ export default function HeroAppWindow() {
                   }`}
                 >
                   <img
-                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+                    src="/images/avatar-julian.webp"
                     alt="Julian Vance"
                     className="w-6 h-6 rounded-full object-cover shrink-0 ring-1 ring-slate-200"
                   />
@@ -1643,7 +1643,7 @@ export default function HeroAppWindow() {
                       {/* Top User Card */}
                       <div className="p-3.5 rounded-xl border border-slate-100 bg-[#FAFAFA] flex items-center gap-3 mb-1">
                         <img
-                          src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+                          src="/images/avatar-julian.webp"
                           alt="Julian Vance"
                           className="w-12 h-12 rounded-full object-cover ring-2 ring-indigo-200/60 shadow-xs shrink-0"
                         />
@@ -6046,7 +6046,7 @@ export default function HeroAppWindow() {
                             org: "Arcturus Robotics",
                             health: "Stalled",
                             assigneeName: "Chloe Bennett",
-                            assigneeAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+                            assigneeAvatar: "/images/avatar-julian.webp",
                             dueDate: "Nov 5, 2026",
                             estimate: "9.6 h",
                             timeLogged: "0m Logged",
@@ -6072,7 +6072,7 @@ export default function HeroAppWindow() {
                           <td className="py-2.5 px-3">
                             <div className="flex items-center gap-1.5">
                               <img
-                                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+                                src="/images/avatar-julian.webp"
                                 alt="Chloe Bennett"
                                 className="w-4 h-4 rounded-full object-cover shrink-0"
                               />
@@ -6678,7 +6678,7 @@ export default function HeroAppWindow() {
                         org: "Arcturus Robotics",
                         health: "Stalled",
                         assigneeName: "Chloe Bennett",
-                        assigneeAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+                        assigneeAvatar: "/images/avatar-julian.webp",
                         dueDate: "Nov 5, 2026",
                         estimate: "9.6 h",
                         timeLogged: "0m Logged",
@@ -6713,7 +6713,7 @@ export default function HeroAppWindow() {
                       {/* Footer */}
                       <div className="flex items-center justify-between">
                         <img
-                          src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80"
+                          src="/images/avatar-julian.webp"
                           alt="Chloe Bennett"
                           className="w-7 h-7 rounded-full object-cover shrink-0 border border-slate-100"
                         />
@@ -6919,7 +6919,7 @@ export default function HeroAppWindow() {
                         org: "Nebula Health",
                         health: "At Risk",
                         assigneeName: "Amara Okafor",
-                        assigneeAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80",
+                        assigneeAvatar: "/images/avatar-julian.webp",
                         dueDate: "Oct 9",
                         estimate: "8.5 h",
                         timeLogged: "5.0 h Logged",
@@ -6955,7 +6955,7 @@ export default function HeroAppWindow() {
                       {/* Footer */}
                       <div className="flex items-center justify-between">
                         <img
-                          src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80"
+                          src="/images/avatar-julian.webp"
                           alt="Amara Okafor"
                           className="w-7 h-7 rounded-full object-cover shrink-0 border border-slate-100"
                         />
@@ -7510,7 +7510,7 @@ export default function HeroAppWindow() {
                       },
                       {
                         name: "Amara Okafor",
-                        avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+                        avatar: "/images/avatar-julian.webp",
                         active: 10,
                         overdue: 6,
                         est: "135.6h",
@@ -8246,7 +8246,7 @@ export default function HeroAppWindow() {
                 department: "Engineering",
                 activeTasks: 10,
                 overdueTasks: 4,
-                avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+                avatar: "/images/avatar-julian.webp",
                 status: "Active",
               },
               {
@@ -8360,7 +8360,7 @@ export default function HeroAppWindow() {
                   <div className="flex items-center gap-2 self-start sm:self-center shrink-0">
                     <div className="flex -space-x-2">
                       <img
-                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+                        src="/images/avatar-julian.webp"
                         alt="Amara"
                         className="w-7 h-7 rounded-full border-2 border-white object-cover"
                       />
@@ -8693,7 +8693,7 @@ export default function HeroAppWindow() {
                 org: "Solari Logistics",
                 status: "In Progress" as const,
                 assigneeName: "Amara Okafor",
-                assigneeAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+                assigneeAvatar: "/images/avatar-julian.webp",
                 replies: 1,
                 updated: "5d ago",
               },
@@ -8729,7 +8729,7 @@ export default function HeroAppWindow() {
                 org: "Nebula Health",
                 status: "Closed" as const,
                 assigneeName: "Chloe Bennett",
-                assigneeAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+                assigneeAvatar: "/images/avatar-julian.webp",
                 replies: 1,
                 updated: "Sep 1",
               },
@@ -9136,7 +9136,7 @@ export default function HeroAppWindow() {
                 membersCount: 5,
                 membersAvatars: [
                   "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&auto=format&fit=crop&q=80",
-                  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+                  "/images/avatar-julian.webp",
                   "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&auto=format&fit=crop&q=80",
                 ],
                 messages: [
@@ -9156,7 +9156,7 @@ export default function HeroAppWindow() {
                   {
                     id: "ad-2",
                     senderName: "Amara Okafor",
-                    senderAvatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80",
+                    senderAvatar: "/images/avatar-julian.webp",
                     timestamp: "09:38 AM (edited)",
                     text: "Next.js marketing portal and client portal components updated with electric indigo (#6366F1) and cyan glow (#06B6D4) gradients.",
                     reactions: [{ emoji: "❤️", count: 1 }],
@@ -11144,7 +11144,7 @@ export default function HeroAppWindow() {
                 <div className="flex items-center gap-2 shrink-0">
                   <div className="flex -space-x-1.5 items-center mr-1">
                     <img
-                      src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80"
+                      src="/images/avatar-julian.webp"
                       alt="Member"
                       className="w-5 h-5 rounded-full border border-white object-cover"
                     />

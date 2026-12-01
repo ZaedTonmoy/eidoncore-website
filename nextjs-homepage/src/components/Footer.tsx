@@ -19,7 +19,7 @@ export default function Footer() {
           <div className="col-span-2 flex flex-col gap-3">
             <div className="flex items-center">
               <img
-                src="/images/Eidoncore-Black.png"
+                src="/images/Eidoncore-Logo.webp"
                 alt="Eidoncore"
                 width={98}
                 height={28}

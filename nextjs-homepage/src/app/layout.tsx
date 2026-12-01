@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import MotionProvider from "@/components/MotionProvider";
@@ -92,31 +93,33 @@ export default function RootLayout({
   return (
     <html lang="en" className={plusJakartaSans.variable}>
       <head>
-        {/* Google tag (GTM-P3RW5MH3) */}
-        <script
-          async
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-P3RW5MH3"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`,
-          }}
-        />
-        {/* PeepChat Chatbot Widget */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `window.PeepChatConfig = { chatbotId: "cmwtkenjg00099220762bi0iv" };`,
-          }}
-        />
-        <script
-          async
-          src="https://peepchat.peepez.com/widget.js"
-        />
         <JsonLd schema={getOrganizationSchema()} />
         <JsonLd schema={getWebSiteSchema()} />
         <JsonLd schema={getSoftwareApplicationSchema()} />
       </head>
       <body className="font-sans bg-white text-[#0B0B0F] antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F] overflow-x-clip">
+        <Script
+          id="gtm-init"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`,
+          }}
+        />
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-P3RW5MH3"
+          strategy="afterInteractive"
+        />
+        <Script
+          id="peepchat-config"
+          strategy="lazyOnload"
+          dangerouslySetInnerHTML={{
+            __html: `window.PeepChatConfig = { chatbotId: "cmwtkenjg00099220762bi0iv" };`,
+          }}
+        />
+        <Script
+          src="https://peepchat.peepez.com/widget.js"
+          strategy="lazyOnload"
+        />
         <GoogleAnalyticsNoScript />
         <GoogleAnalytics />
         <a href="#main-content" className="skip-link">
