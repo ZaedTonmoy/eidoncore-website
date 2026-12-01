@@ -94,6 +94,12 @@ export default function RootLayout({
       <head>
         <JsonLd schema={getOrganizationSchema()} />
         <JsonLd schema={getWebSiteSchema()} />
+        <script
+          src="https://cdn.nuwtonic.com/nuwtonic-overlay-loader.v1.js"
+          data-site="nt_6NNOYACEXmKwKZn8Q4Sa4oV1"
+          data-overlay-base="https://cdn.nuwtonic.com/overlays/v1"
+          defer
+        />
       </head>
       <body className="font-sans bg-white text-[#0B0B0F] antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F] overflow-x-clip">
         <Script
