@@ -10,7 +10,13 @@ export function pageMetadata(route: keyof typeof pages): Metadata {
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      languages: {
+        en: url,
+        "x-default": url,
+      },
+    },
     robots: {
       index: true,
       follow: true,

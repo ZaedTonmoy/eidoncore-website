@@ -27,13 +27,17 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Eidoncore | AI-Powered Agency Management Platform",
+  title: "Eidoncore | All-in-One AI Agency Management Platform",
   description:
-    "The all-in-one system for client portals, projects, billing, CRM, and autonomous AI workflows — beautifully unified in a single platform.",
+    "All-in-one agency OS for client portals, projects, billing, CRM, and MCP AI workflows, unified in one platform.",
   metadataBase: new URL("https://eidoncore.com"),
   manifest: "/site.webmanifest",
   alternates: {
     canonical: "/",
+    languages: {
+      en: "https://eidoncore.com/",
+      "x-default": "https://eidoncore.com/",
+    },
   },
   icons: {
     icon: [
@@ -55,9 +59,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Eidoncore | AI-Powered Agency Management Platform",
+    title: "Eidoncore | All-in-One AI Agency Management Platform",
     description:
-      "The all-in-one system for client portals, projects, billing, CRM, and autonomous AI workflows — beautifully unified in a single platform.",
+      "All-in-one agency OS for client portals, projects, billing, CRM, and MCP AI workflows, unified in one platform.",
     url: "https://eidoncore.com",
     siteName: "Eidoncore",
     images: [
@@ -73,9 +77,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Eidoncore | AI-Powered Agency Management Platform",
+    title: "Eidoncore | All-in-One AI Agency Management Platform",
     description:
-      "The all-in-one system for client portals, projects, billing, CRM, and autonomous AI workflows — beautifully unified in a single platform.",
+      "All-in-one agency OS for client portals, projects, billing, CRM, and MCP AI workflows, unified in one platform.",
     images: ["https://eidoncore.com/images/og-image.webp"],
   },
 };
