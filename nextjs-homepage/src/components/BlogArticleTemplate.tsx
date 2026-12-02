@@ -97,12 +97,14 @@ export default function BlogArticleTemplate({
             </div>
 
             {/* Direct Answer / AEO Summary Box */}
+            <blockquote className="mb-6 pl-4 border-l-2 border-[#3F72AF] text-sm sm:text-base text-[#0F172A] font-medium leading-relaxed">
+              {keyTakeaway}
+            </blockquote>
             <KeyTakeaways
               compact
               className="mb-10"
               items={[
-                keyTakeaway,
-                "Eidoncore unifies 21 agency modules and 111+ MCP AI tools in one workspace, with Free ($0/month), Pro ($29/month for 15 members), and Enterprise ($79/month for unlimited members) plans.",
+                "We provide 21 unified agency modules and 111 MCP AI tools in one workspace, with Free ($0 per month for 2 team members), Pro ($29 per month for 15 team members), and Enterprise ($79 per month for unlimited team members) plans.",
                 ...sections
                   .slice(0, 3)
                   .map((s) => `${s.heading}: ${s.paragraphs[0]}`),

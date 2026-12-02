@@ -9,7 +9,7 @@ export const siteContent = {
     eyebrowHref: "#features",
     headline: "Run your AI-powered agency from one platform",
     subheadline:
-      "Eidoncore is an all-in-one AI agency management platform that unifies client portals, projects, CRM, Stripe invoicing, and 111+ MCP AI tools in one workspace. Built for digital agencies and consulting firms, plans start at $0/month with a 14-day free Pro trial.",
+      "We provide an all-in-one AI agency management platform that unifies client portals, projects, CRM, Stripe invoicing, and 111 MCP AI tools in one workspace. Eidoncore serves digital agencies and consulting firms with plans starting at $0 per month and a 14-day free Pro trial.",
     ctaPrimary: {
       label: "Start Free Trial →",
       href: "https://register.eidoncore.com/",
@@ -103,7 +103,7 @@ export const siteContent = {
     eyebrow: "Consolidate",
     title: "Replace Your Entire Tool Stack",
     description:
-      "Eidoncore replaces 6+ separate SaaS tools—including Asana, HubSpot, QuickBooks, PandaDoc, and Zendesk—with one unified agency platform starting at $0/month.",
+      "Eidoncore replaces 6 separate SaaS tools—Asana, HubSpot, QuickBooks, PandaDoc, Notion, and Zendesk—with one unified agency platform starting at $0 per month.",
     savingsNote: "Estimated agency savings: $200+/month",
     rows: [
       { need: "Project Management", traditional: "Asana / Monday.com", eidoncore: "Built-in" },
@@ -193,7 +193,7 @@ export const siteContent = {
     items: [
       {
         q: "Is there a free plan?",
-        a: "Yes! Eidoncore offers a permanent Free plan with up to 2 team members, 3 clients, 5 projects, and core agency features. No credit card required.",
+        a: "Yes. Eidoncore offers a permanent Free plan at $0 per month that includes 2 team members, 3 clients, 5 active projects, and 500 MB of storage with no credit card required.",
       },
       {
         q: "Can I use my own domain?",
@@ -209,11 +209,11 @@ export const siteContent = {
       },
       {
         q: "Is my data secure?",
-        a: "Eidoncore uses AES-256 encryption, TLS 1.3, two-factor authentication, and strict multi-tenant isolation. Your data is protected by enterprise-grade security protocols.",
+        a: "Eidoncore protects every workspace with AES-256 encryption at rest, TLS 1.3 in transit, two-factor authentication, and 5 role-based permission levels with strict multi-tenant isolation.",
       },
       {
         q: "Does Eidoncore support AI assistants?",
-        a: "Yes! The built-in AI Workspace lets you connect any MCP-compatible AI assistant — like Claude, Cursor, or Windsurf — to query and manage your projects, tasks, invoices, and more securely using OAuth 2.1.",
+        a: "Yes. Eidoncore connects Claude, Cursor, and Windsurf to 111 live agency tools via the Model Context Protocol (MCP) using OAuth 2.1 PKCE authentication.",
       },
     ],
   },

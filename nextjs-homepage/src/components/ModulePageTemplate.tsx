@@ -118,7 +118,7 @@ export default function ModulePageTemplate({
 
         <KeyTakeaways
           items={[
-            `Eidoncore ${name} is one of 21 unified agency modules in Eidoncore, available on the $0/month Free plan, the $29/month Pro plan for 15 team members, and the $79/month Enterprise plan for unlimited team members.`,
+            `We provide ${name} as one of 21 unified agency modules in Eidoncore, included in the Free plan ($0 per month for 2 team members), Pro plan ($29 per month for 15 team members), and Enterprise plan ($79 per month for unlimited team members).`,
             description,
             ...(features[0] ? [`Core capability: ${features[0].title} — ${features[0].description}`] : []),
             <span key="platform-links">
@@ -132,9 +132,9 @@ export default function ModulePageTemplate({
               </Link>
               , and{" "}
               <Link href="/ai-workspace/" className="text-[#3F72AF] underline hover:opacity-80">
-                111+ MCP AI Workspace tools
+                111 MCP AI Workspace tools
               </Link>{" "}
-              secured by OAuth 2.1.
+              secured by OAuth 2.1 PKCE.
             </span>,
           ]}
         />

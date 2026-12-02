@@ -74,8 +74,11 @@ export default function TrustBento() {
                 <span className="text-base sm:text-lg text-[#64748B] font-semibold">modules</span>
               </div>
               <p className="mt-2.5 sm:mt-3 text-xs sm:text-sm text-[#64748B] leading-relaxed max-w-md">
-                Eidoncore combines 21 agency modules—including CRM, white-label client portals, Kanban tasks, Stripe billing, and 111+ MCP AI tools—replacing 6+ separate subscriptions and saving agencies $200+ per month.
+                Eidoncore combines 21 native agency modules—including CRM, white-label client portals, Kanban tasks, Stripe billing, and 111 MCP AI tools—replacing 6 separate subscriptions and saving agencies $200 per month.
               </p>
+              <blockquote className="mt-4 pl-3.5 border-l-2 border-[#3F72AF]/40 text-xs text-[#475569] leading-relaxed italic">
+                Eidoncore is a unified agency operating system that connects client delivery, recurring Stripe billing, and OAuth-secured MCP AI workflows on one shared database.
+              </blockquote>
             </div>
 
             {/* Core Capabilities Grid */}

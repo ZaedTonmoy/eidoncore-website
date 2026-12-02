@@ -203,7 +203,7 @@ export default function CompetitorCompareView({ slug }: { slug: string }) {
           ]}
           eyebrow="Head-to-Head Comparison"
           title={`Eidoncore vs ${comp.name}`}
-          description={`${comp.tagline}. Eidoncore is an all-in-one agency management platform with 21 unified modules, custom-domain white-label portals, and 111+ MCP AI tools.`}
+          description={`We provide an all-in-one agency management platform with 21 unified modules, custom-domain white-label portals, and 111 MCP AI tools. ${comp.tagline}.`}
           ctaPrimary={{
             label: "Start Free Trial →",
             href: "https://register.eidoncore.com/",
@@ -217,9 +217,9 @@ export default function CompetitorCompareView({ slug }: { slug: string }) {
         <KeyTakeaways
           items={[
             `Eidoncore is an all-in-one agency operating system compared against ${comp.name}: ${comp.summary}`,
-            `Eidoncore offers three flat-rate plans: Free at $0 per month for 2 team members, Pro at $29 per month for 15 team members, and Enterprise at $79 per month for unlimited team members.`,
+            `Eidoncore offers three flat-rate plans: Free at $0 per month for 2 team members, Pro at $29 per month for 15 team members and 50 clients, and Enterprise at $79 per month for unlimited team members.`,
             comp.pricingComparison || comp.eidoncoreAdvantage,
-            "Eidoncore unifies 21 native agency modules, custom CNAME white-label portals, and 111+ MCP AI Workspace tools in one shared database.",
+            "Eidoncore unifies 21 native agency modules, custom CNAME white-label portals, and 111 MCP AI Workspace tools in one shared database.",
           ]}
         />
 
