@@ -50,10 +50,12 @@ find . \( -type d \( -name .git -o -name node_modules -o -name nextjs-homepage -
   url="${SITE}${path}"
   priority=$(get_priority "$f")
   freq=$(get_freq "$f")
+  lastmod=$(date -r "$f" "+%Y-%m-%d" 2>/dev/null || date "+%Y-%m-%d")
 
   cat >> "$OUT" << EOF
   <url>
     <loc>${url}</loc>
+    <lastmod>${lastmod}</lastmod>
     <changefreq>${freq}</changefreq>
     <priority>${priority}</priority>
   </url>

@@ -10,6 +10,8 @@ import Testimonials from "@/components/Testimonials";
 import AnimatedHeading from "@/components/AnimatedHeading";
 import AnimatedButton from "@/components/AnimatedButton";
 import SectionBadge from "@/components/SectionBadge";
+import JsonLd from "@/components/JsonLd";
+import { getArticleSchema } from "@/lib/schema";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import Link from "next/link";
 import { Check, X, ArrowRight } from "lucide-react";
@@ -191,6 +193,15 @@ export default function CompetitorCompareView({ slug }: { slug: string }) {
 
   return (
     <div className="min-h-screen bg-white text-[#0B0B0F] flex flex-col antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F]">
+      <JsonLd
+        schema={getArticleSchema({
+          title: `Eidoncore vs ${comp.name}`,
+          description: comp.tagline,
+          path: `/compare/${slug}/`,
+          datePublished: "2026-07-01",
+          dateModified: "2026-12-02",
+        })}
+      />
       <Navbar />
 
       <main id="main-content" className="flex-1">
