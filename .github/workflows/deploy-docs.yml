@@ -1,0 +1,67 @@
+name: Rebuild site when docs change
+
+# The docs repo (ZaedTonmoy/eidoncore-docs) runs build-docs.sh on every push to its
+# main branch and commits nextjs-homepage/src/data/docs.json here. This workflow then
+# rebuilds the static site and commits the output to the repository root, which
+# GitHub Pages serves, so eidoncore.com/docs updates without a manual build.
+#
+# It only runs for the docs data file (or by hand), so other site changes keep their
+# usual build-locally-and-commit flow.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'nextjs-homepage/src/data/docs.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: deploy-docs
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: nextjs-homepage/package-lock.json
+
+      - name: Install
+        run: npm ci
+        working-directory: nextjs-homepage
+
+      - name: Build the site into the repository root
+        run: npm run build:root
+        working-directory: nextjs-homepage
+
+      - name: Commit the built site
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -- . ':!nextjs-homepage'
+          if git diff --staged --quiet; then
+            echo "Built site already up to date"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore: rebuild site after docs sync [automated]"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Pushes made with GITHUB_TOKEN may not start a Pages build on their own,
+      # so ask for one explicitly.
+      - name: Request a GitHub Pages build
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
