@@ -552,7 +552,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
     eyebrow: "Productized Agency Offerings",
     title: "Productize Your Services & Sell On Autopilot",
     description:
-      "Transform custom hourly work into standardized, productized packages. Allow clients to browse your service catalog and order directly with checkout.",
+      "We provide a productized service catalog inside Eidoncore so agencies can turn custom hourly work into standardized packages with direct Stripe checkout.",
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "Features", href: "/features/" },
@@ -1336,7 +1336,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
     eyebrow: "Workforce Orchestration",
     title: "Manage Your Agency Team & Roles Without Per-Seat Fees",
     description:
-      "Invite designers, developers, account managers, and contractors. Set custom permissions, track team availability, and allocate workloads effortlessly.",
+      "We provide role-based agency team management for designers, developers, account managers, and contractors with 5 permission levels and zero per-seat fees.",
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "Features", href: "/features/" },

@@ -79,6 +79,9 @@ export default function TrustBento() {
               <blockquote className="mt-4 pl-3.5 border-l-2 border-[#3F72AF]/40 text-xs text-[#475569] leading-relaxed italic">
                 Eidoncore is a unified agency operating system that connects client delivery, recurring Stripe billing, and OAuth-secured MCP AI workflows on one shared database.
               </blockquote>
+              <p className="mt-3 text-xs text-[#64748B] leading-relaxed max-w-md">
+                Every workspace includes 500 MB of storage on Free ($0 per month for 2 team members), 10 GB on Pro ($29 per month for 15 team members), and 100 GB on Enterprise ($79 per month for unlimited team members).
+              </p>
             </div>
 
             {/* Core Capabilities Grid */}

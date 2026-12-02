@@ -105,6 +105,8 @@ export default function BlogArticleTemplate({
               className="mb-10"
               items={[
                 "We provide 21 unified agency modules and 111 MCP AI tools in one workspace, with Free ($0 per month for 2 team members), Pro ($29 per month for 15 team members), and Enterprise ($79 per month for unlimited team members) plans.",
+                "Eidoncore unifies client portals, CRM, projects, and Stripe billing across 135 currencies, saving agencies $200 per month compared to 6 separate subscriptions.",
+                "New agency workspaces deploy in 2 minutes with a 14-day free Pro trial, AES-256 encryption at rest, and 5 role-based permission levels.",
                 ...sections
                   .slice(0, 3)
                   .map((s) => `${s.heading}: ${s.paragraphs[0]}`),

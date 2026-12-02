@@ -308,9 +308,9 @@ export function getBlogPostingSchema(article: {
       "@id": `${BASE_URL}/#organization`,
     },
     author: {
-      "@type": "Organization",
-      name: article.author || "Eidoncore Editorial Team",
-      url: BASE_URL,
+      "@type": "Person",
+      name: article.author || "Zaed Bin Abedin Tonmoy",
+      url: `${BASE_URL}/about/zaed/`,
     },
     mainEntityOfPage: {
       "@type": "WebPage",
@@ -347,10 +347,9 @@ export function getArticleSchema(article: {
       "@id": `${BASE_URL}/#organization`,
     },
     author: {
-      "@type": "Organization",
-      "@id": `${BASE_URL}/#organization`,
-      name: "Eidoncore",
-      url: `${BASE_URL}/`,
+      "@type": "Person",
+      name: "Zaed Bin Abedin Tonmoy",
+      url: `${BASE_URL}/about/zaed/`,
     },
     mainEntityOfPage: {
       "@type": "WebPage",

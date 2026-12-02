@@ -119,6 +119,8 @@ export default function ModulePageTemplate({
         <KeyTakeaways
           items={[
             `We provide ${name} as one of 21 unified agency modules in Eidoncore, included in the Free plan ($0 per month for 2 team members), Pro plan ($29 per month for 15 team members), and Enterprise plan ($79 per month for unlimited team members).`,
+            `Eidoncore ${name} connects directly with client portals, Kanban tasks, CRM pipelines, and Stripe billing across 135 currencies on one shared database.`,
+            "Agencies replace 6 separate SaaS subscriptions with Eidoncore and save $200 per month while onboarding new workspaces in 2 minutes with a 14-day free Pro trial.",
             description,
             ...(features[0] ? [`Core capability: ${features[0].title} — ${features[0].description}`] : []),
             <span key="platform-links">

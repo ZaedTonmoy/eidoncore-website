@@ -173,7 +173,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Teams prioritizing classic Gantt charts, granular task dependencies, and native HubSpot/Salesforce/QuickBooks project delivery integrations.",
     pricingComparison:
-      "Teamwork's Basics ($9.99/user/mo, 3-seat min) and Accelerate ($24.99/user/mo, 5-seat min) scale per internal seat. Eidoncore Pro is $29/mo flat for up to 15 members and Enterprise is $79/mo flat for unlimited members.",
+      "Teamwork charges $9.99 per user per month on Basics with a 3-seat minimum and $24.99 per user per month on Accelerate with a 5-seat minimum. Eidoncore Pro costs $29 per month for 15 team members, and Enterprise costs $79 per month for unlimited team members.",
     features: [
       { name: "Flat Pricing (Up to 15 or Unlimited Seats)", eidoncore: true, competitor: false },
       { name: "White-Label Custom Domain Portal", eidoncore: true, competitor: "Custom Domain (Higher Tiers)" },
@@ -220,6 +220,7 @@ export default function CompetitorCompareView({ slug }: { slug: string }) {
             `Eidoncore offers three flat-rate plans: Free at $0 per month for 2 team members, Pro at $29 per month for 15 team members and 50 clients, and Enterprise at $79 per month for unlimited team members.`,
             comp.pricingComparison || comp.eidoncoreAdvantage,
             "Eidoncore unifies 21 native agency modules, custom CNAME white-label portals, and 111 MCP AI Workspace tools in one shared database.",
+            "Agencies replace 6 separate SaaS tools with Eidoncore and save $200 per month while onboarding new workspaces in 2 minutes with a 14-day free Pro trial.",
           ]}
         />
 
