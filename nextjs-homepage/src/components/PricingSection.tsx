@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { siteContent } from "@/content/site-content";
 import AnimatedHeading from "./AnimatedHeading";
 import AnimatedText from "./AnimatedText";
@@ -22,11 +23,13 @@ export default function PricingSection() {
         {/* Header */}
         <div className="max-w-2xl mx-auto text-center mb-12">
           <SectionBadge text={eyebrow} />
-          <AnimatedHeading
-            as="h2"
-            text={title}
-            className="mt-3 text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-tight text-[#0F172A] leading-[1.1] justify-center"
-          />
+          <Link href="/pricing/" className="block hover:opacity-85 transition-opacity">
+            <AnimatedHeading
+              as="h2"
+              text={title}
+              className="mt-3 text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-tight text-[#0F172A] leading-[1.1] justify-center"
+            />
+          </Link>
           <AnimatedText
             text={description}
             mode="word"

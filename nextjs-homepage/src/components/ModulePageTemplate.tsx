@@ -118,10 +118,24 @@ export default function ModulePageTemplate({
 
         <KeyTakeaways
           items={[
-            `Eidoncore ${name} is included across all 21 unified agency modules with zero per-seat fees on Enterprise ($79/mo) and flat $29/mo Pro plans.`,
+            `Eidoncore ${name} is one of 21 unified agency modules in Eidoncore, available on the $0/month Free plan, the $29/month Pro plan for 15 team members, and the $79/month Enterprise plan for unlimited team members.`,
             description,
             ...(features[0] ? [`Core capability: ${features[0].title} — ${features[0].description}`] : []),
-            "Every workspace supports white-label custom CNAME domains, Stripe billing integration, and 111+ MCP AI Workspace tools secured by OAuth 2.1.",
+            <span key="platform-links">
+              Every workspace supports{" "}
+              <Link href="/white-label/" className="text-[#3F72AF] underline hover:opacity-80">
+                white-label custom CNAME domains
+              </Link>
+              ,{" "}
+              <Link href="/invoicing/" className="text-[#3F72AF] underline hover:opacity-80">
+                Stripe billing integration
+              </Link>
+              , and{" "}
+              <Link href="/ai-workspace/" className="text-[#3F72AF] underline hover:opacity-80">
+                111+ MCP AI Workspace tools
+              </Link>{" "}
+              secured by OAuth 2.1.
+            </span>,
           ]}
         />
 

@@ -34,6 +34,7 @@ export default function ImportantAgencyKpisPage() {
           heading: "Unifying Delivery Data With Financial Reporting",
           paragraphs: [
             "When time tracking, Kanban tasks, support tickets, and Stripe invoicing live in separate apps, generating weekly KPI reports requires manual spreadsheet exports. Eidoncore's Reports & Intelligence module reads directly from live project, team, and billing records so agency owners see real-time margin and utilization in one view.",
+            "A useful weekly review connects delivery activity with financial and account signals: compare billable hours with team capacity, logged time and costs with quoted caps, approved deliverables with target dates, and client health indicators such as support responsiveness, overdue invoices, and communication cadence.",
           ],
         },
       ]}

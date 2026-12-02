@@ -3778,7 +3778,7 @@ export default function BlendedFeaturePreview({
       {
         id: "qa_retainer",
         title: "Monthly Design QA & Accessibility Maintenance Retainer",
-        h3: "Continuous quality assurance to guarantee your product stays accessible and pixel-perfect",
+        h3: "Continuous quality assurance to keep your product accessible and pixel-perfect",
         p: "Prevent visual regressions and accessibility legal liabilities with continuous monthly audits by our specialized QA team.",
         price: 3200,
       },
@@ -5790,7 +5790,7 @@ export default function BlendedFeaturePreview({
                         Managed Web Infrastructure
                       </div>
                       <p className="text-[11px] text-slate-500 mt-1 line-clamp-2 leading-relaxed">
-                        High-speed cloud hosting with SSL, automated backups, and 99.9% uptime guarantee.
+                        High-speed cloud hosting with SSL, automated backups, and monitored cloud uptime.
                       </p>
                     </div>
                   </div>

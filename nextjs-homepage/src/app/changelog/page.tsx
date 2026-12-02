@@ -101,7 +101,7 @@ export default function ChangelogPage() {
           ]}
           eyebrow="Continuous Deployment"
           title="What's New in Eidoncore"
-          description="Every major release, improvement, and performance tuning — shipped and documented. We build fast so your agency can scale faster."
+          description="Every major release, improvement, and performance tuning — shipped and documented. Track Eidoncore releases from v2.1.0 through v2.4.0, including AI Workspace and MCP tools, white-label domains, recurring billing, and Kanban sprint boards."
           ctaPrimary={{
             label: "Start Free Trial →",
             href: "https://register.eidoncore.com/",
@@ -118,6 +118,7 @@ export default function ChangelogPage() {
             "v2.3.0 (August 2026) launched White-Label CNAME custom domains with automated Let's Encrypt SSL and custom SMTP email routing.",
             "v2.2.0 (July 2026) added recurring retainer billing with direct Stripe Connect payouts across 135+ currencies and automated dunning.",
             "Every release ships across all 21 Eidoncore modules without requiring extra add-on subscriptions or per-seat upgrades.",
+            "Maintained by the Eidoncore Engineering Team · Last updated December 2, 2026.",
           ]}
         />
 

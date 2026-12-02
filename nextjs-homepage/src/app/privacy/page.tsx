@@ -56,7 +56,10 @@ export default function PrivacyPage() {
                 <Shield className="w-6 h-6 text-[#3F72AF] shrink-0 mt-0.5" />
                 <div className="text-xs sm:text-sm text-[#64748B]">
                   <strong className="text-[#0F172A] font-semibold block mb-1">Our Core Privacy Commitment:</strong>
-                  Your workspace data belongs exclusively to you. Eidoncore will never sell your personal information or use your agency deliverables, client lists, or financial data for advertising.
+                  Your workspace data belongs exclusively to you. Eidoncore will never sell your personal information or use your agency deliverables, client lists, or financial data for advertising.{" "}
+                  <span className="block mt-1.5 text-[11px] font-mono text-[#64748B]">
+                    Published by Eidoncore Privacy Team · Updated <time dateTime="2026-12-02">December 2, 2026</time>
+                  </span>
                 </div>
               </div>
 
@@ -87,7 +90,7 @@ export default function PrivacyPage() {
               </div>
 
               <div>
-                <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-4">3. Data Security & Storage</h2>
+                <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-4">3. <a href="/security/" className="hover:text-[#3F72AF] transition-colors">Data Security &amp; Storage</a></h2>
                 <p>
                   All database records are stored in secure SOC 2-compliant data centers. We implement defense-in-depth protections:
                 </p>
@@ -164,7 +167,7 @@ export default function PrivacyPage() {
               <div>
                 <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-4">6. Your Legal Rights (GDPR & CCPA)</h2>
                 <p>
-                  You hold the legal right to access, export, rectify, or permanently delete all personal data associated with your Eidoncore account at any time. To request a complete data archive or account deletion, contact our privacy team at <a href="mailto:hello@eidoncore.com" className="text-[#3F72AF] underline">hello@eidoncore.com</a>.
+                  Under GDPR and CCPA, you hold the legal right to access, export, rectify, or permanently delete all personal data associated with your Eidoncore account at any time. Stored data is deleted when its retention period ends, when you delete the record, or when your workspace is deleted. To request a complete data archive or account deletion, contact our <a href="/contact/" className="text-[#3F72AF] underline">privacy team</a> at <a href="mailto:hello@eidoncore.com" className="text-[#3F72AF] underline">hello@eidoncore.com</a>.
                 </p>
               </div>
 

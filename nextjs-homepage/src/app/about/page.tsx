@@ -96,7 +96,7 @@ export default function AboutPage() {
           ]}
           eyebrow="Our Mission & Philosophy"
           title="Built by Agency People, For Agency People"
-          description="We've lived the frustration of managing clients, deliverables, invoices, and teams across 5 disconnected browser tabs. Eidoncore is the unified operating system we wished existed."
+          description="Eidoncore is an all-in-one AI agency management platform built by agency people, for agency people. We provide a unified operating system for client portals, projects, CRM, invoicing, and MCP AI workflows."
           ctaPrimary={{ label: "Explore Platform", href: "/features/" }}
           ctaSecondary={{ label: "Meet the Team", href: "#leadership" }}
         />

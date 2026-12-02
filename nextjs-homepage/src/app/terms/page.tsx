@@ -56,7 +56,10 @@ export default function TermsPage() {
                 <FileCheck className="w-6 h-6 text-[#3F72AF] shrink-0 mt-0.5" />
                 <div className="text-xs sm:text-sm text-[#64748B]">
                   <strong className="text-[#0F172A] font-semibold block mb-1">Agreement Overview:</strong>
-                  By registering for an account or using Eidoncore software and API endpoints, you agree to be bound by these Terms of Service.
+                  By registering for an account or using Eidoncore software and API endpoints, you agree to be bound by these Terms of Service.{" "}
+                  <span className="block mt-1.5 text-[11px] font-mono text-[#64748B]">
+                    Published by Eidoncore Legal Team · Updated <time dateTime="2026-12-02">December 2, 2026</time>
+                  </span>
                 </div>
               </div>
 

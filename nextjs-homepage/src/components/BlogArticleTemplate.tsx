@@ -71,10 +71,16 @@ export default function BlogArticleTemplate({
         <article className="py-16 md:py-20 bg-white border-b border-[#E7E7EA]">
           <div className="max-w-[820px] mx-auto px-4 sm:px-6">
             <div className="flex flex-wrap items-center justify-between gap-4 pb-8 mb-8 border-b border-[#E7E7EA] text-xs font-mono text-[#64748B]">
-              <div className="flex items-center gap-4">
+              <div className="flex flex-wrap items-center gap-4">
+                <span className="text-[#0F172A] font-semibold">
+                  By{" "}
+                  <Link href="/about/" className="text-[#3F72AF] hover:underline">
+                    Eidoncore Team
+                  </Link>
+                </span>
                 <span className="inline-flex items-center gap-1.5">
                   <Calendar size={13} />
-                  {displayDate}
+                  <time dateTime={isoDate}>Published {displayDate}</time>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <Clock size={13} />
@@ -96,6 +102,7 @@ export default function BlogArticleTemplate({
               className="mb-10"
               items={[
                 keyTakeaway,
+                "Eidoncore unifies 21 agency modules and 111+ MCP AI tools in one workspace, with Free ($0/month), Pro ($29/month for 15 members), and Enterprise ($79/month for unlimited members) plans.",
                 ...sections
                   .slice(0, 3)
                   .map((s) => `${s.heading}: ${s.paragraphs[0]}`),

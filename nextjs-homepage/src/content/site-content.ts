@@ -9,7 +9,7 @@ export const siteContent = {
     eyebrowHref: "#features",
     headline: "Run your AI-powered agency from one platform",
     subheadline:
-      "The all-in-one system for client portals, projects, billing, CRM, and autonomous AI workflows — beautifully unified in a single platform.",
+      "Eidoncore is an all-in-one AI agency management platform that unifies client portals, projects, CRM, Stripe invoicing, and 111+ MCP AI tools in one workspace. Built for digital agencies and consulting firms, plans start at $0/month with a 14-day free Pro trial.",
     ctaPrimary: {
       label: "Start Free Trial →",
       href: "https://register.eidoncore.com/",
@@ -102,7 +102,8 @@ export const siteContent = {
   compare: {
     eyebrow: "Consolidate",
     title: "Replace Your Entire Tool Stack",
-    description: "Stop paying for 6+ separate subscriptions. One Eidoncore plan covers everything.",
+    description:
+      "Eidoncore replaces 6+ separate SaaS tools—including Asana, HubSpot, QuickBooks, PandaDoc, and Zendesk—with one unified agency platform starting at $0/month.",
     savingsNote: "Estimated agency savings: $200+/month",
     rows: [
       { need: "Project Management", traditional: "Asana / Monday.com", eidoncore: "Built-in" },
@@ -120,7 +121,8 @@ export const siteContent = {
   pricing: {
     eyebrow: "Pricing",
     title: "Simple, Transparent Pricing",
-    description: "Start with a 14-day free PRO trial. No credit card required.",
+    description:
+      "Eidoncore offers three transparent plans: Free ($0/month for 2 team members and 3 clients), Pro ($29/month for 15 team members and 50 clients), and Enterprise ($79/month for unlimited seats and full white-labeling), all backed by a 14-day free Pro trial.",
     tiers: [
       {
         name: "Free",

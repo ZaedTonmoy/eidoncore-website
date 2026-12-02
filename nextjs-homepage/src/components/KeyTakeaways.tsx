@@ -3,7 +3,7 @@ import { CheckCircle2 } from "lucide-react";
 
 interface KeyTakeawaysProps {
   title?: string;
-  items: string[];
+  items: React.ReactNode[];
   className?: string;
   compact?: boolean;
 }

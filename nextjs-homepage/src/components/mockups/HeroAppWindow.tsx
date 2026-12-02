@@ -7674,7 +7674,7 @@ export default function HeroAppWindow() {
               {
                 id: "srv-2",
                 title: "Small Managed Hosting",
-                description: "High-speed cloud hosting with SSL, automated backups, and 99.9% uptime guarantee.",
+                description: "High-speed cloud hosting with SSL, automated backups, and monitored cloud uptime.",
                 type: "Recurring",
                 price: "$9.99",
                 period: "/mo",

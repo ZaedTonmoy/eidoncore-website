@@ -74,7 +74,7 @@ export default function TrustBento() {
                 <span className="text-base sm:text-lg text-[#64748B] font-semibold">modules</span>
               </div>
               <p className="mt-2.5 sm:mt-3 text-xs sm:text-sm text-[#64748B] leading-relaxed max-w-md">
-                Run your leads, client portals, projects, invoicing, and AI workflows from a single workspace.
+                Eidoncore combines 21 agency modules—including CRM, white-label client portals, Kanban tasks, Stripe billing, and 111+ MCP AI tools—replacing 6+ separate subscriptions and saving agencies $200+ per month.
               </p>
             </div>
 
