@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
 import { StaggerGroup, StaggerItem } from "@/components/StaggerReveal";
@@ -33,6 +34,15 @@ export default function FAQPage() {
             label: "Start Free Trial",
             href: "https://register.eidoncore.com/",
           }}
+        />
+
+        <KeyTakeaways
+          items={[
+            "Eidoncore offers a permanent Free plan ($0) for solo users plus flat workspace pricing: Pro at $29/mo (15 members) and Enterprise at $79/mo (unlimited members).",
+            "Pro and Enterprise workspaces support custom CNAME domains (e.g., portal.youragency.com) with automated SSL and zero Eidoncore branding.",
+            "After the 14-day Pro trial, workspaces automatically downgrade to Free with zero data loss and no credit card required upfront.",
+            "All workspace data is protected by AES-256 encryption, TLS 1.3, mandatory 2FA policies, and strict multi-tenant isolation.",
+          ]}
         />
 
         {/* Quick Resource Bento Cards (Platform modules box style & slow reveal) */}

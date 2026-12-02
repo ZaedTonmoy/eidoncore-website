@@ -7,6 +7,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import JsonLd from "@/components/JsonLd";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import SectionBadge from "@/components/SectionBadge";
 import AnimatedHeading from "@/components/AnimatedHeading";
 import AnimatedButton from "@/components/AnimatedButton";
@@ -122,6 +123,16 @@ export default function TeamProfileTemplate({ profile }: { profile: LeaderProfil
             </div>
           </div>
         </section>
+
+        <KeyTakeaways
+          items={[
+            `${profile.name} serves as ${profile.role} at Eidoncore, Inc., founded in 2024.`,
+            profile.bio,
+            ...profile.focusAreas
+              .slice(0, 2)
+              .map((area) => `${area.title}: ${area.description}`),
+          ]}
+        />
 
         {/* Key Focus Areas */}
         <section className="py-16 md:py-24 bg-white border-b border-[#E7E7EA]">

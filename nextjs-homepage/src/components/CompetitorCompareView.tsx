@@ -10,6 +10,7 @@ import Testimonials from "@/components/Testimonials";
 import AnimatedHeading from "@/components/AnimatedHeading";
 import AnimatedButton from "@/components/AnimatedButton";
 import SectionBadge from "@/components/SectionBadge";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import Link from "next/link";
 import { Check, X, ArrowRight } from "lucide-react";
 
@@ -211,6 +212,15 @@ export default function CompetitorCompareView({ slug }: { slug: string }) {
             label: "View All Competitors",
             href: "/compare/",
           }}
+        />
+
+        <KeyTakeaways
+          items={[
+            `Eidoncore vs ${comp.name}: ${comp.summary}`,
+            `Pricing model: Eidoncore offers a permanent Free plan ($0), Pro at $29/mo (15 team members), and Enterprise at $79/mo (unlimited team members) with zero per-seat fees.`,
+            comp.pricingComparison || comp.eidoncoreAdvantage,
+            "Eidoncore unifies 21 native agency modules, custom CNAME white-label portals, and 111+ MCP AI Workspace tools in one shared database.",
+          ]}
         />
 
         {/* Feature Comparison Table */}

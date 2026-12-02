@@ -4,6 +4,7 @@ import React from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
 import { StaggerGroup, StaggerItem } from "@/components/StaggerReveal";
@@ -108,6 +109,15 @@ export default function BlogPage() {
           eyebrow="The Agency Playbook"
           title="Agency Insights & Playbooks"
           description="Practical guides on agency operations, white-label client portals, automated onboarding, and AI workflows."
+        />
+
+        <KeyTakeaways
+          items={[
+            "Consolidating 5+ disconnected agency tools into one operating system cuts SaaS overhead and keeps client, project, and invoice records synchronized.",
+            "White-label client portals with custom CNAME domains reduce client status emails and centralize file approvals, tickets, and payments.",
+            "Tracking utilization rate, effective hourly rate, and gross delivery margin helps agencies scale profitably past $1M ARR.",
+            "Model Context Protocol (MCP) connects AI assistants like Claude and Cursor directly to 111+ live agency tools with role-based OAuth 2.1 controls.",
+          ]}
         />
 
         {/* Blog Post Grid (Platform modules box style & slow reveal) */}

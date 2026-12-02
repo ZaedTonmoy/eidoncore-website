@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SectionBadge from "@/components/SectionBadge";
 import JsonLd from "@/components/JsonLd";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import { getArticleSchema } from "@/lib/schema";
 import docsDataRaw from "@/data/docs.json";
 import {
@@ -600,6 +601,15 @@ export default function DocsPage() {
               </div>
 
               {/* Article Content Rendered Markdown */}
+              <KeyTakeaways
+                compact
+                className="mb-8"
+                items={[
+                  `Guide ${activeIndex + 1} of ${docsData.length} in the ${activeArticle.category} section of Eidoncore Documentation.`,
+                  "Eidoncore unifies 21 agency modules—CRM, client portals, projects, billing, and MCP AI workflows—on one workspace.",
+                  "All workspaces include OAuth 2.1 PKCE security, custom CNAME white-label support, and flat $0 / $29 / $79 monthly pricing.",
+                ]}
+              />
               <div
                 onClick={handleArticleClick}
                 dangerouslySetInnerHTML={{ __html: renderedHtml }}

@@ -5,6 +5,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
 import Testimonials from "@/components/Testimonials";
@@ -64,6 +65,15 @@ export default function ContactPage() {
           eyebrow="Direct Agency Support"
           title="Let's Talk About Your Agency"
           description="Have questions about modules, custom enterprise setups, or looking for a live product demo? Our team is here to help."
+        />
+
+        <KeyTakeaways
+          items={[
+            "Reach Eidoncore support and sales directly at hello@eidoncore.com for product questions, enterprise onboarding, or custom migration assistance.",
+            "Free migration assistance is included for Pro ($29/mo) and Enterprise ($79/mo) plans to import clients, projects, tasks, and invoices.",
+            "Every new workspace includes a 14-day Pro trial with full access to all 21 modules and no credit card required.",
+            "Enterprise workspaces include custom CNAME white-label domains, unlimited team members, and dedicated 24/7 SLA support.",
+          ]}
         />
 
         {/* Contact Form & Info Grid */}

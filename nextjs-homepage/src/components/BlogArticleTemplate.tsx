@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
 import CTA from "@/components/CTA";
 import JsonLd from "@/components/JsonLd";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import { getBlogPostingSchema, getFAQSchema } from "@/lib/schema";
 import { ArrowLeft, Calendar, Clock, ArrowRight } from "lucide-react";
 
@@ -90,14 +91,16 @@ export default function BlogArticleTemplate({
             </div>
 
             {/* Direct Answer / AEO Summary Box */}
-            <div className="mb-10 rounded-2xl border border-[#3F72AF]/20 bg-[#F8FAFC] p-6">
-              <p className="text-xs font-mono uppercase tracking-wider text-[#3F72AF] font-semibold mb-2">
-                Key Takeaway
-              </p>
-              <p className="text-sm sm:text-base text-[#0F172A] leading-relaxed font-medium">
-                {keyTakeaway}
-              </p>
-            </div>
+            <KeyTakeaways
+              compact
+              className="mb-10"
+              items={[
+                keyTakeaway,
+                ...sections
+                  .slice(0, 3)
+                  .map((s) => `${s.heading}: ${s.paragraphs[0]}`),
+              ]}
+            />
 
             <div className="space-y-10">
               {sections.map((section) => (

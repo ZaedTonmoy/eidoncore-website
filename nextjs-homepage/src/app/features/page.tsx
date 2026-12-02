@@ -5,6 +5,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
 import { StaggerGroup, StaggerItem } from "@/components/StaggerReveal";
@@ -290,6 +291,15 @@ export default function FeaturesPage() {
             </div>
           </div>
         </InnerHero>
+
+        <KeyTakeaways
+          items={[
+            "Eidoncore unifies 21 agency modules across Core Workspace, Project Delivery, Client Portal, Revenue & Billing, and Automation & AI.",
+            "Every module shares one database so leads, proposals, projects, tasks, time logs, tickets, and Stripe invoices stay automatically synchronized.",
+            "The AI Workspace exposes 111+ native Model Context Protocol (MCP) tools secured by OAuth 2.1 PKCE for Claude, Cursor, and Windsurf.",
+            "All 21 modules are included under flat workspace pricing ($0 Free, $29/mo Pro, $79/mo Enterprise) with zero per-seat charges.",
+          ]}
+        />
 
         {/* Category Pill Filters */}
         <section className="py-6 border-b border-[#E7E7EA] bg-[#F8FAFC] sticky top-16 z-30 backdrop-blur-md bg-white/90">

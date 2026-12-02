@@ -4,6 +4,7 @@ import React from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
 import JsonLd from "@/components/JsonLd";
@@ -35,6 +36,15 @@ export default function PrivacyPage() {
           eyebrow="Data Protection & Governance"
           title="Privacy Policy"
           description="Last updated: March 1, 2026. At Eidoncore, your privacy matters. We maintain strict tenant isolation, zero third-party tracking, and GDPR-compliant data standards."
+        />
+
+        <KeyTakeaways
+          items={[
+            "Eidoncore enforces strict multi-tenant data isolation so client, project, and billing records are scoped exclusively to your agency workspace.",
+            "All credit card and payment processing runs directly through Stripe; zero cardholder details are stored on Eidoncore servers.",
+            "Email add-on and browser extension integrations only access messages you explicitly open or choose to save, never scanning your full mailbox.",
+            "Workspace data is encrypted in transit (TLS 1.3) and at rest (AES-256) with GDPR-aligned export and deletion controls.",
+          ]}
         />
 
         {/* Legal Prose Content */}

@@ -4,6 +4,7 @@ import React from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
 import { StaggerGroup, StaggerItem } from "@/components/StaggerReveal";
@@ -35,6 +36,15 @@ export default function PartnersPage() {
             label: "Explore Features",
             href: "/features/",
           }}
+        />
+
+        <KeyTakeaways
+          items={[
+            "Eidoncore Partners earn up to 30% recurring monthly commissions for the lifetime of every referred agency workspace.",
+            "Agencies you refer gain 21 unified modules—white-label portals, CRM, projects, invoicing, and 111+ MCP AI tools—at flat $29–$79/mo pricing.",
+            "Zero minimum referral quotas and dedicated partner onboarding support make it easy for consultants, creators, and dev shops to participate.",
+            "Partner referrals start with a 14-day free Pro trial with no credit card required, increasing conversion from trial to paid.",
+          ]}
         />
 
         {/* Stats Strip */}

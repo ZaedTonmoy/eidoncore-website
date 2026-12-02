@@ -4,6 +4,7 @@ import React from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
 import JsonLd from "@/components/JsonLd";
@@ -109,6 +110,15 @@ export default function ChangelogPage() {
             label: "Read Documentation",
             href: "/docs/",
           }}
+        />
+
+        <KeyTakeaways
+          items={[
+            "v2.4.0 (September 2026) introduced the AI Workspace with 111+ native Model Context Protocol (MCP) tools and OAuth 2.1 PKCE security.",
+            "v2.3.0 (August 2026) launched White-Label CNAME custom domains with automated Let's Encrypt SSL and custom SMTP email routing.",
+            "v2.2.0 (July 2026) added recurring retainer billing with direct Stripe Connect payouts across 135+ currencies and automated dunning.",
+            "Every release ships across all 21 Eidoncore modules without requiring extra add-on subscriptions or per-seat upgrades.",
+          ]}
         />
 
         {/* Release Timeline (Platform modules box style & slow reveal) */}

@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
 import Testimonials from "@/components/Testimonials";
@@ -145,6 +146,15 @@ export default function DemoPage() {
             label: "Book Live 1-on-1 Demo",
             href: "/contact/",
           }}
+        />
+
+        <KeyTakeaways
+          items={[
+            "The 7-step interactive tour walks through the complete agency lifecycle: intake, proposals, CRM, Kanban delivery, client portals, invoicing, and AI Workspace.",
+            "Approved proposals with digital e-signatures automatically convert into active projects and Stripe-ready milestone invoices.",
+            "Clients collaborate inside your custom CNAME white-label portal without ever seeing Eidoncore branding.",
+            "Start a 14-day free Pro trial at register.eidoncore.com with zero credit card required and full access to all 21 modules.",
+          ]}
         />
 
         {/* 7 Steps Horizontal Navigation Bar */}

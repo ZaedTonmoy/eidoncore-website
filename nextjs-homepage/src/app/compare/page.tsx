@@ -5,6 +5,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
 import Testimonials from "@/components/Testimonials";
@@ -118,6 +119,15 @@ export default function ComparePage() {
           description="See exactly how Eidoncore stacks up against alternative agency platforms. Honest, feature-by-feature breakdowns to help your agency choose with confidence."
           ctaPrimary={{ label: "Start 14-Day Free Trial →", href: "https://register.eidoncore.com/" }}
           ctaSecondary={{ label: "View Pricing", href: "/pricing/" }}
+        />
+
+        <KeyTakeaways
+          items={[
+            "Eidoncore replaces fragmented agency stacks with 21 native modules under flat pricing: $0 Free, $29/mo Pro (15 members), and $79/mo Enterprise (unlimited members).",
+            "Unlike per-seat tools such as Scoro, Productive, or Teamwork, Eidoncore charges zero per-user fees as your agency scales.",
+            "Unlike freelancer-focused tools such as Bonsai or HoneyBook, Eidoncore includes multi-member role permissions, Kanban sprints, and CNAME white-label portals.",
+            "Eidoncore is the only agency OS with a built-in 111+ tool MCP AI Workspace for Claude, Cursor, and Windsurf.",
+          ]}
         />
 
         {/* Competitor Overview Cards */}

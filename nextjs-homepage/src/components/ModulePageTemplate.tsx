@@ -17,6 +17,7 @@ import AnimatedImage from "@/components/AnimatedImage";
 import BlendedFeaturePreview from "@/components/BlendedFeaturePreview";
 import ScreenshotComingSoon from "@/components/ScreenshotComingSoon";
 import JsonLd from "@/components/JsonLd";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import { getServiceSchema } from "@/lib/schema";
 import { Check, ArrowRight, Sparkles } from "lucide-react";
 
@@ -113,6 +114,15 @@ export default function ModulePageTemplate({
             label: "Explore All Modules",
             href: "/features/",
           }}
+        />
+
+        <KeyTakeaways
+          items={[
+            `Eidoncore ${name} is included across all 21 unified agency modules with zero per-seat fees on Enterprise ($79/mo) and flat $29/mo Pro plans.`,
+            description,
+            ...(features[0] ? [`Core capability: ${features[0].title} — ${features[0].description}`] : []),
+            "Every workspace supports white-label custom CNAME domains, Stripe billing integration, and 111+ MCP AI Workspace tools secured by OAuth 2.1.",
+          ]}
         />
 
         {/* Custom Section (e.g. for AI Workspace interactive tab or role matrix) */}

@@ -6,6 +6,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
 import Testimonials from "@/components/Testimonials";
@@ -98,6 +99,15 @@ export default function AboutPage() {
           description="We've lived the frustration of managing clients, deliverables, invoices, and teams across 5 disconnected browser tabs. Eidoncore is the unified operating system we wished existed."
           ctaPrimary={{ label: "Explore Platform", href: "/features/" }}
           ctaSecondary={{ label: "Meet the Team", href: "#leadership" }}
+        />
+
+        <KeyTakeaways
+          items={[
+            "Eidoncore, Inc. was founded in 2024 by Zaed Bin Abedin Tonmoy and Md Sakib Shahariar Tanoy to eliminate tool sprawl for digital agencies.",
+            "The platform unifies 21 agency modules—CRM, white-label client portals, project tracking, invoicing, and AI workflows—on a single shared database.",
+            "Flat workspace pricing ($0 Free, $29/mo Pro for 15 members, $79/mo Enterprise for unlimited members) eliminates per-seat SaaS taxes.",
+            "Built-in MCP AI Workspace connects Claude, Cursor, and Windsurf with 111+ native agency tools secured by OAuth 2.1 PKCE.",
+          ]}
         />
 
         {/* Origin Story / The Problem */}

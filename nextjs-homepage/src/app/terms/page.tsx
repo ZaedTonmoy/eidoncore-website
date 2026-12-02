@@ -4,6 +4,7 @@ import React from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import FAQSection from "@/components/FAQSection";
 import JsonLd from "@/components/JsonLd";
@@ -35,6 +36,15 @@ export default function TermsPage() {
           eyebrow="Legal Agreement"
           title="Terms of Service"
           description="Last updated: March 1, 2026. Please read these terms carefully before accessing or using Eidoncore's agency management platform and API services."
+        />
+
+        <KeyTakeaways
+          items={[
+            "Your agency retains 100% ownership of all client records, deliverables, invoices, and files uploaded to your Eidoncore workspace.",
+            "Subscriptions are billed monthly or annually at flat workspace rates ($0 Free, $29/mo Pro, $79/mo Enterprise) with zero long-term lock-in.",
+            "API and MCP AI Workspace access uses OAuth 2.1 PKCE and role-scoped permissions governed by your workspace administrators.",
+            "Workspaces can be exported or cancelled at any time; questions regarding terms can be sent to hello@eidoncore.com.",
+          ]}
         />
 
         {/* Terms Body */}
