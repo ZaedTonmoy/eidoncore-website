@@ -325,24 +325,18 @@ export default function ComparePage() {
                 </p>
               </div>
               <div className="flex flex-wrap gap-3 text-xs font-semibold">
-                <Link
-                  href="/compare/productive/"
-                  className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1"
-                >
-                  Eidoncore vs Productive <ArrowRight size={12} />
-                </Link>
-                <Link
-                  href="/compare/scoro/"
-                  className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1"
-                >
-                  Eidoncore vs Scoro <ArrowRight size={12} />
-                </Link>
-                <Link
-                  href="/compare/teamwork/"
-                  className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1"
-                >
-                  Eidoncore vs Teamwork.com <ArrowRight size={12} />
-                </Link>
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/compare/productive/">Eidoncore vs Productive</Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/compare/scoro/">Eidoncore vs Scoro</Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/compare/teamwork/">Eidoncore vs Teamwork.com</Link>
+                  <ArrowRight size={12} />
+                </span>
               </div>
             </div>
           </div>

@@ -330,18 +330,30 @@ export default function CompetitorCompareView({ slug }: { slug: string }) {
               )}
 
               <div className="mt-6 pt-6 border-t border-[#E2E8F0] flex flex-wrap items-center gap-4 text-xs font-medium text-[#3F72AF]">
-                <Link href="/pricing/" className="inline-flex items-center gap-1 hover:underline">
-                  View Flat Pricing <ArrowRight size={12} />
-                </Link>
-                <Link href="/portal/" className="inline-flex items-center gap-1 hover:underline">
-                  White-Label Client Portal <ArrowRight size={12} />
-                </Link>
-                <Link href="/projects/" className="inline-flex items-center gap-1 hover:underline">
-                  Project Management <ArrowRight size={12} />
-                </Link>
-                <Link href="/ai-workspace/" className="inline-flex items-center gap-1 hover:underline">
-                  AI Workspace (MCP) <ArrowRight size={12} />
-                </Link>
+                <span className="inline-flex items-center gap-1">
+                  <Link href="/pricing/" className="hover:underline">
+                    View Flat Pricing
+                  </Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <Link href="/portal/" className="hover:underline">
+                    White-Label Client Portal
+                  </Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <Link href="/projects/" className="hover:underline">
+                    Project Management
+                  </Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <Link href="/ai-workspace/" className="hover:underline">
+                    AI Workspace (MCP)
+                  </Link>
+                  <ArrowRight size={12} />
+                </span>
               </div>
             </div>
           </div>
