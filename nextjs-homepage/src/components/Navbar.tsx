@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown } from "lucide-react";
 import AnimatedButton from "./AnimatedButton";
+import EidoncoreLogo from "./EidoncoreLogo";
 
 type NavDropdownId = "features" | "use-cases";
 
@@ -113,13 +114,7 @@ export default function Navbar() {
       <div className="w-full max-w-[1240px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center group py-1 rounded-md" aria-label="Eidoncore home">
-          <img
-            src="/images/Eidoncore-Logo.webp"
-            alt="Eidoncore"
-            width={98}
-            height={28}
-            className="h-6 sm:h-7 w-auto object-contain group-hover:opacity-85 transition-opacity duration-200"
-          />
+          <EidoncoreLogo className="w-7 h-6 sm:w-8 sm:h-7 text-[#0B0B0F] group-hover:opacity-85 transition-opacity duration-200" />
         </Link>
 
         {/* Desktop navigation */}

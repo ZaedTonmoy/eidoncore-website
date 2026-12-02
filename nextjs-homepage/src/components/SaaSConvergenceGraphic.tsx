@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import Image from "next/image";
+import EidoncoreLogo from "./EidoncoreLogo";
 
 interface ToolItem {
   id: string;
@@ -223,15 +223,8 @@ export default function SaaSConvergenceGraphic() {
 
         {/* Center Glass Core */}
         <div className="relative w-[92px] h-[92px] sm:w-32 sm:h-32 rounded-2xl sm:rounded-3xl bg-white/95 backdrop-blur-md border-2 border-slate-200/90 shadow-2xl p-2 sm:p-3.5 flex flex-col items-center justify-center gap-0.5 sm:gap-1 hover:border-[#3F72AF] hover:scale-105 transition-all duration-300 group cursor-default">
-          <div className="relative w-8 h-8 sm:w-14 sm:h-14">
-            <Image
-              src="/images/logo.png"
-              alt="Eidoncore Logo Mark"
-              width={56}
-              height={56}
-              className="w-full h-full object-contain"
-              priority
-            />
+          <div className="relative flex items-center justify-center w-8 h-8 sm:w-12 sm:h-12">
+            <EidoncoreLogo className="w-7 h-6 sm:w-10 sm:h-9 text-[#0B0B0F]" />
           </div>
           <span className="text-[11px] sm:text-sm font-extrabold tracking-tight text-slate-900 group-hover:text-[#3F72AF] transition-colors whitespace-nowrap">
             Eidoncore

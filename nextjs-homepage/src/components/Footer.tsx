@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { siteContent } from "@/content/site-content";
 import { ShieldCheck } from "lucide-react";
+import EidoncoreLogo from "./EidoncoreLogo";
 
 export default function Footer() {
   const { logo, columns, legal } = siteContent.footer;
@@ -18,13 +19,7 @@ export default function Footer() {
           {/* Logo column */}
           <div className="col-span-2 flex flex-col gap-3">
             <div className="flex items-center">
-              <img
-                src="/images/Eidoncore-Logo.webp"
-                alt="Eidoncore"
-                width={98}
-                height={28}
-                className="h-7 w-auto object-contain"
-              />
+              <EidoncoreLogo className="w-8 h-7 text-[#0B0B0F]" />
             </div>
             <p className="text-[#64748B] text-[13px] leading-relaxed max-w-sm mt-1">
               {logo.tagline}
