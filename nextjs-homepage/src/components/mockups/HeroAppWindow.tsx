@@ -232,6 +232,42 @@ export default function HeroAppWindow() {
   const [invoiceSearch, setInvoiceSearch] = useState("");
   const [reminderBannerDismissed, setReminderBannerDismissed] = useState(false);
   const [selectedInvoiceId, setSelectedInvoiceId] = useState<string>("INV-2026-0017");
+  const [clockData, setClockData] = useState({
+    greeting: "Good Morning",
+    localTime: "09:42:18",
+    utcTime: "03:42:18",
+    dayOfMonth: 3,
+    daysInMonth: 31,
+    monthRange: "Dec 1 – 31, 2026",
+    todayShort: "Dec 3",
+    last14Range: "Nov 20 – Dec 3",
+  });
+
+  useEffect(() => {
+    const updateClock = () => {
+      const now = new Date();
+      const h = now.getHours();
+      const greeting = h < 12 ? "Good Morning" : h < 17 ? "Good Afternoon" : "Good Evening";
+      const pad = (n: number) => String(n).padStart(2, "0");
+      const localTime = `${pad(h)}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+      const utcTime = `${pad(now.getUTCHours())}:${pad(now.getUTCMinutes())}:${pad(now.getUTCSeconds())}`;
+      const year = now.getFullYear();
+      const month = now.getMonth();
+      const dayOfMonth = now.getDate();
+      const daysInMonth = new Date(year, month + 1, 0).getDate();
+      const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+      const monthName = monthNames[month];
+      const monthRange = `${monthName} 1 – ${daysInMonth}, ${year}`;
+      const todayShort = `${monthName} ${dayOfMonth}`;
+      const past14 = new Date(now);
+      past14.setDate(now.getDate() - 13);
+      const last14Range = `${monthNames[past14.getMonth()]} ${past14.getDate()} – ${todayShort}`;
+      setClockData({ greeting, localTime, utcTime, dayOfMonth, daysInMonth, monthRange, todayShort, last14Range });
+    };
+    updateClock();
+    const id = setInterval(updateClock, 1000);
+    return () => clearInterval(id);
+  }, []);
 
   const initialInvoices: InvoiceItem[] = [
     {
@@ -1818,7 +1854,7 @@ export default function HeroAppWindow() {
                       Mission Control
                     </div>
                     <p className="mt-1 text-[10.5px] sm:text-[11px] text-[#94A3B8] max-w-xl leading-normal">
-                      <strong className="text-white font-semibold">Good Morning, Julian.</strong> Revenue, delivery and priorities at a glance.
+                      <strong className="text-white font-semibold">{clockData.greeting}, Julian.</strong> Revenue, delivery and priorities at a glance.
                     </p>
                   </div>
 
@@ -1826,35 +1862,35 @@ export default function HeroAppWindow() {
                   <div className="flex items-center gap-3.5 sm:gap-6 font-mono text-slate-400 text-xs shrink-0 pt-0.5 lg:pt-0">
                     {/* Local Clock */}
                     <div className="flex flex-col">
-                      <span className="text-[7.5px] sm:text-[8px] uppercase tracking-wider text-[#94A3B8]">LOCAL · GMT+6</span>
-                      <span className="text-sm sm:text-[20px] font-bold text-white tracking-wide mt-0.5">00:49:52</span>
+                      <span className="text-[7.5px] sm:text-[8px] uppercase tracking-wider text-[#94A3B8]">LOCAL</span>
+                      <span className="text-sm sm:text-[20px] font-bold text-white tracking-wide mt-0.5">{clockData.localTime}</span>
                     </div>
 
                     {/* UTC Clock */}
                     <div className="flex flex-col border-l border-[#282C35] pl-3.5 sm:pl-6">
                       <span className="text-[7.5px] sm:text-[8px] uppercase tracking-wider text-[#94A3B8]">UTC</span>
-                      <span className="text-sm sm:text-[20px] font-bold text-slate-200 tracking-wide mt-0.5">18:49:52</span>
+                      <span className="text-sm sm:text-[20px] font-bold text-slate-200 tracking-wide mt-0.5">{clockData.utcTime}</span>
                     </div>
 
                     {/* Window UTC Progress */}
                     <div className="hidden sm:flex flex-col border-l border-[#282C35] pl-5 sm:pl-6">
                       <div className="flex items-center justify-between gap-3 text-[8px] uppercase tracking-wider">
                         <span className="text-[#94A3B8]">WINDOW · UTC</span>
-                        <span className="text-[#94A3B8] font-semibold">Day 8 of 31</span>
+                        <span className="text-[#94A3B8] font-semibold">Day {clockData.dayOfMonth} of {clockData.daysInMonth}</span>
                       </div>
                       <div className="flex items-center justify-between gap-2 mt-0.5">
                         <span className="text-[12px] font-bold text-white">This Month</span>
-                        <span className="text-[9.5px] text-[#94A3B8]">Oct 1 – 31, 2026</span>
+                        <span className="text-[9.5px] text-[#94A3B8]">{clockData.monthRange}</span>
                       </div>
-                      {/* Segment progress bar: exactly 31 day segments */}
+                      {/* Segment progress bar */}
                       <div className="flex gap-[2px] mt-1.5">
-                        {[...Array(31)].map((_, i) => (
+                        {[...Array(clockData.daysInMonth)].map((_, i) => (
                           <div
                             key={i}
                             className={`h-[4px] w-[4px] rounded-[1px] ${
-                              i < 7
+                              i < clockData.dayOfMonth - 1
                                 ? "bg-[#34363C]"
-                                : i === 7
+                                : i === clockData.dayOfMonth - 1
                                 ? "bg-[#818CF8]"
                                 : "bg-[#1A1D24]"
                             }`}
@@ -2166,7 +2202,7 @@ export default function HeroAppWindow() {
                     Finance
                   </div>
                   <span className="text-xs text-[#64748B]">
-                    This Month · Oct 1 – 31, 2026
+                    This Month · {clockData.monthRange}
                   </span>
                   <div className="h-px bg-slate-200/80 flex-1 ml-1" />
                 </div>
@@ -2788,7 +2824,7 @@ export default function HeroAppWindow() {
                             <span className="text-[#64748B]">Solari Logistics</span>
                           </div>
                           <div className="flex items-center gap-3 font-mono">
-                            <span className="text-[#64748B] text-[11px]">Oct 16</span>
+                            <span className="text-[#64748B] text-[11px]">In 5 days</span>
                             <span className="font-bold text-[#0F172A]">$14,500</span>
                           </div>
                         </div>
@@ -3106,7 +3142,7 @@ export default function HeroAppWindow() {
                           </div>
                         </div>
 
-                        {/* Gauge 2: Projects on track (100%) */}
+                        {/* Gauge 2: Projects on track (67% - 2 of 3 on track, 1 critical) */}
                         <div className="p-3 bg-slate-50/70 border border-slate-200/80 rounded-xl flex flex-col items-center justify-between text-center">
                           <div className="w-full flex items-center justify-between text-[11px] font-semibold text-[#0F172A]">
                             <span className="truncate">Projects on track</span>
@@ -3129,12 +3165,13 @@ export default function HeroAppWindow() {
                                 stroke="#3B82F6"
                                 strokeWidth="6"
                                 strokeLinecap="round"
+                                strokeDasharray="73.3 110"
                               />
                               <line
                                 x1="50"
                                 y1="50"
-                                x2="82"
-                                y2="50"
+                                x2="66"
+                                y2="22"
                                 stroke="#0F172A"
                                 strokeWidth="2.5"
                                 strokeLinecap="round"
@@ -3146,13 +3183,13 @@ export default function HeroAppWindow() {
                             </svg>
                           </div>
 
-                          <div className="text-xl font-black text-[#0F172A] leading-none">100%</div>
+                          <div className="text-xl font-black text-[#0F172A] leading-none">67%</div>
                           <span className="text-[9.5px] text-[#64748B] mt-1 leading-tight">
-                            3 of 3 projects are on <b className="text-emerald-600 font-semibold">track</b>.
+                            2 of 3 projects are on <b className="text-emerald-600 font-semibold">track</b>.
                           </span>
                           <div className="mt-2 pt-2 border-t border-slate-200/80 w-full flex items-center justify-between text-[10px] text-[#64748B]">
                             <span>At risk / Off track</span>
-                            <span className="font-mono font-bold text-[#0F172A]">0 / 0</span>
+                            <span className="font-mono font-bold text-red-600">0 / 1</span>
                           </div>
                         </div>
 
@@ -3304,7 +3341,7 @@ export default function HeroAppWindow() {
                             OCT
                             {/* Today Tag */}
                             <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#0F172A] text-white text-[8px] font-bold px-1.5 py-0.2 rounded-full whitespace-nowrap shadow-2xs z-20">
-                              Today · Oct 8
+                              Today · {clockData.todayShort}
                             </div>
                           </span>
                           <span>NOV</span>
@@ -3499,7 +3536,7 @@ export default function HeroAppWindow() {
                                 HIPAA compliance audit trail viewer for clinic adm...
                               </span>
                               <span className="text-[9.5px] font-mono font-bold text-red-600 shrink-0 ml-1">
-                                Oct 8
+                                Due today
                               </span>
                             </div>
                             <div className="flex items-center gap-1.5 text-[10px] text-[#64748B]">
@@ -3516,7 +3553,7 @@ export default function HeroAppWindow() {
                                 Automated geofence exit push notification latenc...
                               </span>
                               <span className="text-[9.5px] font-mono font-bold text-red-600 shrink-0 ml-1">
-                                Oct 8
+                                Due today
                               </span>
                             </div>
                             <div className="flex items-center gap-1.5 text-[10px] text-[#64748B]">
@@ -3533,7 +3570,7 @@ export default function HeroAppWindow() {
                                 Robot emergency stop (E-STOP) physical button ...
                               </span>
                               <span className="text-[9.5px] font-mono font-bold text-red-600 shrink-0 ml-1">
-                                Oct 8
+                                Due today
                               </span>
                             </div>
                             <div className="flex items-center gap-1.5 text-[10px] text-[#64748B]">
@@ -3569,7 +3606,7 @@ export default function HeroAppWindow() {
                     Crew & throughput
                   </div>
                   <span className="text-xs text-[#64748B]">
-                    Last 14 days · Sep 25 – Oct 8
+                    Last 14 days · {clockData.last14Range}
                   </span>
                 </div>
 

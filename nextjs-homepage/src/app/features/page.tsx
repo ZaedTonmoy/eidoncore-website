@@ -7,7 +7,6 @@ import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
-import FAQSection from "@/components/FAQSection";
 import { StaggerGroup, StaggerItem } from "@/components/StaggerReveal";
 import AnimatedHeading from "@/components/AnimatedHeading";
 import AnimatedText from "@/components/AnimatedText";
@@ -400,7 +399,7 @@ export default function FeaturesPage() {
                 <div>
                   <h2 className="text-lg font-bold text-[#0F172A]">Save $200+/Month</h2>
                   <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
-                    Replace separate subscriptions for ClickUp, QuickBooks, HubSpot, HoneyBook, and Slack bots. One unified subscription covers your full agency.
+                    Replace 6 separate subscriptions (Asana, HubSpot, QuickBooks, PandaDoc, Notion, and Zendesk) based on typical 5-seat agency pricing. One flat subscription covers your full agency.
                   </p>
                 </div>
               </div>
@@ -433,8 +432,6 @@ export default function FeaturesPage() {
         </section>
 
         {/* Unified FAQ Section */}
-        <FAQSection />
-
         {/* Global CTA Section */}
         <CTA />
       </main>

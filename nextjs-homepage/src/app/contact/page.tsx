@@ -7,7 +7,6 @@ import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
-import FAQSection from "@/components/FAQSection";
 import Testimonials from "@/components/Testimonials";
 import AnimatedHeading from "@/components/AnimatedHeading";
 import AnimatedText from "@/components/AnimatedText";
@@ -246,7 +245,7 @@ export default function ContactPage() {
                       <div>
                         <h3 className="text-xs font-bold text-[#0F172A]">Live Support Hours</h3>
                         <p className="text-xs text-[#64748B]">
-                          Mon – Fri, 9am – 6pm EST (Average response &lt; 4 hours)
+                          Mon – Fri, 9am – 6pm EST (Average response &lt; 4 hours · 24/7 SLA for Enterprise)
                         </p>
                       </div>
                     </div>
@@ -309,8 +308,6 @@ export default function ContactPage() {
         </section>
 
         {/* Unified FAQ Section */}
-        <FAQSection />
-
         {/* Testimonials */}
         <Testimonials />
 

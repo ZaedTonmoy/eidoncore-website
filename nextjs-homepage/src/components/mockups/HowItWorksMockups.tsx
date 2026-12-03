@@ -1090,24 +1090,24 @@ export function MissionControlMockup() {
               {/* Local Clock */}
               <div className="flex flex-col">
                 <span className="text-[7.5px] sm:text-[8px] uppercase tracking-wider text-[#94A3B8]">LOCAL · GMT+6</span>
-                <span className="text-sm sm:text-[20px] font-bold text-white tracking-wide mt-0.5">00:49:52</span>
+                <span className="text-sm sm:text-[20px] font-bold text-white tracking-wide mt-0.5">09:42:18</span>
               </div>
 
               {/* UTC Clock */}
               <div className="flex flex-col border-l border-[#282C35] pl-3.5 sm:pl-6">
                 <span className="text-[7.5px] sm:text-[8px] uppercase tracking-wider text-[#94A3B8]">UTC</span>
-                <span className="text-sm sm:text-[20px] font-bold text-slate-200 tracking-wide mt-0.5">18:49:52</span>
+                <span className="text-sm sm:text-[20px] font-bold text-slate-200 tracking-wide mt-0.5">03:42:18</span>
               </div>
 
               {/* Window UTC Progress */}
               <div className="hidden sm:flex flex-col border-l border-[#282C35] pl-4 sm:pl-6">
                 <div className="flex items-center justify-between gap-3 text-[8px] uppercase tracking-wider">
                   <span className="text-[#94A3B8]">WINDOW · UTC</span>
-                  <span className="text-[#94A3B8] font-semibold">Day 8 of 31</span>
+                  <span className="text-[#94A3B8] font-semibold">Day 3 of 31</span>
                 </div>
                 <div className="flex items-center justify-between gap-2 mt-0.5">
                   <span className="text-[12px] font-bold text-white">This Month</span>
-                  <span className="text-[9.5px] text-[#94A3B8]">Oct 1 – 31, 2026</span>
+                  <span className="text-[9.5px] text-[#94A3B8]">Current Month</span>
                 </div>
                 {/* Segment progress bar: exactly 31 day segments */}
                 <div className="flex gap-[2px] mt-1.5">

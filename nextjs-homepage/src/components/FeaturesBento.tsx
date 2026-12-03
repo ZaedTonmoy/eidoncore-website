@@ -112,7 +112,7 @@ export default function FeaturesBento() {
             <div>
               <div className="flex items-center justify-between mb-5">
                 <span className="text-[10.5px] font-mono bg-[#38BDF8]/20 text-[#38BDF8] border border-[#38BDF8]/30 px-2.5 py-0.5 rounded-full font-bold whitespace-nowrap shrink-0">
-                  +11 MORE
+                  +14 MORE
                 </span>
                 <Sparkles size={16} className="text-[#38BDF8]" />
               </div>

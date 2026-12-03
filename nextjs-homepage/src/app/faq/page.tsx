@@ -6,10 +6,39 @@ import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
-import FAQSection from "@/components/FAQSection";
+import FAQSection, { type FAQItem } from "@/components/FAQSection";
+import { siteContent } from "@/content/site-content";
 import { StaggerGroup, StaggerItem } from "@/components/StaggerReveal";
 import AnimatedHeading from "@/components/AnimatedHeading";
 import { HelpCircle, MessageSquare, Mail, Sparkles, ArrowRight, ShieldCheck } from "lucide-react";
+
+const EXTENDED_FAQS: FAQItem[] = [
+  ...siteContent.faq.items,
+  {
+    q: "How many team members and clients are included on the Free plan?",
+    a: "The Free plan ($0/month) includes up to 2 team members, 3 client organizations, and 5 active projects with no credit card required.",
+  },
+  {
+    q: "What are your support hours and SLA options?",
+    a: "Free plans include community support. Pro plans ($29/mo) include standard support Mon–Fri, 9am–6pm EST with an average response time under 4 hours. Enterprise plans ($79/mo) include dedicated 24/7 SLA support.",
+  },
+  {
+    q: "How do client payments and Stripe Connect payouts work?",
+    a: "Connect your own Stripe account via Stripe Connect so client invoice payments and recurring retainers go directly to your agency's bank account with zero Eidoncore transaction markup.",
+  },
+  {
+    q: "How does Eidoncore secure MCP AI assistant access?",
+    a: "AI connections to Claude, Cursor, or other MCP clients use OAuth 2.1 with PKCE, scoped permissions, and role-based access control so AI agents can only access what the authenticated user is permitted to see.",
+  },
+  {
+    q: "Do my clients have to pay for portal seats?",
+    a: "No. Client portal users are never billed as team seats. Your clients log in to your white-labeled portal to review deliverables, approve proposals, pay invoices, and submit tickets at no extra per-client seat fee.",
+  },
+  {
+    q: "Can I export my agency data if I ever decide to leave?",
+    a: "Yes. You retain full ownership of your clients, projects, tasks, files, and invoice records, and can export your workspace data at any time.",
+  },
+];
 
 export default function FAQPage() {
   return (
@@ -38,10 +67,10 @@ export default function FAQPage() {
 
         <KeyTakeaways
           items={[
-            "Eidoncore offers a permanent Free plan ($0) for solo users plus flat workspace pricing: Pro at $29/mo (15 members) and Enterprise at $79/mo (unlimited members).",
+            "Eidoncore offers a permanent Free plan ($0) for up to 2 team members plus flat workspace pricing: Pro at $29/mo (15 members) and Enterprise at $79/mo (unlimited members).",
             "Pro and Enterprise workspaces support custom CNAME domains (e.g., portal.youragency.com) with automated SSL and zero Eidoncore branding.",
             "After the 14-day Pro trial, workspaces automatically downgrade to Free with zero data loss and no credit card required upfront.",
-            "All workspace data is protected by AES-256 encryption, TLS 1.3, mandatory 2FA policies, and strict multi-tenant isolation.",
+            "All workspace data is protected by AES-256 encryption, TLS 1.3, 2FA support, and strict multi-tenant isolation.",
           ]}
         />
 
@@ -55,10 +84,10 @@ export default function FAQPage() {
                     <MessageSquare size={20} />
                   </div>
                   <h2 className="text-base font-semibold text-[#0F172A] tracking-tight group-hover:text-[#3F72AF] transition-colors">
-                    24/7 Live Support
+                    Responsive Support
                   </h2>
                   <p className="mt-2 text-xs text-[#64748B] leading-relaxed">
-                    Have a specific question about your agency setup? Chat with our team or schedule a live screen walkthrough.
+                    Standard support Mon–Fri, 9am–6pm EST on Pro, plus dedicated 24/7 SLA support on Enterprise.
                   </p>
                 </div>
                 <div className="mt-6 pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-xs text-[#64748B] group-hover:text-[#0F172A] transition-colors">
@@ -74,10 +103,10 @@ export default function FAQPage() {
                     <Sparkles size={20} />
                   </div>
                   <h2 className="text-base font-semibold text-[#0F172A] tracking-tight group-hover:text-[#3F72AF] transition-colors">
-                    Free Assisted Migration
+                    Free Assisted Migration (Pro &amp; Enterprise)
                   </h2>
                   <p className="mt-2 text-xs text-[#64748B] leading-relaxed">
-                    Moving from Asana, ClickUp, or QuickBooks? Our engineers provide complimentary white-glove data migration.
+                    Moving from Asana, ClickUp, or QuickBooks? Our team provides complimentary data migration for Pro and Enterprise plans.
                   </p>
                 </div>
                 <div className="mt-6 pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-xs text-[#64748B] group-hover:text-[#0F172A] transition-colors">
@@ -109,8 +138,8 @@ export default function FAQPage() {
           </div>
         </section>
 
-        {/* Unified FAQ Section - Identical to homepage */}
-        <FAQSection />
+        {/* Full FAQ Section (Core + Extended Questions) */}
+        <FAQSection items={EXTENDED_FAQS} />
 
         {/* Global CTA */}
         <CTA />

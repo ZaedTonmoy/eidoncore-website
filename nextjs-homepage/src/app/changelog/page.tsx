@@ -6,7 +6,6 @@ import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
-import FAQSection from "@/components/FAQSection";
 import JsonLd from "@/components/JsonLd";
 import { getArticleSchema } from "@/lib/schema";
 import { StaggerGroup, StaggerItem } from "@/components/StaggerReveal";
@@ -178,8 +177,6 @@ export default function ChangelogPage() {
         </section>
 
         {/* Unified FAQ */}
-        <FAQSection />
-
         {/* Global CTA */}
         <CTA />
       </main>

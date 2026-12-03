@@ -1273,7 +1273,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Identity & Access",
         title: "Two-Factor Authentication & Granular Roles",
         description:
-          "Protect agency accounts with mandatory 2FA. Assign fine-grained roles (Owner, Admin, Project Manager, Member, Client) ensuring least-privilege access.",
+          "Protect agency accounts with 2FA support. Assign fine-grained roles (Owner, Admin, Project Manager, Member, Client) ensuring least-privilege access.",
         points: [
           "TOTP Two-Factor Authentication (Google Authenticator, 1Password)",
           "Single Sign-On (SSO) for Enterprise plans",

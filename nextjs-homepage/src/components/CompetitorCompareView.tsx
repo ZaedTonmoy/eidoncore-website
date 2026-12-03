@@ -5,7 +5,6 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
 import CTA from "@/components/CTA";
-import FAQSection from "@/components/FAQSection";
 import Testimonials from "@/components/Testimonials";
 import AnimatedHeading from "@/components/AnimatedHeading";
 import AnimatedButton from "@/components/AnimatedButton";
@@ -374,8 +373,6 @@ export default function CompetitorCompareView({ slug }: { slug: string }) {
         <Testimonials />
 
         {/* Unified FAQ */}
-        <FAQSection />
-
         {/* Global CTA */}
         <CTA />
       </main>

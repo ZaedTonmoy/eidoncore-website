@@ -18,7 +18,7 @@ const CARDS: DiffCard[] = [
   {
     num: "01 / 04",
     title: "All-In-One Platform",
-    desc: "Projects, tasks, CRM, invoicing, services, automations, reporting, and a client portal - all in a single app. No more switching between 5 different tools and losing context.",
+    desc: "Projects, tasks, CRM, invoicing, services, automations, reporting, and a client portal - all in a single app. No more switching between 6 different tools and losing context.",
     icon: <LayoutGrid size={20} className="text-[#3F72AF]" />,
   },
   {
@@ -43,7 +43,7 @@ const CARDS: DiffCard[] = [
 
 export default function WhyEidoncore() {
   const highlights = [
-    "Replaces 6+ disjointed subscriptions",
+    "Replaces 6 disjointed subscriptions",
     "100% white-label client portals & custom domains",
     "Autonomous AI workflows via MCP & OAuth 2.1",
     "Complete agency tenant isolation from day one",

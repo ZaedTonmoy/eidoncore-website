@@ -244,7 +244,12 @@ export default function PricingPage() {
                           ${price}
                         </span>
                         <span className="text-xs sm:text-sm text-[#64748B] font-medium">
-                          / month {annual && <span className="text-[11px] text-emerald-600 font-semibold">(billed annually)</span>}
+                          / month{" "}
+                          {annual && price > 0 && (
+                            <span className="text-[11px] text-emerald-600 font-semibold">
+                              (billed annually · ${price * 12}/yr)
+                            </span>
+                          )}
                         </span>
                       </div>
 

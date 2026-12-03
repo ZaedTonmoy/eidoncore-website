@@ -95,11 +95,18 @@ export default function PricingSection() {
 
                   <p className="mt-1 text-xs text-[#6B6F76]">{tier.desc}</p>
 
-                  <div className="mt-6 flex items-baseline gap-1">
+                  <div className="mt-6 flex flex-wrap items-baseline gap-x-1.5 gap-y-1">
                     <span className="text-4xl font-semibold tracking-tight text-[#0B0B0F]">
                       ${price}
                     </span>
-                    <span className="text-xs text-[#6B6F76]">/ month</span>
+                    <span className="text-xs text-[#6B6F76]">
+                      / month
+                      {isAnnual && tier.annualPrice > 0 && (
+                        <span className="ml-1 text-[11px] font-medium text-emerald-700">
+                          · billed annually (${tier.annualPrice * 12}/yr)
+                        </span>
+                      )}
+                    </span>
                   </div>
 
                   <div className="mt-8 pt-6 border-t border-[#E7E7EA]">

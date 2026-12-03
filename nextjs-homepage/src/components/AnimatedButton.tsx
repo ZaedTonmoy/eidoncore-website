@@ -39,31 +39,27 @@ export default function AnimatedButton({
     ${className}
   `;
 
-  // Staggered letter reveal component
+  // Staggered letter reveal component (incoming hover letter uses CSS attr(data-char) to avoid duplicate text in HTML source)
   const renderStaggerText = (text: string) => {
     return (
       <span className="inline-flex items-center" aria-hidden="true">
-        {text.split("").map((char, idx) => (
-          <span
-            key={idx}
-            className="relative inline-block overflow-hidden h-[1.35em] leading-[1.35em]"
-          >
-            {/* Primary letter (slides up and out) */}
+        {text.split("").map((char, idx) => {
+          const displayChar = char === " " ? "\u00A0" : char;
+          return (
             <span
-              className="inline-block transition-transform duration-300 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:-translate-y-full"
-              style={{ transitionDelay: `${idx * 16}ms` }}
+              key={idx}
+              className="relative inline-block overflow-hidden h-[1.35em] leading-[1.35em]"
             >
-              {char === " " ? "\u00A0" : char}
+              <span
+                data-char={displayChar}
+                className="inline-block transition-transform duration-300 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:-translate-y-full after:content-[attr(data-char)] after:absolute after:left-0 after:top-full after:inline-block"
+                style={{ transitionDelay: `${idx * 16}ms` }}
+              >
+                {displayChar}
+              </span>
             </span>
-            {/* Incoming letter (slides up from below) */}
-            <span
-              className="absolute left-0 top-full inline-block transition-transform duration-300 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:-translate-y-full"
-              style={{ transitionDelay: `${idx * 16}ms` }}
-            >
-              {char === " " ? "\u00A0" : char}
-            </span>
-          </span>
-        ))}
+          );
+        })}
       </span>
     );
   };

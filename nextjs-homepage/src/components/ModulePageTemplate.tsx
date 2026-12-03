@@ -6,7 +6,6 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
 import CTA from "@/components/CTA";
-import FAQSection from "@/components/FAQSection";
 import Testimonials from "@/components/Testimonials";
 import { StaggerGroup, StaggerItem } from "@/components/StaggerReveal";
 import AnimatedHeading from "@/components/AnimatedHeading";
@@ -340,8 +339,6 @@ export default function ModulePageTemplate({
         <Testimonials />
 
         {/* FAQ - Identical to homepage FAQ */}
-        <FAQSection />
-
         {/* Global CTA */}
         <CTA />
       </main>

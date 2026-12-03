@@ -7,7 +7,6 @@ import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
-import FAQSection from "@/components/FAQSection";
 import { StaggerGroup, StaggerItem } from "@/components/StaggerReveal";
 import AnimatedHeading from "@/components/AnimatedHeading";
 import AnimatedButton from "@/components/AnimatedButton";
@@ -222,8 +221,6 @@ export default function PartnersPage() {
         </section>
 
         {/* Unified FAQ */}
-        <FAQSection />
-
         {/* Global CTA */}
         <CTA />
       </main>
