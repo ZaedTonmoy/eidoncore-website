@@ -19,7 +19,12 @@ export default function Footer() {
           {/* Logo column */}
           <div className="col-span-2 flex flex-col gap-3">
             <div className="flex items-center">
-              <EidoncoreLogo className="w-8 h-7 text-[#0B0B0F]" />
+              <EidoncoreLogo
+                showText
+                className="inline-flex items-center gap-2 text-[#0B0B0F]"
+                iconClassName="w-7 h-6 shrink-0"
+                textClassName="text-[20px] font-bold tracking-[-0.02em] leading-none"
+              />
             </div>
             <p className="text-[#64748B] text-[13px] leading-relaxed max-w-sm mt-1">
               {logo.tagline}
