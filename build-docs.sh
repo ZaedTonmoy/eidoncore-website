@@ -1,15 +1,16 @@
 #!/bin/bash
 # ============================================
-# Build client-docs markdown → docs/docs.json
-# Reads every .md from ../client-docs/ and outputs
-# a single JSON array to docs/docs.json
+# Build client-docs markdown → nextjs-homepage/src/data/docs.json
+# Reads every .md from ../client-docs/ (or the folder given as $1) and
+# outputs a single JSON array to nextjs-homepage/src/data/docs.json,
+# the file the /docs page imports at build time.
 # ============================================
 
 set -e
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 DOCS_SRC="${1:-$SCRIPT_DIR/../client-docs}"
-OUT="$SCRIPT_DIR/docs/docs.json"
+OUT="$SCRIPT_DIR/nextjs-homepage/src/data/docs.json"
 
 if [ ! -d "$DOCS_SRC" ]; then
   echo "Error: client-docs directory not found at $DOCS_SRC"
@@ -27,10 +28,12 @@ out_path = sys.argv[2]
 CATEGORIES = {
     'getting-started': 'Getting Started', 'onboarding': 'Getting Started', 'dashboard': 'Getting Started',
     'projects': 'Core Features', 'tasks': 'Core Features', 'clients': 'Core Features',
-    'invoicing': 'Core Features', 'services': 'Core Features', 'messaging': 'Core Features',
+    'invoicing': 'Core Features', 'expenses': 'Core Features', 'services': 'Core Features', 'messaging': 'Core Features',
     'proposals': 'Core Features', 'tickets': 'Core Features',
     'team': 'Team & Workflow', 'automations': 'Team & Workflow',
     'reports': 'Team & Workflow', 'notifications': 'Team & Workflow',
+    'ai-copilot': 'Team & Workflow', 'email-integration': 'Team & Workflow',
+    'mobile': 'Team & Workflow',
     'ai-connector': 'Configuration',
     'settings': 'Configuration', 'client-portal': 'Configuration', 'files': 'Configuration',
     'intake-forms': 'Configuration', 'security': 'Configuration',
@@ -63,6 +66,8 @@ ICONS = {
     'files': 'file', 'intake-forms': 'edit', 'security': 'lock',
     'keyboard-shortcuts': 'command',
     'ai-connector': 'bot',
+    'expenses': 'wallet', 'ai-copilot': 'bot', 'email-integration': 'message-circle',
+    'mobile': 'globe',
 }
 
 ORDER = {
@@ -75,6 +80,8 @@ ORDER = {
     'settings': 17,
     'client-portal': 18, 'files': 19, 'intake-forms': 20, 'security': 21,
     'keyboard-shortcuts': 22,
+    # Pages added after the original list; fractional orders slot them in place.
+    'expenses': 7.5, 'ai-copilot': 15.5, 'email-integration': 15.6, 'mobile': 15.7,
 }
 
 # Documentation.ai JSX component tags to strip for website rendering
@@ -88,6 +95,9 @@ JSX_COMPONENTS = [
 
 def strip_jsx_tags(text):
     """Remove Documentation.ai JSX component tags, keeping inner text content."""
+    # MDX comments ({/* ... */}, e.g. VERIFY notes for reviewers) are hidden on
+    # Documentation.ai, so hide them here too.
+    text = re.sub(r'\{/\*.*?\*/\}', '', text, flags=re.S)
     for comp in JSX_COMPONENTS:
         # Remove self-closing tags: <Component ... />
         text = re.sub(rf'<{comp}\s+[^>]*/>', '', text)
@@ -225,15 +235,3 @@ with open(out_path, 'w', encoding='utf-8') as f:
 
 print(f"✓ Generated {out_path} with {len(articles)} articles")
 PYEOF
-
-# Also regenerate _docs_data.js so docs/index.html works on file:// without a web server
-DATA_JS="${SCRIPT_DIR}/docs/_docs_data.js"
-python3 - "$OUT" "$DATA_JS" <<'PYEOF2'
-import sys, json
-inp, out = sys.argv[1], sys.argv[2]
-with open(inp) as f:
-    raw = f.read().replace('</script>', '<\\/script>')
-with open(out, 'w') as f:
-    f.write(f'window.__DOCS__ = {raw};')
-print(f"✓ Generated {out}")
-PYEOF2
