@@ -192,15 +192,6 @@ export default function PricingPage() {
           </div>
         </InnerHero>
 
-        <KeyTakeaways
-          items={[
-            "Free ($0/mo forever) includes 2 team members, 3 client organizations, 5 active projects, and core agency modules with no credit card required.",
-            "Pro ($29/mo monthly or $23/mo billed annually ($276/yr)) supports 15 team members, 50 client organizations, 100 active projects, and custom CNAME white-labeling.",
-            "Enterprise ($79/mo monthly or $63/mo billed annually ($756/yr)) includes unlimited team members, unlimited projects, unlimited clients, and 24/7 SLA support.",
-            "All paid plans include a 14-day free trial, direct Stripe payouts with zero platform markup, and 111+ MCP AI Workspace tools.",
-          ]}
-        />
-
         {/* 3 Pricing Cards Grid */}
         <section className="pt-6 pb-16 md:pt-10 md:pb-24 bg-white border-b border-[#E7E7EA]">
           <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
@@ -285,6 +276,15 @@ export default function PricingPage() {
             </StaggerGroup>
           </div>
         </section>
+
+        <KeyTakeaways
+          items={[
+            "Free ($0/mo forever) includes 2 team members, 3 client organizations, 5 active projects, and core agency modules with no credit card required.",
+            "Pro ($29/mo monthly or $23/mo billed annually ($276/yr)) supports 15 team members, 50 client organizations, 100 active projects, and custom CNAME white-labeling.",
+            "Enterprise ($79/mo monthly or $63/mo billed annually ($756/yr)) includes unlimited team members, unlimited projects, unlimited clients, and 24/7 SLA support.",
+            "All paid plans include a 14-day free trial, direct Stripe payouts with zero platform markup, and 111+ MCP AI Workspace tools.",
+          ]}
+        />
 
         {/* Detailed Feature Comparison Table */}
         <section className="py-20 md:py-28 bg-[#F8FAFC] border-b border-[#E7E7EA]">
