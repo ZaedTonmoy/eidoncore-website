@@ -268,7 +268,7 @@ export function getPricingProductSchema() {
           priceValidUntil: "2027-12-31",
           availability: "https://schema.org/InStock",
           url: `${BASE_URL}/pricing/`,
-          description: "Flat $29/mo ($23/mo billed annually) for 15 team members, 50 client organizations, 100 active projects, and white-label client portal.",
+          description: "Flat $29/mo ($23/mo billed annually ($276/yr)) for 15 team members, 50 client organizations, 100 active projects, and white-label client portal.",
         },
         {
           "@type": "Offer",
@@ -278,7 +278,7 @@ export function getPricingProductSchema() {
           priceValidUntil: "2027-12-31",
           availability: "https://schema.org/InStock",
           url: `${BASE_URL}/pricing/`,
-          description: "Flat $79/mo ($63/mo billed annually) for unlimited team members, unlimited projects, custom CNAME domains, and 24/7 SLA.",
+          description: "Flat $79/mo ($63/mo billed annually ($756/yr)) for unlimited team members, unlimited projects, custom CNAME domains, and 24/7 SLA.",
         },
       ],
     },
