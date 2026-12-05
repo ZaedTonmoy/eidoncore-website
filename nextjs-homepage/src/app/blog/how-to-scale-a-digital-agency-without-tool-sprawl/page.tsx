@@ -35,7 +35,7 @@ export default function ScaleAgencyWithoutToolSprawlPage() {
         {
           heading: "Replacing Per-Seat Penalties With Predictable Flat Tiers",
           paragraphs: [
-            "Per-seat pricing punishes agencies for bringing contractors, part-time specialists, and account leads into the same workspace. Eidoncore removes per-seat fees with flat plans—Free ($0 for 2 members), Pro ($29/mo for 15 members), and Enterprise ($79/mo for unlimited members)—so your software bill stays predictable as headcount grows.",
+            "Per-seat pricing punishes agencies for bringing contractors, part-time specialists, and account leads into the same workspace. EidonCore removes per-seat fees with flat plans—Free ($0 for 2 members), Pro ($29/mo for 15 members), and Enterprise ($79/mo for unlimited members)—so your software bill stays predictable as headcount grows.",
           ],
         },
       ]}
@@ -48,7 +48,7 @@ export default function ScaleAgencyWithoutToolSprawlPage() {
         {
           label: "All Platform Features",
           href: "/features/",
-          description: "Explore every module inside Eidoncore's unified workspace.",
+          description: "Explore every module inside EidonCore's unified workspace.",
         },
         {
           label: "Flat Agency Pricing",
@@ -56,7 +56,7 @@ export default function ScaleAgencyWithoutToolSprawlPage() {
           description: "Compare Free, Pro ($29/mo), and Enterprise ($79/mo) tiers.",
         },
         {
-          label: "Compare Eidoncore vs Productive",
+          label: "Compare EidonCore vs Productive",
           href: "/compare/productive/",
           description: "See how flat agency pricing compares against per-seat PSA tools.",
         },
@@ -67,8 +67,8 @@ export default function ScaleAgencyWithoutToolSprawlPage() {
           a: "Agency tool sprawl occurs when an agency relies on disconnected point tools for project management, CRM, proposals, client portals, chat, and invoicing—causing duplicated work, data silos, and rising per-seat costs.",
         },
         {
-          q: "How does Eidoncore help agencies consolidate their stack?",
-          a: "Eidoncore unifies projects, Kanban tasks, CRM, proposals with e-signatures, intake forms, white-label client portals, Stripe invoicing, support tickets, and an MCP AI Workspace in one platform.",
+          q: "How does EidonCore help agencies consolidate their stack?",
+          a: "EidonCore unifies projects, Kanban tasks, CRM, proposals with e-signatures, intake forms, white-label client portals, Stripe invoicing, support tickets, and an MCP AI Workspace in one platform.",
         },
       ]}
     />

@@ -7,7 +7,7 @@ export default function MarketingAgenciesPage() {
       slug="marketing-agencies"
       eyebrow="Marketing Agencies"
       title="Run Your Marketing Agency Without the Chaos"
-      description="From campaign kickoff to client reporting, Eidoncore gives marketing teams a single source of truth for every project, retainer, and deliverable."
+      description="From campaign kickoff to client reporting, EidonCore gives marketing teams a single source of truth for every project, retainer, and deliverable."
       takeaways={[
         "Marketing teams manage campaign tasks in Kanban or list views alongside client retainers and deliverables.",
         "Clients review approvals, files, and campaign status inside a branded white-label portal instead of scattered email threads.",

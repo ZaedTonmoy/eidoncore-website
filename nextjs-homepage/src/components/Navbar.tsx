@@ -113,7 +113,7 @@ export default function Navbar() {
       >
       <div className="w-full max-w-[1240px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="flex items-center group py-1 rounded-md" aria-label="Eidoncore home">
+        <Link href="/" className="flex items-center group py-1 rounded-md" aria-label="EidonCore home">
           <EidoncoreLogo
             showText
             className="inline-flex items-center gap-2 text-[#0B0B0F] group-hover:opacity-85 transition-opacity duration-200"

@@ -59,7 +59,7 @@ const VALUES = [
   {
     icon: <TrendingUp size={20} className="text-blue-600" />,
     title: "Growth Enabler",
-    desc: "From solo freelancer to 100-person agency — Eidoncore scales with you without hitting pricing walls or requiring database migrations.",
+    desc: "From solo freelancer to 100-person agency — EidonCore scales with you without hitting pricing walls or requiring database migrations.",
   },
 ];
 
@@ -68,7 +68,7 @@ const LEADERS = [
     name: "Zaed Bin Abedin Tonmoy",
     role: "Founder & CEO",
     href: "/about/zaed/",
-    bio: "Engineer turned founder with 6+ years in tech. Designed, architected, and built Eidoncore end-to-end — from database schema to pixel-perfect UI. Also founded Creation Wave LLC.",
+    bio: "Engineer turned founder with 6+ years in tech. Designed, architected, and built EidonCore end-to-end — from database schema to pixel-perfect UI. Also founded Creation Wave LLC.",
     image: "/images/team-zaed-modern.webp",
     highlights: ["Product Architecture", "UI / UX Systems", "Growth & Strategy", "Agency Ops"],
   },
@@ -76,7 +76,7 @@ const LEADERS = [
     name: "Md Sakib Shahariar Tanoy",
     role: "CTO & Head of Development",
     href: "/about/sakib/",
-    bio: "Leading Eidoncore's technical architecture and development. Expert in web systems, security protocols, high-concurrency databases, and building resilient infrastructure.",
+    bio: "Leading EidonCore's technical architecture and development. Expert in web systems, security protocols, high-concurrency databases, and building resilient infrastructure.",
     image: "/images/team-tanoy-modern.webp",
     highlights: ["Distributed Systems", "Database Security", "Real-time Infrastructure", "API Architecture"],
   },
@@ -96,7 +96,7 @@ export default function AboutPage() {
           ]}
           eyebrow="Our Mission & Philosophy"
           title="Built by Agency People, For Agency People"
-          description="Eidoncore is an all-in-one AI agency management platform built by agency people, for agency people. We provide a unified operating system for client portals, projects, CRM, invoicing, and MCP AI workflows."
+          description="EidonCore is an all-in-one AI agency management platform built by agency people, for agency people. We provide a unified operating system for client portals, projects, CRM, invoicing, and MCP AI workflows."
           ctaPrimary={{ label: "Explore Platform", href: "/features/" }}
           ctaSecondary={{ label: "Meet the Team", href: "#leadership" }}
         />
@@ -105,7 +105,7 @@ export default function AboutPage() {
 
         <KeyTakeaways
           items={[
-            "Eidoncore was founded in 2024 by Zaed Bin Abedin Tonmoy and Md Sakib Shahariar Tanoy to eliminate tool sprawl for digital agencies.",
+            "EidonCore was founded in 2024 by Zaed Bin Abedin Tonmoy and Md Sakib Shahariar Tanoy to eliminate tool sprawl for digital agencies.",
             "The platform unifies 21 agency modules—CRM, white-label client portals, project tracking, invoicing, and AI workflows—on a single shared database.",
             "Flat workspace pricing ($0 Free, $29/mo Pro for 15 members, $79/mo Enterprise for unlimited members) eliminates per-seat SaaS taxes.",
             "Built-in MCP AI Workspace connects Claude, Cursor, and Windsurf with 111+ native agency tools secured by OAuth 2.1 PKCE.",
@@ -159,7 +159,7 @@ export default function AboutPage() {
               <SectionBadge text="Etymology" />
               <AnimatedHeading
                 as="h2"
-                text="Why the Name Eidoncore?"
+                text="Why the Name EidonCore?"
                 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-[#0F172A] justify-center"
               />
               <p className="mt-4 text-[#64748B] text-base leading-relaxed">
@@ -248,7 +248,7 @@ export default function AboutPage() {
               <SectionBadge text="Leadership" />
               <AnimatedHeading
                 as="h2"
-                text="Meet the Team Behind Eidoncore"
+                text="Meet the Team Behind EidonCore"
                 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-[#0F172A] justify-center"
               />
               <p className="mt-4 text-[#64748B] text-base leading-relaxed">

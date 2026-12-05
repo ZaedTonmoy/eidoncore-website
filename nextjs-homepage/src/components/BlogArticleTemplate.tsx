@@ -75,7 +75,7 @@ export default function BlogArticleTemplate({
                 <span className="text-[#0F172A] font-semibold">
                   By{" "}
                   <Link href="/about/" className="text-[#3F72AF] hover:underline">
-                    Eidoncore Team
+                    EidonCore Team
                   </Link>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
@@ -137,10 +137,10 @@ export default function BlogArticleTemplate({
               ))}
             </div>
 
-            {/* Related Eidoncore Modules */}
+            {/* Related EidonCore Modules */}
             <div className="mt-14 pt-10 border-t border-[#E7E7EA]">
               <h2 className="text-lg font-bold text-[#0F172A] tracking-tight mb-4">
-                Explore Related Eidoncore Capabilities
+                Explore Related EidonCore Capabilities
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {relatedLinks.map((item) => (

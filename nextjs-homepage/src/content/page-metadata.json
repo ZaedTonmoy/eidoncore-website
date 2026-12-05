@@ -1,290 +1,290 @@
 {
   "ai-workspace": {
-    "title": "Your Agency, AI-Supercharged | Eidoncore AI",
+    "title": "Your Agency, AI-Supercharged | EidonCore AI",
     "description": "Connect Claude, Cursor, Windsurf, or MCP-compatible AI assistants to manage agency projects, tasks, invoices, and workflows with role-based security."
   },
   "projects": {
-    "title": "Agency Project Management & Milestone Tracking | Eidoncore",
+    "title": "Agency Project Management & Milestone Tracking | EidonCore",
     "description": "Create agency projects with real-time budget burndowns, milestones, health scoring, and automated billable hour tracking in one unified workspace."
   },
   "tasks": {
-    "title": "Agency Task Management & Kanban Boards | Eidoncore",
+    "title": "Agency Task Management & Kanban Boards | EidonCore",
     "description": "Manage client deliverables with fluid Kanban boards, subtask checklists, priority matrices, and integrated timer tracking that keeps teams in sync."
   },
   "crm": {
-    "title": "Client Health & Pipeline Intelligence | Eidoncore CRM",
+    "title": "Client Health & Pipeline Intelligence | EidonCore CRM",
     "description": "Track client health scores, deal pipelines, centralized communication timelines, and account profitability from first pitch to recurring retainer."
   },
   "invoicing": {
-    "title": "Agency Invoicing, Retainer Billing & Payments | Eidoncore",
+    "title": "Agency Invoicing, Retainer Billing & Payments | EidonCore",
     "description": "Generate professional invoices in seconds. Support recurring retainer billing, milestone disbursements, and instant Stripe credit card payment processing."
   },
   "services": {
-    "title": "Productized Services & Client Offerings Catalog | Eidoncore",
+    "title": "Productized Services & Client Offerings Catalog | EidonCore",
     "description": "Transform bespoke hourly work into standardized, productized packages. Allow clients to browse your service catalog and order directly with checkout."
   },
   "proposals": {
-    "title": "Interactive Client Proposals & E-Signatures | Eidoncore",
+    "title": "Interactive Client Proposals & E-Signatures | EidonCore",
     "description": "Send interactive proposals that clients review, customize with optional scope add-ons, and sign digitally in seconds from desktop or mobile devices."
   },
   "portal": {
-    "title": "White-Label Client Portal Software for Agencies | Eidoncore",
+    "title": "White-Label Client Portal Software for Agencies | EidonCore",
     "description": "Deliver a branded client experience under your own custom domain. Clients track projects, approve deliverables, pay invoices, and submit support tickets."
   },
   "automations": {
-    "title": "Agency Workflow Automations & Trigger Rules | Eidoncore",
+    "title": "Agency Workflow Automations & Trigger Rules | EidonCore",
     "description": "Eliminate repetitive administrative tasks with trigger-and-action rules. Connect project milestones, invoice payments, ticket alerts, and client emails."
   },
   "messaging": {
-    "title": "Agency Messaging, Client Channels & Chat | Eidoncore",
+    "title": "Agency Messaging, Client Channels & Chat | EidonCore",
     "description": "Centralize team discussions, client channels, and project files. Say goodbye to lost Slack threads and unorganized WhatsApp messages."
   },
   "reports": {
-    "title": "Agency Profitability & Utilization Reports | Eidoncore",
+    "title": "Agency Profitability & Utilization Reports | EidonCore",
     "description": "Actionable reports on agency profitability, team billable utilization, client revenue concentration, and on-time milestone delivery rates."
   },
   "notifications": {
-    "title": "Smart Agency Notifications & Activity Alerts | Eidoncore",
+    "title": "Smart Agency Notifications & Activity Alerts | EidonCore",
     "description": "Granular notification controls spanning in-app alerts, desktop popups, and email digests. Never miss a critical client approval or urgent payment."
   },
   "security": {
-    "title": "Enterprise Security, AES-256 & Tenant Isolation | Eidoncore",
+    "title": "Enterprise Security, AES-256 & Tenant Isolation | EidonCore",
     "description": "Enterprise security built from the ground up: AES-256 encryption at rest, TLS 1.3 in transit, role-based access controls, and strict tenant isolation."
   },
   "team": {
-    "title": "Agency Team Management & Capacity Planning | Eidoncore",
+    "title": "Agency Team Management & Capacity Planning | EidonCore",
     "description": "Invite designers, developers, account leads, and contractors. Set custom permissions, track team availability, and allocate workloads effortlessly."
   },
   "files": {
-    "title": "Secure File Management & Client Asset Delivery | Eidoncore",
+    "title": "Secure File Management & Client Asset Delivery | EidonCore",
     "description": "Keep project assets, design files, contracts, and brand kits organized in one secure cloud repository. Share files securely with password protection."
   },
   "intake-forms": {
-    "title": "Client Intake Forms & Auto-Project Kickoff | Eidoncore",
+    "title": "Client Intake Forms & Auto-Project Kickoff | EidonCore",
     "description": "Create high-converting intake forms with conditional logic, file uploads, and auto-conversion into active CRM deals, client profiles, or task boards."
   },
   "white-label": {
-    "title": "Custom CNAME Domains & White-Label Branding | Eidoncore",
+    "title": "Custom CNAME Domains & White-Label Branding | EidonCore",
     "description": "Run your client portal under portal.youragency.com. Customize agency logos, brand colors, login screens, email SMTP, and invoice templates."
   },
   "digital-products": {
-    "title": "Sell Digital Products & Agency Asset Storefront | Eidoncore",
+    "title": "Sell Digital Products & Agency Asset Storefront | EidonCore",
     "description": "Monetize agency IP by selling Figma kits, Notion templates, code boilerplates, and creative assets directly with Stripe and instant fulfillment."
   },
   "dashboard": {
-    "title": "Executive Agency Dashboard & KPI Command Center | Eidoncore",
+    "title": "Executive Agency Dashboard & KPI Command Center | EidonCore",
     "description": "Start your workday with clarity. View active projects, overdue deliverables, monthly revenue run-rate, team time logs, and recent client activity."
   },
   "integrations": {
-    "title": "Agency Software Integrations & Webhooks | Eidoncore",
+    "title": "Agency Software Integrations & Webhooks | EidonCore",
     "description": "Integrate seamlessly with Stripe, Slack, Zapier, Webhooks, Google Workspace, and GitHub. Sync notifications, automate billing, and streamline workflows."
   },
   "tickets": {
-    "title": "Client Support Tickets & SLA Management | Eidoncore",
+    "title": "Client Support Tickets & SLA Management | EidonCore",
     "description": "Replace messy email support with an organized ticketing system. Clients submit tickets in their portal, team members resolve with SLA clocks."
   },
   "features": {
-    "title": "All Platform Features & Agency Modules | Eidoncore",
+    "title": "All Platform Features & Agency Modules | EidonCore",
     "description": "Explore the complete suite of integrated modules: client portals, projects, tasks, billing, CRM, proposals, and AI workspace for modern agencies."
   },
   "partners": {
-    "title": "Agency Partner & Affiliate Program | Eidoncore",
+    "title": "Agency Partner & Affiliate Program | EidonCore",
     "description": "Refer agencies to the all-in-one AI platform and earn up to 30% recurring monthly commissions for the lifetime of every customer."
   },
   "contact": {
-    "title": "Contact Eidoncore | Sales, Demos & Support",
-    "description": "Have questions about modules, custom enterprise setups, or looking for a live product demo? Contact the Eidoncore team today for fast assistance."
+    "title": "Contact EidonCore | Sales, Demos & Support",
+    "description": "Have questions about modules, custom enterprise setups, or looking for a live product demo? Contact the EidonCore team today for fast assistance."
   },
   "faq": {
-    "title": "Frequently Asked Questions & Help Guide | Eidoncore",
-    "description": "Answers to common questions about Eidoncore plans, AI tools, custom domain client portals, Stripe billing, security, and onboarding."
+    "title": "Frequently Asked Questions & Help Guide | EidonCore",
+    "description": "Answers to common questions about EidonCore plans, AI tools, custom domain client portals, Stripe billing, security, and onboarding."
   },
   "changelog": {
-    "title": "Product Changelog & Latest Release Notes | Eidoncore",
-    "description": "See every new feature, improvement, and performance enhancement shipped to the Eidoncore platform. Documented release notes and updates."
+    "title": "Product Changelog & Latest Release Notes | EidonCore",
+    "description": "See every new feature, improvement, and performance enhancement shipped to the EidonCore platform. Documented release notes and updates."
   },
   "blog": {
-    "title": "Agency Growth Insights, Playbooks & Guides | Eidoncore",
+    "title": "Agency Growth Insights, Playbooks & Guides | EidonCore",
     "description": "Actionable strategies, workflow automations, and operational best practices from agency operators who scaled past $1M ARR."
   },
   "compare": {
-    "title": "Compare Agency Management Platforms & Portals | Eidoncore",
-    "description": "See how Eidoncore stacks up against alternative agency platforms. Feature-by-feature breakdowns of client portals, project tools, and pricing."
+    "title": "Compare Agency Management Platforms & Portals | EidonCore",
+    "description": "See how EidonCore stacks up against alternative agency platforms. Feature-by-feature breakdowns of client portals, project tools, and pricing."
   },
   "privacy": {
-    "title": "Privacy Policy & Data Protection | Eidoncore",
-    "description": "Our privacy policy outlines how Eidoncore protects your agency and client data with tenant isolation, zero third-party tracking, and GDPR standards."
+    "title": "Privacy Policy & Data Protection | EidonCore",
+    "description": "Our privacy policy outlines how EidonCore protects your agency and client data with tenant isolation, zero third-party tracking, and GDPR standards."
   },
   "demo": {
-    "title": "Interactive Product Demo & Agency Walkthrough | Eidoncore",
-    "description": "Experience a hands-on walkthrough of Eidoncore: client portals, project delivery, retainer billing, proposals, and autonomous AI workflows."
+    "title": "Interactive Product Demo & Agency Walkthrough | EidonCore",
+    "description": "Experience a hands-on walkthrough of EidonCore: client portals, project delivery, retainer billing, proposals, and autonomous AI workflows."
   },
   "pricing": {
-    "title": "Flat Agency Plans & Transparent Pricing | Eidoncore",
+    "title": "Flat Agency Plans & Transparent Pricing | EidonCore",
     "description": "Transparent flat pricing with no per-seat penalties. Start your 14-day free Pro trial today with client portals, billing, and AI workspace."
   },
   "about": {
-    "title": "About Eidoncore | The Unified Agency Operating System",
-    "description": "Learn why we built Eidoncore: a single, beautifully unified operating system designed to replace fragmented tools for modern digital agencies."
+    "title": "About EidonCore | The Unified Agency Operating System",
+    "description": "Learn why we built EidonCore: a single, beautifully unified operating system designed to replace fragmented tools for modern digital agencies."
   },
   "customers": {
-    "title": "Customer Stories & Agency Case Studies | Eidoncore",
-    "description": "Discover how boutique design studios, marketing agencies, and software shops use Eidoncore to reclaim billable hours and delight clients."
+    "title": "Customer Stories & Agency Case Studies | EidonCore",
+    "description": "Discover how boutique design studios, marketing agencies, and software shops use EidonCore to reclaim billable hours and delight clients."
   },
   "terms": {
-    "title": "Terms of Service & Platform Agreement | Eidoncore",
-    "description": "Terms of service governing the use of Eidoncore's agency management platform, client portal infrastructure, and API services."
+    "title": "Terms of Service & Platform Agreement | EidonCore",
+    "description": "Terms of service governing the use of EidonCore's agency management platform, client portal infrastructure, and API services."
   },
   "use-cases": {
-    "title": "Tailored Agency Use Cases & Workflows | Eidoncore",
-    "description": "See how Eidoncore adapts to creative studios, software dev shops, marketing firms, and consulting practices to streamline client operations."
+    "title": "Tailored Agency Use Cases & Workflows | EidonCore",
+    "description": "See how EidonCore adapts to creative studios, software dev shops, marketing firms, and consulting practices to streamline client operations."
   },
   "compare/agencyhandy": {
-    "title": "Eidoncore vs AgencyHandy | Agency Platform Comparison",
-    "description": "Compare Eidoncore and AgencyHandy across agency management features, client portals, project workflows, invoicing, and pricing."
+    "title": "EidonCore vs AgencyHandy | Agency Platform Comparison",
+    "description": "Compare EidonCore and AgencyHandy across agency management features, client portals, project workflows, invoicing, and pricing."
   },
   "compare/bonsai": {
-    "title": "Eidoncore vs Bonsai | Agency Platform Comparison",
-    "description": "Compare Eidoncore and Bonsai across agency management features, client portals, project workflows, invoicing, and pricing."
+    "title": "EidonCore vs Bonsai | Agency Platform Comparison",
+    "description": "Compare EidonCore and Bonsai across agency management features, client portals, project workflows, invoicing, and pricing."
   },
   "compare/honeybook": {
-    "title": "Eidoncore vs HoneyBook | Agency Platform Comparison",
-    "description": "Compare Eidoncore and HoneyBook across agency management features, client portals, project workflows, invoicing, and pricing."
+    "title": "EidonCore vs HoneyBook | Agency Platform Comparison",
+    "description": "Compare EidonCore and HoneyBook across agency management features, client portals, project workflows, invoicing, and pricing."
   },
   "compare/kitchen": {
-    "title": "Eidoncore vs Kitchen.co | Agency Platform Comparison",
-    "description": "Compare Eidoncore and Kitchen.co across agency management features, client portals, project workflows, invoicing, and pricing."
+    "title": "EidonCore vs Kitchen.co | Agency Platform Comparison",
+    "description": "Compare EidonCore and Kitchen.co across agency management features, client portals, project workflows, invoicing, and pricing."
   },
   "compare/moxie": {
-    "title": "Eidoncore vs Moxie | Agency Platform Comparison",
-    "description": "Compare Eidoncore and Moxie across agency management features, client portals, project workflows, invoicing, and pricing."
+    "title": "EidonCore vs Moxie | Agency Platform Comparison",
+    "description": "Compare EidonCore and Moxie across agency management features, client portals, project workflows, invoicing, and pricing."
   },
   "compare/productive": {
-    "title": "Eidoncore vs Productive | Agency Platform Comparison",
-    "description": "Compare Eidoncore and Productive across flat vs per-seat pricing, white-label client portals, proposals, project budgets, and MCP AI workflows."
+    "title": "EidonCore vs Productive | Agency Platform Comparison",
+    "description": "Compare EidonCore and Productive across flat vs per-seat pricing, white-label client portals, proposals, project budgets, and MCP AI workflows."
   },
   "compare/scoro": {
-    "title": "Eidoncore vs Scoro | Agency Platform Comparison",
-    "description": "Compare Eidoncore and Scoro across flat agency pricing vs 5-seat minimums, client portals, project delivery, CRM, and AI automation."
+    "title": "EidonCore vs Scoro | Agency Platform Comparison",
+    "description": "Compare EidonCore and Scoro across flat agency pricing vs 5-seat minimums, client portals, project delivery, CRM, and AI automation."
   },
   "compare/teamwork": {
-    "title": "Eidoncore vs Teamwork.com | Agency Platform Comparison",
-    "description": "Compare Eidoncore and Teamwork.com across flat team pricing, white-label client portals, CRM, proposals, project tracking, and MCP AI."
+    "title": "EidonCore vs Teamwork.com | Agency Platform Comparison",
+    "description": "Compare EidonCore and Teamwork.com across flat team pricing, white-label client portals, CRM, proposals, project tracking, and MCP AI."
   },
   "docs": {
-    "title": "Getting Started Guide | Eidoncore Documentation",
-    "description": "Comprehensive guides and tutorials for every Eidoncore feature: client portals, AI workspace, automations, billing, and team permissions."
+    "title": "Getting Started Guide | EidonCore Documentation",
+    "description": "Comprehensive guides and tutorials for every EidonCore feature: client portals, AI workspace, automations, billing, and team permissions."
   },
   "blog/what-is-agency-management-software": {
-    "title": "What Is Agency Management Software? Guide | Eidoncore",
+    "title": "What Is Agency Management Software? Guide | EidonCore",
     "description": "Learn what agency management software is, which disconnected tools it replaces, and how unified platforms help digital agencies manage projects and clients."
   },
   "blog/white-label-client-portal-for-agencies": {
-    "title": "Why Every Agency Needs a White-Label Client Portal | Eidoncore",
+    "title": "Why Every Agency Needs a White-Label Client Portal | EidonCore",
     "description": "Discover how a custom-domain white-label client portal centralizes deliverables, approvals, files, tickets, and invoices under your own agency brand."
   },
   "blog/mcp-ai-workflows-for-digital-agencies": {
-    "title": "MCP AI Workflows for Digital Agencies | Eidoncore",
+    "title": "MCP AI Workflows for Digital Agencies | EidonCore",
     "description": "Learn how Model Context Protocol (MCP) connects AI assistants like Claude and Cursor to agency projects, tasks, CRM records, and tickets with role security."
   },
   "blog/how-to-scale-a-digital-agency-without-tool-sprawl": {
-    "title": "Scale a Digital Agency Without Tool Sprawl | Eidoncore",
+    "title": "Scale a Digital Agency Without Tool Sprawl | EidonCore",
     "description": "Learn why tool fragmentation slows growing digital agencies, how per-seat pricing erodes margins, and how to unify projects, CRM, portals, and billing."
   },
   "blog/automated-agency-onboarding-workflows": {
-    "title": "Automated Agency Onboarding Workflows Guide | Eidoncore",
+    "title": "Automated Agency Onboarding Workflows Guide | EidonCore",
     "description": "Step-by-step blueprint for automating client onboarding from signed proposal and intake form to instant project creation, portal access, and kickoff billing."
   },
   "blog/important-agency-kpis-utilization-margin": {
-    "title": "Important Agency KPIs: Utilization & Margin | Eidoncore",
+    "title": "Important Agency KPIs: Utilization & Margin | EidonCore",
     "description": "Learn the core KPIs every digital agency owner should monitor—including billable utilization, project budget burndown, client health, and on-time delivery."
   },
   "about/zaed": {
-    "title": "Zaed Bin Abedin Tonmoy | Founder & CEO, Eidoncore",
-    "description": "Meet Zaed Bin Abedin Tonmoy, Founder & CEO of Eidoncore | engineer turned founder leading product architecture, UI/UX systems, and agency operations."
+    "title": "Zaed Bin Abedin Tonmoy | Founder & CEO, EidonCore",
+    "description": "Meet Zaed Bin Abedin Tonmoy, Founder & CEO of EidonCore | engineer turned founder leading product architecture, UI/UX systems, and agency operations."
   },
   "about/sakib": {
-    "title": "Md Sakib Shahariar Tanoy | CTO & Head of Development, Eidoncore",
-    "description": "Meet Md Sakib Shahariar Tanoy, CTO & Head of Development at Eidoncore | leading distributed systems, database security, APIs, and MCP infrastructure."
+    "title": "Md Sakib Shahariar Tanoy | CTO & Head of Development, EidonCore",
+    "description": "Meet Md Sakib Shahariar Tanoy, CTO & Head of Development at EidonCore | leading distributed systems, database security, APIs, and MCP infrastructure."
   },
   "use-cases/marketing-agencies": {
-    "title": "Eidoncore for Marketing Agencies - Campaign Mgmt",
-    "description": "Discover how marketing agencies use Eidoncore to manage campaigns, track retainers, automate reporting, and streamline client communication in one platform."
+    "title": "EidonCore for Marketing Agencies - Campaign Mgmt",
+    "description": "Discover how marketing agencies use EidonCore to manage campaigns, track retainers, automate reporting, and streamline client communication in one platform."
   },
   "use-cases/design-studios": {
-    "title": "Eidoncore for Design Studios - Creative Project Mgmt",
-    "description": "Learn how design studios use Eidoncore to manage creative projects, share deliverables via client portal, track revision rounds, and invoice per milestone."
+    "title": "EidonCore for Design Studios - Creative Project Mgmt",
+    "description": "Learn how design studios use EidonCore to manage creative projects, share deliverables via client portal, track revision rounds, and invoice per milestone."
   },
   "use-cases/development-agencies": {
-    "title": "Eidoncore for Dev Agencies - Sprint Mgmt & Billing",
-    "description": "See how development agencies use Eidoncore to run sprints, track billable hours, manage client backlogs, and automate invoicing for software projects."
+    "title": "EidonCore for Dev Agencies - Sprint Mgmt & Billing",
+    "description": "See how development agencies use EidonCore to run sprints, track billable hours, manage client backlogs, and automate invoicing for software projects."
   },
   "use-cases/consulting-firms": {
-    "title": "Eidoncore for Consulting Firms - Engagement Management",
-    "description": "Discover how consulting firms use Eidoncore to manage client engagements, track billable hours, automate invoicing, and generate executive reports."
+    "title": "EidonCore for Consulting Firms - Engagement Management",
+    "description": "Discover how consulting firms use EidonCore to manage client engagements, track billable hours, automate invoicing, and generate executive reports."
   },
   "use-cases/freelancers": {
-    "title": "Eidoncore for Freelancers - All-In-One Business Tool",
-    "description": "Discover how freelancers use Eidoncore to manage projects, send professional invoices, track clients, and automate their entire business from one platform."
+    "title": "EidonCore for Freelancers - All-In-One Business Tool",
+    "description": "Discover how freelancers use EidonCore to manage projects, send professional invoices, track clients, and automate their entire business from one platform."
   },
   "developers": {
-    "title": "Developers - MCP, Integrations & Roadmap | Eidoncore",
+    "title": "Developers - MCP, Integrations & Roadmap | EidonCore",
     "description": "Connect AI assistants via MCP with OAuth 2.1, Stripe Connect, and custom SMTP today, and follow our REST API and webhook roadmap."
   },
   "compare/suitedash": {
-    "title": "Eidoncore vs SuiteDash (2026) | Modern Agency Portal & MCP AI",
-    "description": "Compare Eidoncore vs SuiteDash: modern client portal UI, 111+ MCP AI tools, flat pricing ($0 Free, $29/mo Pro), and fast agency onboarding."
+    "title": "EidonCore vs SuiteDash (2026) | Modern Agency Portal & MCP AI",
+    "description": "Compare EidonCore vs SuiteDash: modern client portal UI, 111+ MCP AI tools, flat pricing ($0 Free, $29/mo Pro), and fast agency onboarding."
   },
   "compare/plutio": {
-    "title": "Eidoncore vs Plutio (2026) | Flat Agency Pricing & Portals",
-    "description": "Compare Eidoncore vs Plutio: 15 team members on $29/mo Pro, white-label CNAME portals, SLA ticketing, and native MCP AI workflows."
+    "title": "EidonCore vs Plutio (2026) | Flat Agency Pricing & Portals",
+    "description": "Compare EidonCore vs Plutio: 15 team members on $29/mo Pro, white-label CNAME portals, SLA ticketing, and native MCP AI workflows."
   },
   "compare/agiled": {
-    "title": "Eidoncore vs Agiled (2026) | Focused Agency OS & Portals",
-    "description": "Compare Eidoncore vs Agiled: streamlined client portals, real-time messaging, productized storefronts, and 111+ MCP AI tools."
+    "title": "EidonCore vs Agiled (2026) | Focused Agency OS & Portals",
+    "description": "Compare EidonCore vs Agiled: streamlined client portals, real-time messaging, productized storefronts, and 111+ MCP AI tools."
   },
   "compare/nifty": {
-    "title": "Eidoncore vs Nifty (2026) | Portals, Billing & CRM Built In",
-    "description": "Compare Eidoncore vs Nifty: flat team pricing with white-label client portals, proposals, recurring Stripe billing, and CRM included."
+    "title": "EidonCore vs Nifty (2026) | Portals, Billing & CRM Built In",
+    "description": "Compare EidonCore vs Nifty: flat team pricing with white-label client portals, proposals, recurring Stripe billing, and CRM included."
   },
   "compare/clickup": {
-    "title": "Eidoncore vs ClickUp for Agencies (2026) | Portals & Billing",
-    "description": "Compare Eidoncore vs ClickUp for agencies: turnkey white-label portals, proposals, Stripe invoicing, and flat pricing without per-seat fees."
+    "title": "EidonCore vs ClickUp for Agencies (2026) | Portals & Billing",
+    "description": "Compare EidonCore vs ClickUp for agencies: turnkey white-label portals, proposals, Stripe invoicing, and flat pricing without per-seat fees."
   },
   "compare/monday": {
-    "title": "Eidoncore vs Monday.com for Agencies (2026) | Flat Pricing",
-    "description": "Compare Eidoncore vs Monday.com: save on per-seat bloat with native white-label client portals, e-signature proposals, and Stripe billing."
+    "title": "EidonCore vs Monday.com for Agencies (2026) | Flat Pricing",
+    "description": "Compare EidonCore vs Monday.com: save on per-seat bloat with native white-label client portals, e-signature proposals, and Stripe billing."
   },
   "alternatives/agencyhandy": {
-    "title": "Best AgencyHandy Alternatives for Agencies (2026) | Eidoncore",
+    "title": "Best AgencyHandy Alternatives for Agencies (2026) | EidonCore",
     "description": "Compare the best AgencyHandy alternatives in 2026: pricing, free tiers, e-signature proposals, white-label portals, and MCP AI workflows."
   },
   "alternatives/suitedash": {
-    "title": "Best SuiteDash Alternatives for Modern Agencies (2026) | Eidoncore",
-    "description": "Looking for a faster, modern SuiteDash alternative? Compare Eidoncore, Plutio, Agiled, Kitchen.co, and Teamwork.com side by side."
+    "title": "Best SuiteDash Alternatives for Modern Agencies (2026) | EidonCore",
+    "description": "Looking for a faster, modern SuiteDash alternative? Compare EidonCore, Plutio, Agiled, Kitchen.co, and Teamwork.com side by side."
   },
   "alternatives/honeybook": {
-    "title": "Best HoneyBook Alternatives for Agencies (2026) | Eidoncore",
+    "title": "Best HoneyBook Alternatives for Agencies (2026) | EidonCore",
     "description": "Outgrowing HoneyBook? Compare the best HoneyBook alternatives for digital, design, dev, and marketing agencies in 2026."
   },
   "use-cases/seo-agencies": {
-    "title": "Eidoncore for SEO Agencies - Retainers, Audits & Reporting",
+    "title": "EidonCore for SEO Agencies - Retainers, Audits & Reporting",
     "description": "Run SEO retainers, technical audit sprints, content deliverables, and monthly client reporting in one white-label agency portal."
   },
   "use-cases/social-media-agencies": {
-    "title": "Eidoncore for Social Media Agencies - Approvals & Retainers",
+    "title": "EidonCore for Social Media Agencies - Approvals & Retainers",
     "description": "Streamline content calendars, multi-brand client channels, creative approvals, and recurring retainers without per-seat fees."
   },
   "use-cases/web-design-agencies": {
-    "title": "Eidoncore for Web Design & WordPress Agencies | Eidoncore",
+    "title": "EidonCore for Web Design & WordPress Agencies | EidonCore",
     "description": "Manage discovery intake, milestone billing, staging QA, and WordPress care-plan retainers in one unified agency workspace."
   },
   "use-cases/branding-agencies": {
-    "title": "Eidoncore for Branding Agencies - Proposals & Asset Handoff",
+    "title": "EidonCore for Branding Agencies - Proposals & Asset Handoff",
     "description": "Deliver brand strategy, interactive scope proposals, revision rounds, and final brand-kit asset handoffs in a white-label portal."
   },
   "use-cases/video-production-studios": {
-    "title": "Eidoncore for Video Production Studios - Cut Reviews & Budgets",
+    "title": "EidonCore for Video Production Studios - Cut Reviews & Budgets",
     "description": "Coordinate pre-production, shoot budgets, contractor editors, cut approvals, and milestone invoicing in one studio OS."
   }
 }

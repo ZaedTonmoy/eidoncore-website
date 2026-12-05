@@ -59,7 +59,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Universal AI Protocol",
         title: "Model Context Protocol (MCP) Native",
         description:
-          "Eidoncore implements standard MCP architecture, allowing any modern LLM to read workspace state and execute approved actions without exposing raw database credentials.",
+          "EidonCore implements standard MCP architecture, allowing any modern LLM to read workspace state and execute approved actions without exposing raw database credentials.",
         points: [
           "Connect Claude Desktop, Cursor, and Windsurf in seconds",
           "Scoped permissions preventing unauthorized actions",
@@ -166,7 +166,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Budgets & Tracking",
         title: "Real-Time Budget Burndown",
         description:
-          "Set project budgets in hours or dollars. Eidoncore tracks spent vs. remaining in real-time as your team logs work, notifying you before projects go over budget.",
+          "Set project budgets in hours or dollars. EidonCore tracks spent vs. remaining in real-time as your team logs work, notifying you before projects go over budget.",
         points: [
           "Fixed-price and hourly budget modes",
           "Real-time budget burndown charts and alerts",
@@ -368,7 +368,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Client Health Scoring",
         title: "Automated Customer Health Signals",
         description:
-          "Eidoncore continuously evaluates invoice payment speeds, ticket volume, project feedback, and portal logins to calculate an objective health score for every client.",
+          "EidonCore continuously evaluates invoice payment speeds, ticket volume, project feedback, and portal logins to calculate an objective health score for every client.",
         points: [
           "Healthy, Neutral, and At-Risk account categorization",
           "Automated alerts when client engagement drops",
@@ -552,7 +552,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
     eyebrow: "Productized Agency Offerings",
     title: "Productize Your Services & Sell On Autopilot",
     description:
-      "We provide a productized service catalog inside Eidoncore so agencies can turn custom hourly work into standardized packages with direct Stripe checkout.",
+      "We provide a productized service catalog inside EidonCore so agencies can turn custom hourly work into standardized packages with direct Stripe checkout.",
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "Features", href: "/features/" },
@@ -584,7 +584,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Automated Onboarding",
         title: "Instant Project Creation on Order Placement",
         description:
-          "When a client purchases an offering, Eidoncore automatically captures payment, creates their client record, and deploys the matching project template.",
+          "When a client purchases an offering, EidonCore automatically captures payment, creates their client record, and deploys the matching project template.",
         points: [
           "Triggers intake form completion immediately after checkout",
           "Generates pre-configured task board with assigned team members",
@@ -685,7 +685,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Legally Binding E-Signatures",
         title: "Full ESIGN & UETA Compliance",
         description:
-          "Clients draw or type their signature directly on screen. Eidoncore logs IP address, timestamp, and user agent, producing a legally binding certificate.",
+          "Clients draw or type their signature directly on screen. EidonCore logs IP address, timestamp, and user agent, producing a legally binding certificate.",
         points: [
           "Digital signature capture with audit certificate",
           "Automated PDF generation sent to all signatories",
@@ -699,7 +699,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Instant Kickoff",
         title: "Automatically Trigger Deposit & Project",
         description:
-          "The instant a proposal is signed, Eidoncore can collect the upfront deposit invoice and create the project board with all agreed deliverables.",
+          "The instant a proposal is signed, EidonCore can collect the upfront deposit invoice and create the project board with all agreed deliverables.",
         points: [
           "Redirect immediately to Stripe deposit payment",
           "Converts proposal items into project tasks and milestones",
@@ -763,7 +763,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
     stats: [
       { value: "100", suffix: "%", label: "White-Label Brand" },
       { value: "CNAME", label: "Custom Domain" },
-      { value: "Zero", label: "Eidoncore Mentions" },
+      { value: "Zero", label: "EidonCore Mentions" },
       { value: "24/7", label: "Self-Service Access" },
     ],
     features: [
@@ -772,7 +772,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Custom Domain & Branding",
         title: "portal.youragency.com With Your Identity",
         description:
-          "Point your custom CNAME domain to Eidoncore. Configure your logo, primary color scheme, and favicon. Clients never see Eidoncore branding anywhere.",
+          "Point your custom CNAME domain to EidonCore. Configure your logo, primary color scheme, and favicon. Clients never see EidonCore branding anywhere.",
         points: [
           "Custom domain CNAME mapping with free automated SSL",
           "Agency logo, custom color palette, and bespoke favicon",
@@ -1197,7 +1197,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
           "Custom SMTP server support for complete domain alignment",
           "Customizable email headers, logos, and button colors",
           "Direct login links embedded in each alert",
-          "Zero Eidoncore branding visible to clients",
+          "Zero EidonCore branding visible to clients",
         ],
         image: "/images/26-messaging-project-channels-and-dms.webp",
       },
@@ -1558,7 +1558,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Auto-Conversion Engine",
         title: "Turn Form Submissions Into Projects Instantly",
         description:
-          "When a prospect submits your intake form, Eidoncore can automatically create a CRM lead, spin up an active project, or assign onboarding tasks to team members.",
+          "When a prospect submits your intake form, EidonCore can automatically create a CRM lead, spin up an active project, or assign onboarding tasks to team members.",
         points: [
           "Map form answers directly to client CRM profile fields",
           "Create task cards populated with client answers",
@@ -1619,7 +1619,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
   "white-label": {
     name: "White-Label & Domains",
     eyebrow: "Agency Brand Sovereignty",
-    title: "Your Brand Front and Center. Zero Eidoncore Mentions.",
+    title: "Your Brand Front and Center. Zero EidonCore Mentions.",
     description:
       "Run your client portal under portal.youragency.com. Customize logos, brand color schemes, login screens, email SMTP, and invoice templates.",
     breadcrumbs: [
@@ -1639,12 +1639,12 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Custom Domain CNAME",
         title: "Host Everything Under Your Own Agency URL",
         description:
-          "Map any subdomain like portal.youragency.com or clients.youragency.com. Eidoncore automatically provisions and renews SSL certificates at zero cost.",
+          "Map any subdomain like portal.youragency.com or clients.youragency.com. EidonCore automatically provisions and renews SSL certificates at zero cost.",
         points: [
           "Custom CNAME DNS record setup in under 5 minutes",
           "Automated Let's Encrypt SSL certificate generation",
           "Clients visit your URL and see your favicon and page title",
-          "Zero 'Powered by' badges or Eidoncore watermarks",
+          "Zero 'Powered by' badges or EidonCore watermarks",
         ],
         image: "/images/08-crm-org-detail-steven-losada-settings.webp",
       },
@@ -1734,7 +1734,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Instant Storefront",
         title: "Sell Agency Assets Without Paying 10% Marketplace Fees",
         description:
-          "Launch digital product checkout pages in minutes. Upload ZIP files, Figma templates, or video courses and let Eidoncore handle payment and instant fulfillment.",
+          "Launch digital product checkout pages in minutes. Upload ZIP files, Figma templates, or video courses and let EidonCore handle payment and instant fulfillment.",
         points: [
           "Zero platform marketplace fees — you keep 100% minus Stripe fees",
           "Automated expiring download links prevent unauthorized file sharing",
@@ -1904,7 +1904,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
   integrations: {
     name: "Integrations",
     eyebrow: "Connected Ecosystem",
-    title: "Connect Eidoncore With Your Existing Tech Stack",
+    title: "Connect EidonCore With Your Existing Tech Stack",
     description:
       "Integrate seamlessly with Stripe, Slack, Zapier, Webhooks, Google Workspace, and GitHub. Sync notifications, automate billing, and streamline workflows.",
     breadcrumbs: [

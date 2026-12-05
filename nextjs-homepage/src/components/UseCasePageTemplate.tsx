@@ -122,7 +122,7 @@ export default function UseCasePageTemplate({
         <section className="py-16 md:py-20 bg-white border-b border-[#E7E7EA]">
           <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
             <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-6">
-              Connected Eidoncore Modules
+              Connected EidonCore Modules
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
               {relatedModules.map((mod) => (

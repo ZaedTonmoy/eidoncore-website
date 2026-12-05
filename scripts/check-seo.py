@@ -61,7 +61,7 @@ for route, expected in pages.items():
     assert '<h1' in (deployment / route / 'index.html').read_text(), f'{route}: missing H1'
 
 comparison = Head((deployment / 'compare/index.html').read_text())
-assert comparison.h1 == 'How Eidoncore Compares', 'Animated heading words must retain semantic spaces'
+assert comparison.h1 == 'How EidonCore Compares', 'Animated heading words must retain semantic spaces'
 for slug in ['agencyhandy', 'bonsai', 'honeybook', 'kitchen', 'moxie']:
     assert f'/compare/{slug}/' in comparison.hrefs, f'Unlinked comparison: {slug}'
 home = Head((deployment / 'index.html').read_text())

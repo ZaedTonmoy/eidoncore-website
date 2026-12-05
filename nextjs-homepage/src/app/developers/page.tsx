@@ -10,7 +10,7 @@ export default function DevelopersPage() {
         { label: "Developers" },
       ]}
       eyebrow="Developers & Integrations"
-      title="Build On Eidoncore"
+      title="Build On EidonCore"
       description="Connect AI assistants via MCP with OAuth 2.1, Stripe Connect, and custom SMTP today—and follow our REST API and webhook roadmap."
       takeaways={[
         "Available today: Model Context Protocol (MCP) AI Workspace with OAuth 2.1 PKCE, Stripe Connect billing, and custom SMTP email routing.",
@@ -18,7 +18,7 @@ export default function DevelopersPage() {
         "On our roadmap: Public REST API endpoints, outbound HMAC-signed webhooks, CLI tools, and official SDKs.",
       ]}
       cardsHeading="What Works Today vs. On Our Roadmap"
-      cardsSubheading="Clear status of Eidoncore's live integration protocols and upcoming developer platform."
+      cardsSubheading="Clear status of EidonCore's live integration protocols and upcoming developer platform."
       cards={[
         {
           title: "MCP AI Workspace (OAuth 2.1)",
@@ -47,7 +47,7 @@ export default function DevelopersPage() {
         },
         {
           title: "Official SDK Libraries",
-          description: "Typed JavaScript and Python SDKs for building custom internal tools on top of Eidoncore.",
+          description: "Typed JavaScript and Python SDKs for building custom internal tools on top of EidonCore.",
           badge: "Roadmap",
         },
       ]}

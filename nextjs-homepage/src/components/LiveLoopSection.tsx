@@ -51,7 +51,7 @@ export default function LiveLoopSection() {
 
             {/* Paragraph */}
             <p className="mt-4 sm:mt-5 text-[#8D92A8] text-sm sm:text-base leading-relaxed max-w-lg">
-              Most agency tools stop at the invoice. <strong className="text-white font-semibold">Eidoncore doesn&apos;t</strong> - every closed job feeds your reports, and every report surfaces the next lead. This is the cycle running underneath your agency, stage by stage, on repeat.
+              Most agency tools stop at the invoice. <strong className="text-white font-semibold">EidonCore doesn&apos;t</strong> - every closed job feeds your reports, and every report surfaces the next lead. This is the cycle running underneath your agency, stage by stage, on repeat.
             </p>
 
             {/* Loop Note (Visible on desktop where hover orbit exists, hidden on mobile) */}

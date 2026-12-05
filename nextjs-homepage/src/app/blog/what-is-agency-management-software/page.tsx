@@ -35,7 +35,7 @@ export default function WhatIsAgencyManagementSoftwarePage() {
         {
           heading: "What is the best AI agency management software?",
           paragraphs: [
-            "The best AI agency management software combines daily agency operations—white-label client portals, Kanban project delivery, CRM, proposals, and recurring billing—with native AI agent tooling like Model Context Protocol (MCP). Eidoncore unifies all of these modules under flat workspace pricing ($0 Free, $29/mo Pro for 15 seats, $79/mo Enterprise for unlimited seats) with 111+ MCP tools for Claude and Cursor.",
+            "The best AI agency management software combines daily agency operations—white-label client portals, Kanban project delivery, CRM, proposals, and recurring billing—with native AI agent tooling like Model Context Protocol (MCP). EidonCore unifies all of these modules under flat workspace pricing ($0 Free, $29/mo Pro for 15 seats, $79/mo Enterprise for unlimited seats) with 111+ MCP tools for Claude and Cursor.",
             "When comparing platforms for a design studio, software dev shop, marketing agency, or consulting practice, look beyond task checklists. Evaluate whether the platform removes per-seat pricing penalties as your team grows, supports true white-label branding, and connects automation rules across proposals, projects, and billing.",
           ],
         },
@@ -54,7 +54,7 @@ export default function WhatIsAgencyManagementSoftwarePage() {
         {
           label: "Compare Agency Platforms",
           href: "/compare/",
-          description: "See how Eidoncore compares with Bonsai, HoneyBook, Moxie, and Kitchen.co.",
+          description: "See how EidonCore compares with Bonsai, HoneyBook, Moxie, and Kitchen.co.",
         },
         {
           label: "Transparent Flat Pricing",

@@ -24,7 +24,7 @@ const CARDS: DiffCard[] = [
   {
     num: "02 / 04",
     title: "Full White-Label",
-    desc: "Custom logo, colors, fonts, email templates, and even your own domain. Enterprise plans remove all Eidoncore branding - your clients see only your brand.",
+    desc: "Custom logo, colors, fonts, email templates, and even your own domain. Enterprise plans remove all EidonCore branding - your clients see only your brand.",
     icon: <Palette size={20} className="text-purple-600" />,
   },
   {
@@ -58,7 +58,7 @@ export default function WhyEidoncore() {
           
           {/* Left Column: Sticky Title, Description & Highlights */}
           <div className="lg:col-span-5 lg:sticky lg:top-28 self-start flex flex-col items-start">
-            <SectionBadge text="Why Eidoncore" />
+            <SectionBadge text="Why EidonCore" />
 
             <AnimatedHeading
               as="h2"
@@ -67,7 +67,7 @@ export default function WhyEidoncore() {
             />
 
             <AnimatedText
-              text="Other tools solve one problem. Eidoncore solves all of them - without compromise."
+              text="Other tools solve one problem. EidonCore solves all of them - without compromise."
               mode="line"
               className="mt-4 text-[#64748B] text-base sm:text-lg leading-relaxed text-left"
             />

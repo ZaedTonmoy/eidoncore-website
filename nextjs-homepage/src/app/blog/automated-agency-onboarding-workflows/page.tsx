@@ -33,7 +33,7 @@ export default function AutomatedOnboardingWorkflowsPage() {
         {
           heading: "Maintaining Accountability After Kickoff",
           paragraphs: [
-            "With Eidoncore's nudge reminders and SLA-backed support tickets, if a client hasn't completed their intake form within 24 hours, the system automatically sends a reminder—keeping delivery timelines on track without awkward follow-up emails.",
+            "With EidonCore's nudge reminders and SLA-backed support tickets, if a client hasn't completed their intake form within 24 hours, the system automatically sends a reminder—keeping delivery timelines on track without awkward follow-up emails.",
           ],
         },
       ]}
@@ -61,8 +61,8 @@ export default function AutomatedOnboardingWorkflowsPage() {
       ]}
       faqs={[
         {
-          q: "Can Eidoncore automatically create a project when a client buys a service or signs a proposal?",
-          a: "Yes. Eidoncore Automations and productized Offerings can automatically spin up a matching project template, deploy initial tasks, and attach an intake form upon order placement or proposal signature.",
+          q: "Can EidonCore automatically create a project when a client buys a service or signs a proposal?",
+          a: "Yes. EidonCore Automations and productized Offerings can automatically spin up a matching project template, deploy initial tasks, and attach an intake form upon order placement or proposal signature.",
         },
         {
           q: "Where are client intake form responses stored?",

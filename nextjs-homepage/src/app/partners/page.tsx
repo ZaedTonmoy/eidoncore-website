@@ -26,7 +26,7 @@ export default function PartnersPage() {
             { label: "Partners" },
           ]}
           eyebrow="Affiliate & Solution Partners"
-          title="Grow With Eidoncore"
+          title="Grow With EidonCore"
           description="Refer agencies to the all-in-one AI platform and earn up to 30% recurring monthly commissions for the lifetime of every customer."
           ctaPrimary={{
             label: "Join Partner Program →",
@@ -40,7 +40,7 @@ export default function PartnersPage() {
 
         <KeyTakeaways
           items={[
-            "Eidoncore Partners earn up to 30% recurring monthly commissions for the lifetime of every referred agency workspace.",
+            "EidonCore Partners earn up to 30% recurring monthly commissions for the lifetime of every referred agency workspace.",
             <span key="partner-modules">
               Agencies you refer gain 21 unified modules—
               <Link href="/white-label/" className="text-[#3F72AF] underline hover:opacity-80">
@@ -186,7 +186,7 @@ export default function PartnersPage() {
                     Agency Solution Partner
                   </h3>
                   <p className="mt-3 text-xs sm:text-sm text-[#64748B] leading-relaxed">
-                    Designed for operations consultants and agency builders who implement Eidoncore for clients. Unlock higher commissions and white-glove onboarding.
+                    Designed for operations consultants and agency builders who implement EidonCore for clients. Unlock higher commissions and white-glove onboarding.
                   </p>
 
                   <ul className="mt-6 flex flex-col gap-3">

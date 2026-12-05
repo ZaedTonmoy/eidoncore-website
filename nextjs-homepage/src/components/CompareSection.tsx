@@ -38,8 +38,8 @@ export default function CompareSection() {
                 <thead>
                   <tr className="border-b border-[#E7E7EA] bg-[#F9F9FB] text-[#6B6F76] font-mono text-[10px] sm:text-[11px] uppercase tracking-wider">
                     <th className="py-3.5 px-3.5 sm:px-6 font-semibold">Agency Need</th>
-                    <th className="py-3.5 px-3.5 sm:px-6 font-semibold">Without Eidoncore</th>
-                    <th className="py-3.5 px-3.5 sm:px-6 font-semibold text-[#3F72AF]">With Eidoncore</th>
+                    <th className="py-3.5 px-3.5 sm:px-6 font-semibold">Without EidonCore</th>
+                    <th className="py-3.5 px-3.5 sm:px-6 font-semibold text-[#3F72AF]">With EidonCore</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#E7E7EA]">

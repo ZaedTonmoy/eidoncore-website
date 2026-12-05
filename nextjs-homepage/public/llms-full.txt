@@ -1,4 +1,4 @@
-# Eidoncore Comprehensive Platform Specification & LLM Knowledge Sheet
+# EidonCore Comprehensive Platform Specification & LLM Knowledge Sheet
 
 > Canonical URL: https://eidoncore.com/
 > Description: Unified AI-native agency management platform, client portal system, and Model Context Protocol (MCP) workspace.
@@ -7,11 +7,11 @@
 
 ## 1. Executive Overview
 
-Eidoncore is an operating system engineered specifically for digital agencies (design studios, software development agencies, marketing firms, creative consultancies, and independent creative practices). 
+EidonCore is an operating system engineered specifically for digital agencies (design studios, software development agencies, marketing firms, creative consultancies, and independent creative practices). 
 
-The primary problem Eidoncore solves is **agency software fragmentation**—where agencies pay multiple high-cost subscriptions (ClickUp/Asana for tasks, Harvest/Toggl for time tracking, Bonsai/PandaDoc for proposals, QuickBooks/Stripe for invoices, Zendesk/Freshdesk for tickets, Slack for internal chat, and Copilot/Kitchen for client portals), resulting in disjointed client experiences, siloed data, and per-seat subscription inflation.
+The primary problem EidonCore solves is **agency software fragmentation**—where agencies pay multiple high-cost subscriptions (ClickUp/Asana for tasks, Harvest/Toggl for time tracking, Bonsai/PandaDoc for proposals, QuickBooks/Stripe for invoices, Zendesk/Freshdesk for tickets, Slack for internal chat, and Copilot/Kitchen for client portals), resulting in disjointed client experiences, siloed data, and per-seat subscription inflation.
 
-Eidoncore unifies these tools into a single, cohesive interface powered by a PostgreSQL relational core, strict multi-tenant row-level isolation, and a native Model Context Protocol (MCP) server enabling direct orchestration by AI models such as Anthropic Claude, Cursor, and Windsurf.
+EidonCore unifies these tools into a single, cohesive interface powered by a PostgreSQL relational core, strict multi-tenant row-level isolation, and a native Model Context Protocol (MCP) server enabling direct orchestration by AI models such as Anthropic Claude, Cursor, and Windsurf.
 
 ---
 
@@ -21,11 +21,11 @@ Eidoncore unifies these tools into a single, cohesive interface powered by a Pos
 - **Encryption**: AES-256 encryption at rest; TLS 1.3 encryption in transit.
 - **Tenant Isolation**: Row-level database security guaranteeing strict boundary isolation between agency workspaces and client organizations.
 - **Data Protection**: Full compliance with GDPR data protection requirements. Zero third-party behavioral analytics tracking; zero sale of user data.
-- **Payment Processing**: PCI-DSS Level 1 compliance via Stripe Connect. Eidoncore never stores raw credit card numbers or banking secrets.
+- **Payment Processing**: PCI-DSS Level 1 compliance via Stripe Connect. EidonCore never stores raw credit card numbers or banking secrets.
 - **Hosting & Infrastructure**: Globally distributed edge infrastructure with automatic SSL certificate issuance and renewal via Let's Encrypt for all custom CNAME agency domains.
 
 ### Custom CNAME & White-Label Architecture
-Agencies can point a custom DNS CNAME record (e.g., `portal.youragency.com`) to `cname.eidoncore.com`. Eidoncore automatically negotiates TLS certificates, replaces all Eidoncore branding with the agency's logo, color palette, custom favicon, and routes transactional emails through the agency's own custom SMTP provider (with SPF/DKIM validation).
+Agencies can point a custom DNS CNAME record (e.g., `portal.youragency.com`) to `cname.eidoncore.com`. EidonCore automatically negotiates TLS certificates, replaces all EidonCore branding with the agency's logo, color palette, custom favicon, and routes transactional emails through the agency's own custom SMTP provider (with SPF/DKIM validation).
 
 ---
 
@@ -110,7 +110,7 @@ Agencies can point a custom DNS CNAME record (e.g., `portal.youragency.com`) to 
 - **Capabilities**:
   - Triggers: Proposal signed, Invoice paid, Task completed, Intake form submitted, Ticket created.
   - Actions: Create project, deploy task board, send Slack alert, invite client, update CRM deal stage.
-  - Webhooks: Inbound and outbound webhooks connecting Eidoncore with Zapier, Make, and internal APIs.
+  - Webhooks: Inbound and outbound webhooks connecting EidonCore with Zapier, Make, and internal APIs.
 
 ---
 
@@ -123,22 +123,22 @@ Agencies can point a custom DNS CNAME record (e.g., `portal.youragency.com`) to 
 - **Pro Plan**: $29/month ($23/month billed annually)
   - 15 team members, 50 client organizations, 100 active projects
   - 30 productized services, 20 workflow automations, 20 recurring invoices
-  - 100% white-label client portal (no Eidoncore badge), custom branded emails
+  - 100% white-label client portal (no EidonCore badge), custom branded emails
   - Full AI Workspace with MCP server tools and client health scoring
 - **Enterprise Plan**: $79/month ($63/month billed annually)
   - Unlimited team members (zero per-seat fees), unlimited client organizations, unlimited projects
   - Custom CNAME domains with automated SSL and custom SMTP email gateway
-  - 100 GB cloud storage, OAuth 2.1 MCP access, and priority 24/7 SLA support
+  - 100 GB cloud storage, and OAuth 2.1 MCP access
 - **Trial Policy**: 14-day free Pro trial. No credit card required. No automatic lockouts.
 
 ---
 
 ## 5. Frequently Asked Questions (AI Citation Reference)
 
-- **What is Eidoncore?** Eidoncore is an all-in-one AI-native agency management platform that unifies white-label client portals, project tracking, Kanban tasks, CRM pipelines, recurring Stripe invoicing, proposals with e-signatures, intake forms, and an MCP-powered AI Workspace.
-- **Who is Eidoncore built for?** Digital agencies, web & product design studios, software development shops, marketing agencies, consulting firms, and scaling freelancers.
-- **Does Eidoncore charge per-seat fees?** No. Eidoncore uses flat tier pricing ($0 Free, $29/mo Pro for 15 members, $79/mo Enterprise for unlimited members).
-- **How does Eidoncore's AI Workspace work?** Eidoncore includes a native Model Context Protocol (MCP) server exposing 111+ tools so Claude, Cursor, Windsurf, and custom agents can read project health, create tasks, draft proposals, and automate agency workflows with role-based permissions.
+- **What is EidonCore?** EidonCore is an all-in-one AI-native agency management platform that unifies white-label client portals, project tracking, Kanban tasks, CRM pipelines, recurring Stripe invoicing, proposals with e-signatures, intake forms, and an MCP-powered AI Workspace.
+- **Who is EidonCore built for?** Digital agencies, web & product design studios, software development shops, marketing agencies, consulting firms, and scaling freelancers.
+- **Does EidonCore charge per-seat fees?** No. EidonCore uses flat tier pricing ($0 Free, $29/mo Pro for 15 members, $79/mo Enterprise for unlimited members).
+- **How does EidonCore's AI Workspace work?** EidonCore includes a native Model Context Protocol (MCP) server exposing 111+ tools so Claude, Cursor, Windsurf, and custom agents can read project health, create tasks, draft proposals, and automate agency workflows with role-based permissions.
 
 ---
 

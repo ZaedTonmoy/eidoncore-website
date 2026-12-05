@@ -15,9 +15,9 @@ export default function TermsPage() {
     <div className="min-h-screen bg-white text-[#0B0B0F] flex flex-col antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F]">
       <JsonLd
         schema={getArticleSchema({
-          title: "Terms of Service — Eidoncore",
+          title: "Terms of Service — EidonCore",
           description:
-            "Last updated: March 1, 2026. Please read these terms carefully before accessing or using Eidoncore's agency management platform and API services.",
+            "Last updated: March 1, 2026. Please read these terms carefully before accessing or using EidonCore's agency management platform and API services.",
           path: "/terms/",
           datePublished: "2026-03-01",
           dateModified: "2026-03-01",
@@ -34,12 +34,12 @@ export default function TermsPage() {
           ]}
           eyebrow="Legal Agreement"
           title="Terms of Service"
-          description="Last updated: March 1, 2026. Please read these terms carefully before accessing or using Eidoncore's agency management platform and API services."
+          description="Last updated: March 1, 2026. Please read these terms carefully before accessing or using EidonCore's agency management platform and API services."
         />
 
         <KeyTakeaways
           items={[
-            "Your agency retains 100% ownership of all client records, deliverables, invoices, and files uploaded to your Eidoncore workspace.",
+            "Your agency retains 100% ownership of all client records, deliverables, invoices, and files uploaded to your EidonCore workspace.",
             "Subscriptions are billed monthly or annually at flat workspace rates ($0 Free, $29/mo Pro, $79/mo Enterprise) with zero long-term lock-in.",
             "API and MCP AI Workspace access uses OAuth 2.1 PKCE and role-scoped permissions governed by your workspace administrators.",
             "Workspaces can be exported or cancelled at any time; questions regarding terms can be sent to hello@eidoncore.com.",
@@ -55,9 +55,9 @@ export default function TermsPage() {
                 <FileCheck className="w-6 h-6 text-[#3F72AF] shrink-0 mt-0.5" />
                 <div className="text-xs sm:text-sm text-[#64748B]">
                   <strong className="text-[#0F172A] font-semibold block mb-1">Agreement Overview:</strong>
-                  By registering for an account or using Eidoncore software and API endpoints, you agree to be bound by these Terms of Service.{" "}
+                  By registering for an account or using EidonCore software and API endpoints, you agree to be bound by these Terms of Service.{" "}
                   <span className="block mt-1.5 text-[11px] font-mono text-[#64748B]">
-                    Published by Eidoncore Legal Team · Updated <time dateTime="2026-12-02">December 2, 2026</time>
+                    Published by EidonCore Legal Team · Updated <time dateTime="2026-12-02">December 2, 2026</time>
                   </span>
                 </div>
               </div>
@@ -65,7 +65,7 @@ export default function TermsPage() {
               <div>
                 <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-4">1. Accounts & Registration</h2>
                 <p>
-                  To access Eidoncore, you must create a workspace account. You agree to provide accurate, current, and complete registration information. You are responsible for safeguarding your login credentials and for all actions taken under your account.
+                  To access EidonCore, you must create a workspace account. You agree to provide accurate, current, and complete registration information. You are responsible for safeguarding your login credentials and for all actions taken under your account.
                 </p>
               </div>
 
@@ -79,7 +79,7 @@ export default function TermsPage() {
               <div>
                 <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-4">3. Data Ownership & Intellectual Property</h2>
                 <p>
-                  You retain all intellectual property rights and title to the agency data, client communications, deliverables, designs, and files uploaded to your Eidoncore workspace. Eidoncore claims no ownership over your client information.
+                  You retain all intellectual property rights and title to the agency data, client communications, deliverables, designs, and files uploaded to your EidonCore workspace. EidonCore claims no ownership over your client information.
                 </p>
               </div>
 

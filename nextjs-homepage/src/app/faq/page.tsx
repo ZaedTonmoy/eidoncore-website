@@ -20,14 +20,14 @@ const EXTENDED_FAQS: FAQItem[] = [
   },
   {
     q: "What are your support hours and SLA options?",
-    a: "Free plans include community support. Pro plans ($29/mo) include standard support Mon–Fri, 9am–6pm EST with an average response time under 4 hours. Enterprise plans ($79/mo) include dedicated 24/7 SLA support.",
+    a: "Free plans include community support. Pro plans ($29/mo) include standard support Mon–Fri, 9am–6pm EST with an average response time under 4 hours. Enterprise plans ($79/mo) include priority email support.",
   },
   {
     q: "How do client payments and Stripe Connect payouts work?",
-    a: "Connect your own Stripe account via Stripe Connect so client invoice payments and recurring retainers go directly to your agency's bank account with zero Eidoncore transaction markup.",
+    a: "Connect your own Stripe account via Stripe Connect so client invoice payments and recurring retainers go directly to your agency's bank account with zero EidonCore transaction markup.",
   },
   {
-    q: "How does Eidoncore secure MCP AI assistant access?",
+    q: "How does EidonCore secure MCP AI assistant access?",
     a: "AI connections to Claude, Cursor, or other MCP clients use OAuth 2.1 with PKCE, scoped permissions, and role-based access control so AI agents can only access what the authenticated user is permitted to see.",
   },
   {
@@ -54,7 +54,7 @@ export default function FAQPage() {
           ]}
           eyebrow="Help & Knowledge Base"
           title="Frequently Asked Questions"
-          description="Everything you need to know about Eidoncore plans, AI tools, client portals, and security. Need more help? Our team is always here for you."
+          description="Everything you need to know about EidonCore plans, AI tools, client portals, and security. Need more help? Our team is always here for you."
           ctaPrimary={{
             label: "Contact Support →",
             href: "/contact/",
@@ -67,8 +67,8 @@ export default function FAQPage() {
 
         <KeyTakeaways
           items={[
-            "Eidoncore offers a permanent Free plan ($0) for up to 2 team members plus flat workspace pricing: Pro at $29/mo (15 members) and Enterprise at $79/mo (unlimited members).",
-            "Pro and Enterprise workspaces support custom CNAME domains (e.g., portal.youragency.com) with automated SSL and zero Eidoncore branding.",
+            "EidonCore offers a permanent Free plan ($0) for up to 2 team members plus flat workspace pricing: Pro at $29/mo (15 members) and Enterprise at $79/mo (unlimited members).",
+            "Pro and Enterprise workspaces support custom CNAME domains (e.g., portal.youragency.com) with automated SSL and zero EidonCore branding.",
             "After the 14-day Pro trial, workspaces automatically downgrade to Free with zero data loss and no credit card required upfront.",
             "All workspace data is protected by AES-256 encryption, TLS 1.3, 2FA support, and strict multi-tenant isolation.",
           ]}
@@ -87,7 +87,7 @@ export default function FAQPage() {
                     Responsive Support
                   </h2>
                   <p className="mt-2 text-xs text-[#64748B] leading-relaxed">
-                    Standard support Mon–Fri, 9am–6pm EST on Pro, plus dedicated 24/7 SLA support on Enterprise.
+                    Standard support Mon–Fri, 9am–6pm EST on Pro, plus priority email support on Enterprise.
                   </p>
                 </div>
                 <div className="mt-6 pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-xs text-[#64748B] group-hover:text-[#0F172A] transition-colors">

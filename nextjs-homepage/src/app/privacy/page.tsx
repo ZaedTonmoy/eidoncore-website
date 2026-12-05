@@ -15,9 +15,9 @@ export default function PrivacyPage() {
     <div className="min-h-screen bg-white text-[#0B0B0F] flex flex-col antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F]">
       <JsonLd
         schema={getArticleSchema({
-          title: "Privacy Policy — Eidoncore",
+          title: "Privacy Policy — EidonCore",
           description:
-            "Last updated: March 1, 2026. At Eidoncore, your privacy matters. We maintain strict tenant isolation, zero third-party tracking, and GDPR-compliant data standards.",
+            "Last updated: March 1, 2026. At EidonCore, your privacy matters. We maintain strict tenant isolation, zero third-party tracking, and GDPR-compliant data standards.",
           path: "/privacy/",
           datePublished: "2026-03-01",
           dateModified: "2026-03-01",
@@ -34,13 +34,13 @@ export default function PrivacyPage() {
           ]}
           eyebrow="Data Protection & Governance"
           title="Privacy Policy"
-          description="Last updated: March 1, 2026. At Eidoncore, your privacy matters. We maintain strict tenant isolation, zero third-party tracking, and GDPR-compliant data standards."
+          description="Last updated: March 1, 2026. At EidonCore, your privacy matters. We maintain strict tenant isolation, zero third-party tracking, and GDPR-compliant data standards."
         />
 
         <KeyTakeaways
           items={[
-            "Eidoncore enforces strict multi-tenant data isolation so client, project, and billing records are scoped exclusively to your agency workspace.",
-            "All credit card and payment processing runs directly through Stripe; zero cardholder details are stored on Eidoncore servers.",
+            "EidonCore enforces strict multi-tenant data isolation so client, project, and billing records are scoped exclusively to your agency workspace.",
+            "All credit card and payment processing runs directly through Stripe; zero cardholder details are stored on EidonCore servers.",
             "Email add-on and browser extension integrations only access messages you explicitly open or choose to save, never scanning your full mailbox.",
             "Workspace data is encrypted in transit (TLS 1.3) and at rest (AES-256) with GDPR-aligned export and deletion controls.",
           ]}
@@ -55,9 +55,9 @@ export default function PrivacyPage() {
                 <Shield className="w-6 h-6 text-[#3F72AF] shrink-0 mt-0.5" />
                 <div className="text-xs sm:text-sm text-[#64748B]">
                   <strong className="text-[#0F172A] font-semibold block mb-1">Our Core Privacy Commitment:</strong>
-                  Your workspace data belongs exclusively to you. Eidoncore will never sell your personal information or use your agency deliverables, client lists, or financial data for advertising.{" "}
+                  Your workspace data belongs exclusively to you. EidonCore will never sell your personal information or use your agency deliverables, client lists, or financial data for advertising.{" "}
                   <span className="block mt-1.5 text-[11px] font-mono text-[#64748B]">
-                    Published by Eidoncore Privacy Team · Updated <time dateTime="2026-12-02">December 2, 2026</time>
+                    Published by EidonCore Privacy Team · Updated <time dateTime="2026-12-02">December 2, 2026</time>
                   </span>
                 </div>
               </div>
@@ -66,11 +66,11 @@ export default function PrivacyPage() {
                 <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-4">1. Information We Collect</h2>
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">Account Information</h3>
                 <p>
-                  When you register for Eidoncore, we collect your name, email address, agency name, and workspace credentials. When subscribing to paid tiers, credit card and payment information is securely processed directly via Stripe — zero cardholder details are ever stored on Eidoncore servers.
+                  When you register for EidonCore, we collect your name, email address, agency name, and workspace credentials. When subscribing to paid tiers, credit card and payment information is securely processed directly via Stripe — zero cardholder details are ever stored on EidonCore servers.
                 </p>
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">Agency Data</h3>
                 <p>
-                  All records created within your tenant — including client profiles, project tasks, milestones, proposals, messages, files, and invoice items — remain strictly your confidential property. We process this data solely to provide and maintain the Eidoncore platform.
+                  All records created within your tenant — including client profiles, project tasks, milestones, proposals, messages, files, and invoice items — remain strictly your confidential property. We process this data solely to provide and maintain the EidonCore platform.
                 </p>
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">Usage Telemetry</h3>
                 <p>
@@ -81,7 +81,7 @@ export default function PrivacyPage() {
               <div>
                 <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-4">2. How We Use Your Information</h2>
                 <ul className="list-disc pl-5 flex flex-col gap-2">
-                  <li>To provide, operate, and scale the Eidoncore software suite.</li>
+                  <li>To provide, operate, and scale the EidonCore software suite.</li>
                   <li>To process subscription payments and reconcile billing transactions via Stripe Connect.</li>
                   <li>To dispatch transactional system alerts, security notifications, and client portal updates.</li>
                   <li>To detect and remediate infrastructure anomalies, security threats, and fraudulent access.</li>
@@ -120,7 +120,7 @@ export default function PrivacyPage() {
                 
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">What we access</h3>
                 <p>
-                  When you use the Eidoncore add-on for Gmail or the Eidoncore browser extension, we read only the email that is open when you choose an Eidoncore action — its subject, sender, recipients, date, body and the attachments you select. We never scan, index or sync your mailbox. If you connect your Google account to send replies from Eidoncore, we use permission to send email on your behalf only when you press Send; we cannot read your mailbox with it. Email you forward, copy (BCC) or auto-forward to your personal Eidoncore address is received by us like any other email.
+                  When you use the EidonCore add-on for Gmail or the EidonCore browser extension, we read only the email that is open when you choose an EidonCore action — its subject, sender, recipients, date, body and the attachments you select. We never scan, index or sync your mailbox. If you connect your Google account to send replies from EidonCore, we use permission to send email on your behalf only when you press Send; we cannot read your mailbox with it. Email you forward, copy (BCC) or auto-forward to your personal EidonCore address is received by us like any other email.
                 </p>
 
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">What we store</h3>
@@ -140,7 +140,7 @@ export default function PrivacyPage() {
 
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">Browser extension</h3>
                 <p>
-                  The extension stores its sign-in tokens in your browser, reads the current page only when you use &ldquo;Send to Eidoncore&rdquo;, and sends data only to your Eidoncore workspace. It contains no analytics or tracking. Disconnecting revokes its access.
+                  The extension stores its sign-in tokens in your browser, reads the current page only when you use &ldquo;Send to EidonCore&rdquo;, and sends data only to your EidonCore workspace. It contains no analytics or tracking. Disconnecting revokes its access.
                 </p>
 
                 <div className="mt-5 p-4 sm:p-5 bg-[#F8FAFC] border border-[#3F72AF]/30 rounded-xl">
@@ -149,7 +149,7 @@ export default function PrivacyPage() {
                     <span>Google API Services User Data Policy</span>
                   </h3>
                   <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
-                    Eidoncore&apos;s use and transfer to any other app of information received from Google APIs will adhere to the{" "}
+                    EidonCore&apos;s use and transfer to any other app of information received from Google APIs will adhere to the{" "}
                     <a
                       href="https://developers.google.com/terms/api-services-user-data-policy"
                       target="_blank"
@@ -166,7 +166,7 @@ export default function PrivacyPage() {
               <div>
                 <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-4">6. Your Legal Rights (GDPR & CCPA)</h2>
                 <p>
-                  Under GDPR and CCPA, you hold the legal right to access, export, rectify, or permanently delete all personal data associated with your Eidoncore account at any time. Stored data is deleted when its retention period ends, when you delete the record, or when your workspace is deleted. To request a complete data archive or account deletion, contact our <a href="/contact/" className="text-[#3F72AF] underline">privacy team</a> at <a href="mailto:hello@eidoncore.com" className="text-[#3F72AF] underline">hello@eidoncore.com</a>.
+                  Under GDPR and CCPA, you hold the legal right to access, export, rectify, or permanently delete all personal data associated with your EidonCore account at any time. Stored data is deleted when its retention period ends, when you delete the record, or when your workspace is deleted. To request a complete data archive or account deletion, contact our <a href="/contact/" className="text-[#3F72AF] underline">privacy team</a> at <a href="mailto:hello@eidoncore.com" className="text-[#3F72AF] underline">hello@eidoncore.com</a>.
                 </p>
               </div>
 

@@ -415,8 +415,8 @@ export default function DocsPage() {
       <JsonLd
         schema={getArticleSchema({
           type: ["TechArticle", "Article"],
-          title: activeArticle ? `${activeArticle.title} — Eidoncore Documentation` : "Eidoncore Documentation",
-          description: "Comprehensive guides and technical documentation for the Eidoncore agency operating system.",
+          title: activeArticle ? `${activeArticle.title} — EidonCore Documentation` : "EidonCore Documentation",
+          description: "Comprehensive guides and technical documentation for the EidonCore agency operating system.",
           path: `/docs/${activeArticle ? `?article=${activeArticle.slug}` : ""}`,
           datePublished: "2026-01-15",
           dateModified: "2026-09-01",
@@ -605,9 +605,9 @@ export default function DocsPage() {
                 compact
                 className="mb-8"
                 items={[
-                  `Guide ${activeIndex + 1} of ${docsData.length} in the ${activeArticle.category} section of Eidoncore Documentation.`,
+                  `Guide ${activeIndex + 1} of ${docsData.length} in the ${activeArticle.category} section of EidonCore Documentation.`,
                   `Step-by-step setup and usage guide for ${activeArticle.title}.`,
-                  "Maintained by the Eidoncore Documentation Team.",
+                  "Maintained by the EidonCore Documentation Team.",
                 ]}
               />
               <div

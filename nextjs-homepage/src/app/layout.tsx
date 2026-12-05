@@ -27,7 +27,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Eidoncore | All-in-One AI Agency Management Platform",
+  title: "EidonCore | All-in-One AI Agency Management Platform",
   description:
     "All-in-one AI agency management platform unifying white-label client portals, projects, CRM, invoicing, and MCP AI workflows with flat team pricing.",
   metadataBase: new URL("https://eidoncore.com"),
@@ -59,17 +59,17 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Eidoncore | All-in-One AI Agency Management Platform",
+    title: "EidonCore | All-in-One AI Agency Management Platform",
     description:
       "All-in-one AI agency management platform unifying white-label client portals, projects, CRM, invoicing, and MCP AI workflows with flat team pricing.",
     url: "https://eidoncore.com",
-    siteName: "Eidoncore",
+    siteName: "EidonCore",
     images: [
       {
         url: "/images/og-image.webp",
         width: 1200,
         height: 630,
-        alt: "Eidoncore Platform",
+        alt: "EidonCore Platform",
       },
     ],
     locale: "en_US",
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Eidoncore | All-in-One AI Agency Management Platform",
+    title: "EidonCore | All-in-One AI Agency Management Platform",
     description:
       "All-in-one AI agency management platform unifying white-label client portals, projects, CRM, invoicing, and MCP AI workflows with flat team pricing.",
     images: ["https://eidoncore.com/images/og-image.webp"],

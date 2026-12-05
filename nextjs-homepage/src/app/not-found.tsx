@@ -3,7 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "Page not found — Eidoncore",
+  title: "Page not found — EidonCore",
   robots: { index: false },
   alternates: { canonical: null },
 };

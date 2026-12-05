@@ -7,7 +7,7 @@ export default function DesignStudiosPage() {
       slug="design-studios"
       eyebrow="Design Studios"
       title="Design Studios Deserve Better Tools"
-      description="Stop managing creative projects in spreadsheets and chat threads. Eidoncore gives your design studio a dedicated workspace for every project, client, and deliverable."
+      description="Stop managing creative projects in spreadsheets and chat threads. EidonCore gives your design studio a dedicated workspace for every project, client, and deliverable."
       takeaways={[
         "Design studios scope deliverables, track revision rounds, and compare estimated vs. actual hours per project.",
         "Productized design offerings let clients browse and order fixed-scope packages like brand identity or web design.",

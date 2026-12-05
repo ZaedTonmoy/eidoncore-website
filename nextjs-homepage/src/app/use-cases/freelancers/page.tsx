@@ -7,9 +7,9 @@ export default function FreelancersPage() {
       slug="freelancers"
       eyebrow="Freelancers & Solopreneurs"
       title="One Platform To Run Your Entire Business"
-      description="Stop juggling 5 different tools. Eidoncore gives freelancers and solopreneurs project management, invoicing, CRM, a client portal, and reporting—all in one workspace."
+      description="Stop juggling 5 different tools. EidonCore gives freelancers and solopreneurs project management, invoicing, CRM, a client portal, and reporting—all in one workspace."
       takeaways={[
-        "Freelancers can start on Eidoncore's permanent Free plan and scale into a full agency workspace without migrating tools.",
+        "Freelancers can start on EidonCore's permanent Free plan and scale into a full agency workspace without migrating tools.",
         "A branded client portal lets solo operators look like an established studio with centralized files and approvals.",
         "Automated invoice reminders, recurring tasks, and revenue insights save hours of weekly admin.",
       ]}

@@ -9,7 +9,7 @@ export const siteContent = {
     eyebrowHref: "#features",
     headline: "Run your AI-powered agency from one platform",
     subheadline:
-      "Eidoncore gives digital agencies, design studios, and consulting firms one workspace for client portals, projects, CRM, and invoicing—replacing 6 separate subscriptions.",
+      "EidonCore gives digital agencies, design studios, and consulting firms one workspace for client portals, projects, CRM, and invoicing—replacing 6 separate subscriptions.",
     ctaPrimary: {
       label: "Start Free Trial →",
       href: "https://register.eidoncore.com/",
@@ -103,7 +103,7 @@ export const siteContent = {
     eyebrow: "Consolidate",
     title: "Replace Your Entire Tool Stack",
     description:
-      "Eidoncore replaces 6 separate SaaS tools—Asana, HubSpot, QuickBooks, PandaDoc, Notion, and Zendesk—with one unified agency platform starting at $0 per month.",
+      "EidonCore replaces 6 separate SaaS tools—Asana, HubSpot, QuickBooks, PandaDoc, Notion, and Zendesk—with one unified agency platform starting at $0 per month.",
     savingsNote: "Estimated agency savings: $200+/month",
     rows: [
       { need: "Project Management", traditional: "Asana / Monday.com", eidoncore: "Built-in" },
@@ -122,7 +122,7 @@ export const siteContent = {
     eyebrow: "Pricing",
     title: "Simple, Transparent Pricing",
     description:
-      "Eidoncore offers three transparent plans: Free ($0/month for 2 team members and 3 clients), Pro ($29/month for 15 team members and 50 clients), and Enterprise ($79/month for unlimited seats and full white-labeling), all backed by a 14-day free Pro trial.",
+      "EidonCore offers three transparent plans: Free ($0/month for 2 team members and 3 clients), Pro ($29/month for 15 team members and 50 clients), and Enterprise ($79/month for unlimited seats and full white-labeling), all backed by a 14-day free Pro trial.",
     tiers: [
       {
         name: "Free",
@@ -176,8 +176,6 @@ export const siteContent = {
           "Full White-Label Removal",
           "Advanced Security & Audit Logs",
           "100 GB Cloud Storage",
-          "Dedicated Success Manager",
-          "Priority 24/7 SLA Support",
         ],
         cta: "Contact Sales",
         href: "/contact/",
@@ -193,7 +191,7 @@ export const siteContent = {
     items: [
       {
         q: "Is there a free plan?",
-        a: "Yes. Eidoncore offers a permanent Free plan at $0 per month that includes 2 team members, 3 clients, 5 active projects, and 500 MB of storage with no credit card required.",
+        a: "Yes. EidonCore offers a permanent Free plan at $0 per month that includes 2 team members, 3 clients, 5 active projects, and 500 MB of storage with no credit card required.",
       },
       {
         q: "Can I use my own domain?",
@@ -209,11 +207,11 @@ export const siteContent = {
       },
       {
         q: "Is my data secure?",
-        a: "Eidoncore protects every workspace with AES-256 encryption at rest, TLS 1.3 in transit, two-factor authentication, and 5 role-based permission levels with strict multi-tenant isolation.",
+        a: "EidonCore protects every workspace with AES-256 encryption at rest, TLS 1.3 in transit, two-factor authentication, and 5 role-based permission levels with strict multi-tenant isolation.",
       },
       {
-        q: "Does Eidoncore support AI assistants?",
-        a: "Yes. Eidoncore connects Claude, Cursor, and Windsurf to 111 live agency tools via the Model Context Protocol (MCP) using OAuth 2.1 PKCE authentication.",
+        q: "Does EidonCore support AI assistants?",
+        a: "Yes. EidonCore connects Claude, Cursor, and Windsurf to 111 live agency tools via the Model Context Protocol (MCP) using OAuth 2.1 PKCE authentication.",
       },
     ],
   },
@@ -221,7 +219,7 @@ export const siteContent = {
   // 13. FOOTER
   footer: {
     logo: {
-      name: "Eidoncore",
+      name: "EidonCore",
       tagline: "The AI-powered platform to manage and scale your client agency.",
     },
     columns: [
@@ -270,7 +268,7 @@ export const siteContent = {
       },
     ],
     legal: {
-      copyright: `© ${new Date().getFullYear()} Eidoncore All rights reserved.`,
+      copyright: `© ${new Date().getFullYear()} EidonCore All rights reserved.`,
       badges: ["TLS & Encrypted Storage", "Tenant Isolated", "Privacy-First"],
       links: [
         { label: "Privacy Policy", href: "/privacy/" },
