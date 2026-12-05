@@ -52,9 +52,9 @@ export default function ChangelogPage() {
     <div className="min-h-screen bg-white text-[#0B0B0F] flex flex-col antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F]">
       <JsonLd
         schema={getArticleSchema({
-          title: "What's New in Eidoncore — Changelog",
+          title: "What's New in EidonCore — Changelog",
           description:
-            "All notable changes, new features, improvements, and bug fixes across every Eidoncore platform release.",
+            "All notable changes, new features, improvements, and bug fixes across every EidonCore platform release.",
           path: "/changelog/",
           datePublished: "2026-07-01",
           dateModified: latest?.date || "2026-11-30",
@@ -69,8 +69,8 @@ export default function ChangelogPage() {
             { label: "Changelog" },
           ]}
           eyebrow="Release History"
-          title="What's New in Eidoncore"
-          description={`Track every Eidoncore platform release up to v${latest?.version || "9.16.1"} (${latest?.date || "2026-11-30"}), synced directly with our documentation changelog.`}
+          title="What's New in EidonCore"
+          description={`Track every EidonCore platform release up to v${latest?.version || "9.16.1"} (${latest?.date || "2026-11-30"}), synced directly with our documentation changelog.`}
           ctaPrimary={{
             label: "Start Free Trial →",
             href: "https://register.eidoncore.com/",

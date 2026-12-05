@@ -25,7 +25,7 @@ export default function TeamProfileTemplate({ profile }: { profile: LeaderProfil
     url: `https://eidoncore.com/about/${profile.slug}/`,
     worksFor: {
       "@type": "Organization",
-      name: "Eidoncore",
+      name: "EidonCore",
       url: "https://eidoncore.com",
     },
   };
@@ -78,11 +78,11 @@ export default function TeamProfileTemplate({ profile }: { profile: LeaderProfil
                   className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#0F172A] leading-[1.1]"
                 />
                 <p className="mt-2 text-base sm:text-lg font-semibold text-[#3F72AF]">
-                  {profile.role} — Eidoncore
+                  {profile.role} — EidonCore
                 </p>
 
                 <p className="mt-4 text-sm sm:text-base text-[#334155] leading-relaxed">
-                  We provide Eidoncore as an all-in-one AI agency management platform unifying 21 native modules and 111 MCP AI tools, with plans starting at $0 per month.{" "}
+                  We provide EidonCore as an all-in-one AI agency management platform unifying 21 native modules and 111 MCP AI tools, with plans starting at $0 per month.{" "}
                   {profile.bio}
                 </p>
                 <p className="mt-3 text-sm sm:text-base text-[#64748B] leading-relaxed">
@@ -127,7 +127,7 @@ export default function TeamProfileTemplate({ profile }: { profile: LeaderProfil
 
         <KeyTakeaways
           items={[
-            `${profile.name} serves as ${profile.role} at Eidoncore, founded in 2024.`,
+            `${profile.name} serves as ${profile.role} at EidonCore, founded in 2024.`,
             profile.bio,
             ...profile.focusAreas
               .slice(0, 2)
@@ -141,7 +141,7 @@ export default function TeamProfileTemplate({ profile }: { profile: LeaderProfil
             <div className="max-w-2xl mb-12">
               <SectionBadge text="Focus & Ownership" />
               <h2 className="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-[#0F172A]">
-                What {profile.shortName} Leads at Eidoncore
+                What {profile.shortName} Leads at EidonCore
               </h2>
             </div>
 

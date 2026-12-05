@@ -311,14 +311,14 @@ export default function UseCasesPage() {
           breadcrumbs={[{ label: "Home", href: "/" }, { label: "Use Cases" }]}
           eyebrow="Use Cases"
           title="Built for the way your agency works"
-          description="Marketing, design, software, consulting or solo. See how Eidoncore fits your workflow from the first proposal to the final invoice."
+          description="Marketing, design, software, consulting or solo. See how EidonCore fits your workflow from the first proposal to the final invoice."
           ctaPrimary={{ label: "Start 14-Day Free Trial →", href: "https://register.eidoncore.com/" }}
           ctaSecondary={{ label: "Explore 21 Modules", href: "/features/" }}
         />
 
         <KeyTakeaways
           items={[
-            "Eidoncore adapts to marketing agencies, design studios, software development shops, consulting firms, and solo freelancers using one 21-module OS.",
+            "EidonCore adapts to marketing agencies, design studios, software development shops, consulting firms, and solo freelancers using one 21-module OS.",
             "Each workflow connects intake forms, proposals with e-signatures, Kanban tasks, time tracking, and Stripe invoicing in one workspace.",
             "Custom CNAME white-label portals let agencies present deliverables, reports, and support tickets under their own domain.",
             "Flat workspace pricing ($0 Free, $29/mo Pro, $79/mo Enterprise) prevents per-seat cost spikes as client and team counts grow.",

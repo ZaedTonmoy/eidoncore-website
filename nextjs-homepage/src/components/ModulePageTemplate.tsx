@@ -72,7 +72,7 @@ export default function ModulePageTemplate({
   features,
   bentoTitle = "Engineered for Agency Scale",
   bentoEyebrow = "Key Capabilities",
-  bentoDescription = "Every tool is designed to work in synergy with the entire Eidoncore suite.",
+  bentoDescription = "Every tool is designed to work in synergy with the entire EidonCore suite.",
   bentoCards,
   customSection,
   useBlendedImages,
@@ -83,12 +83,12 @@ export default function ModulePageTemplate({
       ? faqs
       : [
           {
-            q: `What does Eidoncore's ${name} module do?`,
+            q: `What does EidonCore's ${name} module do?`,
             a: description,
           },
           {
-            q: `How does ${name} work with the rest of Eidoncore?`,
-            a: `${name} connects directly to Eidoncore's white-label client portal, CRM, project delivery, invoicing, and MCP AI Workspace under flat team pricing ($0 Free, $29/mo Pro, $79/mo Enterprise).`,
+            q: `How does ${name} work with the rest of EidonCore?`,
+            a: `${name} connects directly to EidonCore's white-label client portal, CRM, project delivery, invoicing, and MCP AI Workspace under flat team pricing ($0 Free, $29/mo Pro, $79/mo Enterprise).`,
           },
         ];
   const isBlended =

@@ -22,8 +22,8 @@ export default function McpAiWorkflowsPage() {
         {
           heading: "How do agencies use MCP with Claude?",
           paragraphs: [
-            "Agencies connect Claude Desktop, Cursor, or Windsurf to Eidoncore's OAuth 2.1 MCP server so the assistant can read live workspace data and execute structured actions safely. In practice, teams use MCP with Claude to break down client scopes into tasks, summarize open support tickets before status calls, and draft proposals from their service catalog.",
-            "Model Context Protocol (MCP) is an open standard that lets AI tools call structured tools exposed by your software platform. Eidoncore's AI Workspace includes a native MCP server with 111+ tool calls spanning projects, tasks, CRM, invoicing, proposals, and support tickets.",
+            "Agencies connect Claude Desktop, Cursor, or Windsurf to EidonCore's OAuth 2.1 MCP server so the assistant can read live workspace data and execute structured actions safely. In practice, teams use MCP with Claude to break down client scopes into tasks, summarize open support tickets before status calls, and draft proposals from their service catalog.",
+            "Model Context Protocol (MCP) is an open standard that lets AI tools call structured tools exposed by your software platform. EidonCore's AI Workspace includes a native MCP server with 111+ tool calls spanning projects, tasks, CRM, invoicing, proposals, and support tickets.",
           ],
           bullets: [
             "Project & Task Orchestration: Inspect active milestones, check overdue tasks, and generate structured task breakdowns from client scopes.",
@@ -35,7 +35,7 @@ export default function McpAiWorkflowsPage() {
         {
           heading: "Combining Deterministic Automations with AI Agents",
           paragraphs: [
-            "AI works best alongside deterministic trigger-and-action rules. Use Eidoncore Automations for predictable workflows—like spinning up a project when a proposal is signed or an invoice is paid—and use the MCP AI Workspace for reasoning, summarization, and planning.",
+            "AI works best alongside deterministic trigger-and-action rules. Use EidonCore Automations for predictable workflows—like spinning up a project when a proposal is signed or an invoice is paid—and use the MCP AI Workspace for reasoning, summarization, and planning.",
           ],
         },
       ]}
@@ -43,7 +43,7 @@ export default function McpAiWorkflowsPage() {
         {
           label: "AI Workspace & MCP",
           href: "/ai-workspace/",
-          description: "Explore Eidoncore's native MCP server and supported AI assistants.",
+          description: "Explore EidonCore's native MCP server and supported AI assistants.",
         },
         {
           label: "Workflow Automations",
@@ -63,8 +63,8 @@ export default function McpAiWorkflowsPage() {
       ]}
       faqs={[
         {
-          q: "Which AI tools work with Eidoncore's AI Workspace?",
-          a: "Eidoncore's MCP server connects with MCP-compatible assistants including Claude, Cursor, Windsurf, and custom agentic workflows.",
+          q: "Which AI tools work with EidonCore's AI Workspace?",
+          a: "EidonCore's MCP server connects with MCP-compatible assistants including Claude, Cursor, Windsurf, and custom agentic workflows.",
         },
         {
           q: "Are AI actions restricted by team permissions?",

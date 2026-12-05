@@ -25,7 +25,7 @@ const TESTIMONIALS: Testimonial[] = [
     replaced: ["Trello", "HubSpot", "QuickBooks"],
     quote: (
       <>
-        We replaced Trello, HubSpot, and QuickBooks with just Eidoncore. Having our project budgets, client CRM, and invoicing connected in one platform{" "}
+        We replaced Trello, HubSpot, and QuickBooks with just EidonCore. Having our project budgets, client CRM, and invoicing connected in one platform{" "}
         <mark className="bg-[#3F72AF]/15 text-[#0B0B0F] px-1 rounded font-medium">saved us 15+ hours every week</mark> and{" "}
         <mark className="bg-[#3F72AF]/15 text-[#0B0B0F] px-1 rounded font-medium">eliminated all context switching</mark>.
       </>
@@ -40,7 +40,7 @@ const TESTIMONIALS: Testimonial[] = [
     replaced: ["Asana", "Mailchimp", "Harvest"],
     quote: (
       <>
-        Switching from Asana, Mailchimp, and Harvest felt risky, but Eidoncore paid for itself in a month. Client reporting is now{" "}
+        Switching from Asana, Mailchimp, and Harvest felt risky, but EidonCore paid for itself in a month. Client reporting is now{" "}
         <mark className="bg-[#3F72AF]/15 text-[#0B0B0F] px-1 rounded font-medium">fully automated</mark> and our billing errors{" "}
         <mark className="bg-[#3F72AF]/15 text-[#0B0B0F] px-1 rounded font-medium">dropped to zero</mark>.
       </>
@@ -69,7 +69,7 @@ const TESTIMONIALS: Testimonial[] = [
     replaced: ["ClickUp", "Pipedrive", "FreshBooks"],
     quote: (
       <>
-        Our team stopped fighting ClickUp, Pipedrive, and FreshBooks entirely. Eidoncore gave every project a live budget, so scope creep gets caught{" "}
+        Our team stopped fighting ClickUp, Pipedrive, and FreshBooks entirely. EidonCore gave every project a live budget, so scope creep gets caught{" "}
         <mark className="bg-[#3F72AF]/15 text-[#0B0B0F] px-1 rounded font-medium">before it costs us money</mark>, not after.
       </>
     ),
@@ -127,7 +127,7 @@ function TestimonialsContent() {
             className="mt-3 text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-tight text-[#0F172A] leading-[1.1] justify-center"
           />
           <AnimatedText
-            text="Here's how Eidoncore replaces the tool stack for real agencies, every single day."
+            text="Here's how EidonCore replaces the tool stack for real agencies, every single day."
             mode="word"
             className="mt-4 text-[#6B6F76] text-base sm:text-lg leading-relaxed justify-center"
           />
@@ -165,7 +165,7 @@ function TestimonialsContent() {
                 </React.Fragment>
               ))}
               <span className="px-2.5 py-1 bg-[#3F72AF]/10 border border-[#3F72AF]/20 rounded-md text-[#2F5F96] font-bold whitespace-nowrap">
-                Eidoncore
+                EidonCore
               </span>
             </div>
 

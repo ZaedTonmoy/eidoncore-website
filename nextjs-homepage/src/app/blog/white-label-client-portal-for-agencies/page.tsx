@@ -35,7 +35,7 @@ export default function WhiteLabelClientPortalPage() {
         {
           heading: "Connecting the Portal Directly to Internal Operations",
           paragraphs: [
-            "The biggest mistake agencies make is bolting on a standalone portal that isn't connected to their internal task board or billing engine. In Eidoncore, the client portal reads directly from the same project, ticket, file, and invoice records your team works in—so updates appear in real time without duplicate data entry.",
+            "The biggest mistake agencies make is bolting on a standalone portal that isn't connected to their internal task board or billing engine. In EidonCore, the client portal reads directly from the same project, ticket, file, and invoice records your team works in—so updates appear in real time without duplicate data entry.",
           ],
         },
       ]}
@@ -43,7 +43,7 @@ export default function WhiteLabelClientPortalPage() {
         {
           label: "Explore Client Portal",
           href: "/portal/",
-          description: "See how Eidoncore's white-label portal works for agency clients.",
+          description: "See how EidonCore's white-label portal works for agency clients.",
         },
         {
           label: "White-Label & Custom Domains",
@@ -63,12 +63,12 @@ export default function WhiteLabelClientPortalPage() {
       ]}
       faqs={[
         {
-          q: "Can I host Eidoncore's client portal on my own domain?",
+          q: "Can I host EidonCore's client portal on my own domain?",
           a: "Yes. You can map a custom CNAME domain such as portal.youragency.com with automatic SSL certificate provisioning and custom branding.",
         },
         {
           q: "Can clients see internal agency tasks or notes?",
-          a: "No. Eidoncore separates internal-only tasks and team discussions from client-visible milestones, deliverables, and portal threads.",
+          a: "No. EidonCore separates internal-only tasks and team discussions from client-visible milestones, deliverables, and portal threads.",
         },
       ]}
     />

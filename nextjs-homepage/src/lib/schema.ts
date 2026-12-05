@@ -1,5 +1,5 @@
 /**
- * Structured Data (Schema.org) JSON-LD generator for Eidoncore.
+ * Structured Data (Schema.org) JSON-LD generator for EidonCore.
  * Fully compliant with Google Rich Results, Schema.org Validator,
  * and AI search engine discovery specifications.
  */
@@ -11,14 +11,14 @@ export function getOrganizationSchema() {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": `${BASE_URL}/#organization`,
-    name: "Eidoncore",
-    legalName: "Eidoncore",
+    name: "EidonCore",
+    legalName: "EidonCore",
     url: `${BASE_URL}/`,
     logo: {
       "@type": "ImageObject",
       "@id": `${BASE_URL}/#logo`,
       url: `${BASE_URL}/images/apple-touch-icon.png`,
-      caption: "Eidoncore Logo",
+      caption: "EidonCore Logo",
       width: 180,
       height: 180,
     },
@@ -64,7 +64,7 @@ export function getWebSiteSchema() {
     "@type": "WebSite",
     "@id": `${BASE_URL}/#website`,
     url: `${BASE_URL}/`,
-    name: "Eidoncore",
+    name: "EidonCore",
     description: "The Unified Operating System for Modern Agencies",
     publisher: {
       "@id": `${BASE_URL}/#organization`,
@@ -85,7 +85,7 @@ export function getSoftwareApplicationSchema() {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "@id": `${BASE_URL}/#software`,
-    name: "Eidoncore",
+    name: "EidonCore",
     operatingSystem: "All (Web-based Cloud SaaS)",
     applicationCategory: "BusinessApplication",
     applicationSubCategory: "Agency Management Platform & Client Portal",
@@ -204,7 +204,7 @@ export function getServiceSchema(name: string, description: string, path: string
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: `${name} — Eidoncore`,
+    name: `${name} — EidonCore`,
     serviceType: name,
     provider: {
       "@id": `${BASE_URL}/#organization`,
@@ -214,13 +214,13 @@ export function getServiceSchema(name: string, description: string, path: string
     areaServed: "Global",
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Eidoncore Platform Plans",
+      name: "EidonCore Platform Plans",
       itemListElement: [
         {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: `${name} on Eidoncore`,
+            name: `${name} on EidonCore`,
           },
         },
       ],
@@ -232,13 +232,13 @@ export function getPricingProductSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Product",
-    name: "Eidoncore Agency Management Platform",
+    name: "EidonCore Agency Management Platform",
     image: `${BASE_URL}/images/og-image.webp`,
     description:
       "All-in-one agency operating system with white-label client portals, project tracking, invoices, CRM, and AI workspace.",
     brand: {
       "@type": "Brand",
-      name: "Eidoncore",
+      name: "EidonCore",
     },
     manufacturer: {
       "@id": `${BASE_URL}/#organization`,

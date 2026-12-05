@@ -32,10 +32,10 @@ export function pageMetadata(route: keyof typeof pages): Metadata {
       title,
       description,
       url,
-      siteName: "Eidoncore",
+      siteName: "EidonCore",
       type: "website",
       locale: "en_US",
-      images: [{ url: image, width: 1200, height: 630, alt: "Eidoncore Platform" }],
+      images: [{ url: image, width: 1200, height: 630, alt: "EidonCore Platform" }],
     },
     twitter: {
       card: "summary_large_image",

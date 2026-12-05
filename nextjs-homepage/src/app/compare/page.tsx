@@ -114,18 +114,18 @@ export default function ComparePage() {
             { label: "Compare" },
           ]}
           eyebrow="Market Comparison"
-          title="How Eidoncore Compares"
-          description="See exactly how Eidoncore stacks up against alternative agency platforms. Honest, feature-by-feature breakdowns to help your agency choose with confidence."
+          title="How EidonCore Compares"
+          description="See exactly how EidonCore stacks up against alternative agency platforms. Honest, feature-by-feature breakdowns to help your agency choose with confidence."
           ctaPrimary={{ label: "Start 14-Day Free Trial →", href: "https://register.eidoncore.com/" }}
           ctaSecondary={{ label: "View Pricing", href: "/pricing/" }}
         />
 
         <KeyTakeaways
           items={[
-            "Eidoncore replaces fragmented agency stacks with 21 native modules under flat pricing: $0 Free, $29/mo Pro (15 members), and $79/mo Enterprise (unlimited members).",
-            "Unlike per-seat tools such as Scoro, Productive, or Teamwork, Eidoncore charges zero per-user fees as your agency scales.",
-            "Unlike freelancer-focused tools such as Bonsai or HoneyBook, Eidoncore includes multi-member role permissions, Kanban sprints, and CNAME white-label portals.",
-            "Eidoncore is the only agency OS with a built-in 111+ tool MCP AI Workspace for Claude, Cursor, and Windsurf.",
+            "EidonCore replaces fragmented agency stacks with 21 native modules under flat pricing: $0 Free, $29/mo Pro (15 members), and $79/mo Enterprise (unlimited members).",
+            "Unlike per-seat tools such as Scoro, Productive, or Teamwork, EidonCore charges zero per-user fees as your agency scales.",
+            "Unlike freelancer-focused tools such as Bonsai or HoneyBook, EidonCore includes multi-member role permissions, Kanban sprints, and CNAME white-label portals.",
+            "EidonCore is the only agency OS with a built-in 111+ tool MCP AI Workspace for Claude, Cursor, and Windsurf.",
           ]}
         />
 
@@ -140,7 +140,7 @@ export default function ComparePage() {
                 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-[#0F172A] justify-center"
               />
               <p className="mt-4 text-[#64748B] text-base leading-relaxed">
-                Whether you&apos;re currently on a point solution or evaluating options, here is how Eidoncore delivers more value at a lower total cost of ownership.
+                Whether you&apos;re currently on a point solution or evaluating options, here is how EidonCore delivers more value at a lower total cost of ownership.
               </p>
             </div>
 
@@ -161,7 +161,7 @@ export default function ComparePage() {
                     </div>
 
                     <h3 className="text-lg font-bold text-[#0F172A] tracking-tight">
-                      Eidoncore vs {comp.name}
+                      EidonCore vs {comp.name}
                     </h3>
 
                     <p className="mt-2.5 text-xs sm:text-sm text-[#64748B] leading-relaxed">
@@ -170,7 +170,7 @@ export default function ComparePage() {
                   </div>
 
                   <Link href={`/compare/${comp.id}/`} className="mt-6 pt-4 border-t border-[#E2E8F0] flex items-center justify-between text-xs text-[#3F72AF] font-semibold">
-                    <span>Why agencies pick Eidoncore</span>
+                    <span>Why agencies pick EidonCore</span>
                     <ArrowRight size={13} />
                   </Link>
                 </StaggerItem>
@@ -202,7 +202,7 @@ export default function ComparePage() {
                     <tr className="border-b border-[#E2E8F0] bg-[#F1F5F9]/60">
                       <th className="py-4 px-6 font-bold text-[#0F172A] min-w-[200px]">Feature</th>
                       <th className="py-4 px-6 font-bold text-[#3F72AF] text-center bg-[#3F72AF]/5 min-w-[140px]">
-                        Eidoncore
+                        EidonCore
                       </th>
                       <th className="py-4 px-6 font-semibold text-[#64748B] text-center min-w-[120px]">
                         AgencyHandy
@@ -239,7 +239,7 @@ export default function ComparePage() {
                           >
                             <td className="py-3.5 px-6 font-medium text-[#334155]">{row.feature}</td>
                             
-                            {/* Eidoncore Column */}
+                            {/* EidonCore Column */}
                             <td className="py-3.5 px-6 text-center font-bold text-[#3F72AF] bg-[#3F72AF]/5">
                               {typeof row.eidoncore === "boolean" ? (
                                 <Check size={16} className="text-emerald-600 inline" />
@@ -325,39 +325,39 @@ export default function ComparePage() {
               </div>
               <div className="flex flex-wrap gap-3 text-xs font-semibold">
                 <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
-                  <Link href="/compare/productive/">Eidoncore vs Productive</Link>
+                  <Link href="/compare/productive/">EidonCore vs Productive</Link>
                   <ArrowRight size={12} />
                 </span>
                 <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
-                  <Link href="/compare/scoro/">Eidoncore vs Scoro</Link>
+                  <Link href="/compare/scoro/">EidonCore vs Scoro</Link>
                   <ArrowRight size={12} />
                 </span>
                 <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
-                  <Link href="/compare/teamwork/">Eidoncore vs Teamwork.com</Link>
+                  <Link href="/compare/teamwork/">EidonCore vs Teamwork.com</Link>
                   <ArrowRight size={12} />
                 </span>
                 <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
-                  <Link href="/compare/suitedash/">Eidoncore vs SuiteDash</Link>
+                  <Link href="/compare/suitedash/">EidonCore vs SuiteDash</Link>
                   <ArrowRight size={12} />
                 </span>
                 <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
-                  <Link href="/compare/plutio/">Eidoncore vs Plutio</Link>
+                  <Link href="/compare/plutio/">EidonCore vs Plutio</Link>
                   <ArrowRight size={12} />
                 </span>
                 <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
-                  <Link href="/compare/agiled/">Eidoncore vs Agiled</Link>
+                  <Link href="/compare/agiled/">EidonCore vs Agiled</Link>
                   <ArrowRight size={12} />
                 </span>
                 <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
-                  <Link href="/compare/nifty/">Eidoncore vs Nifty</Link>
+                  <Link href="/compare/nifty/">EidonCore vs Nifty</Link>
                   <ArrowRight size={12} />
                 </span>
                 <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
-                  <Link href="/compare/clickup/">Eidoncore vs ClickUp</Link>
+                  <Link href="/compare/clickup/">EidonCore vs ClickUp</Link>
                   <ArrowRight size={12} />
                 </span>
                 <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
-                  <Link href="/compare/monday/">Eidoncore vs Monday.com</Link>
+                  <Link href="/compare/monday/">EidonCore vs Monday.com</Link>
                   <ArrowRight size={12} />
                 </span>
               </div>

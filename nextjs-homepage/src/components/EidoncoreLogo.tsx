@@ -8,7 +8,7 @@ interface EidoncoreLogoProps {
 }
 
 /**
- * Eidoncore brand mark ("E" icon) with optional "Eidoncore" wordmark.
+ * EidonCore brand mark ("E" icon) with optional "EidonCore" wordmark.
  * Icon uses three skewed horizontal bars at stepped opacities (1, 0.8, 0.6).
  */
 export default function EidoncoreLogo({
@@ -64,7 +64,7 @@ export default function EidoncoreLogo({
   return (
     <span className={className}>
       {svg}
-      <span className={textClassName}>Eidoncore</span>
+      <span className={textClassName}>EidonCore</span>
     </span>
   );
 }

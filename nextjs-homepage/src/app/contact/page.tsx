@@ -68,7 +68,7 @@ export default function ContactPage() {
 
         <KeyTakeaways
           items={[
-            "Reach Eidoncore support and sales directly at hello@eidoncore.com for product questions, enterprise onboarding, or custom migration assistance.",
+            "Reach EidonCore support and sales directly at hello@eidoncore.com for product questions, enterprise onboarding, or custom migration assistance.",
             "Free migration assistance is included for Pro ($29/mo) and Enterprise ($79/mo) plans to import clients, projects, tasks, and invoices.",
             "Every new workspace includes a 14-day Pro trial with full access to all 21 modules and no credit card required.",
             "Enterprise workspaces include custom CNAME white-label domains, unlimited team members, and dedicated 24/7 SLA support.",

@@ -79,7 +79,7 @@ export default function BlogPage() {
   const blogListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Agency Insights & Playbooks | Eidoncore",
+    name: "Agency Insights & Playbooks | EidonCore",
     description: "Practical guides on agency operations, white-label client portals, automated onboarding, and AI workflows.",
     itemListElement: ARTICLES.map((post, idx) => ({
       "@type": "ListItem",
@@ -116,7 +116,7 @@ export default function BlogPage() {
             "White-label client portals with custom CNAME domains reduce client status emails and centralize file approvals, tickets, and payments.",
             "Tracking utilization rate, effective hourly rate, and gross delivery margin helps agencies scale profitably past $1M ARR.",
             "Model Context Protocol (MCP) connects AI assistants like Claude and Cursor directly to 111+ live agency tools with role-based OAuth 2.1 controls.",
-            "Published by the Eidoncore Editorial Team · Updated December 2, 2026.",
+            "Published by the EidonCore Editorial Team · Updated December 2, 2026.",
           ]}
         />
 

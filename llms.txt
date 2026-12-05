@@ -1,8 +1,8 @@
-# Eidoncore
+# EidonCore
 
-## What is Eidoncore?
+## What is EidonCore?
 
-Eidoncore is an AI agency management platform built for digital agencies, design studios, software development shops, consulting firms, and freelancers. It replaces separate subscriptions for client portals, project and task management, CRM, proposals with e-signatures, invoicing, support ticketing, and team messaging in one unified workspace, alongside a native AI Workspace with 111+ Model Context Protocol (MCP) tools for Claude, Cursor, and custom AI agents. Eidoncore offers flat workspace pricing with zero per-seat fees across three plans: Free ($0/month forever), Pro ($29/month, or $23/month billed annually), and Enterprise ($79/month, or $63/month billed annually), with a 14-day free trial on paid plans. Built by Eidoncore.
+EidonCore is an AI agency management platform built for digital agencies, design studios, software development shops, consulting firms, and freelancers. It replaces separate subscriptions for client portals, project and task management, CRM, proposals with e-signatures, invoicing, support ticketing, and team messaging in one unified workspace, alongside a native AI Workspace with 111+ Model Context Protocol (MCP) tools for Claude, Cursor, and custom AI agents. EidonCore offers flat workspace pricing with zero per-seat fees across three plans: Free ($0/month forever), Pro ($29/month, or $23/month billed annually), and Enterprise ($79/month, or $63/month billed annually), with a 14-day free trial on paid plans. Built by EidonCore.
 
 ## Core Capabilities & Feature Modules
 
@@ -42,18 +42,18 @@ Eidoncore is an AI agency management platform built for digital agencies, design
 - **Pro Plan** ($29/month, or $23/month billed annually): 15 team members, 50 client organizations, 100 active projects, 30 productized services, 20 workflow automations, 100% white-label client portal, and full AI Workspace.
 - **Enterprise Plan** ($79/month, or $63/month billed annually): Unlimited team members, unlimited client organizations, unlimited projects, custom CNAME domains, custom SMTP gateway, 100 GB storage, and priority 24/7 SLA support.
 - **Trial**: 14-day free Pro trial with zero credit card required. Flat transparent pricing with no per-seat fees.
-- More details: [Eidoncore Pricing](https://eidoncore.com/pricing/)
+- More details: [EidonCore Pricing](https://eidoncore.com/pricing/)
 
 ## Competitor Comparisons
 
-- [Eidoncore vs AgencyHandy](https://eidoncore.com/compare/agencyhandy/): Eidoncore includes a native AI Workspace (111+ tools), digital e-signature proposals, and transparent flat pricing without per-seat penalties.
-- [Eidoncore vs Bonsai](https://eidoncore.com/compare/bonsai/): Bonsai focuses on solo freelancers; Eidoncore is engineered for scaling multi-member agencies with team permissions, budget burndowns, and MCP agent orchestration.
-- [Eidoncore vs HoneyBook](https://eidoncore.com/compare/honeybook/): HoneyBook targets event planners and solo creative businesses; Eidoncore provides deep white-label CNAME portals, sprint boards, and developer-grade AI tools.
-- [Eidoncore vs Kitchen.co](https://eidoncore.com/compare/kitchen/): Eidoncore delivers complete end-to-end agency operations including milestone budgets, automated intake forms, and AI copilots.
-- [Eidoncore vs Moxie](https://eidoncore.com/compare/moxie/): Eidoncore offers native model context protocol agent tools, unlimited client portals, and superior scalability for scaling teams.
-- [Eidoncore vs Productive](https://eidoncore.com/compare/productive/): Eidoncore offers flat pricing ($0/$29/$79) without per-seat fees, native white-label client portals, and 111+ MCP AI tools.
-- [Eidoncore vs Scoro](https://eidoncore.com/compare/scoro/): Eidoncore removes Scoro's 5-seat minimum and adds a custom-domain client portal and MCP AI Workspace.
-- [Eidoncore vs Teamwork.com](https://eidoncore.com/compare/teamwork/): Eidoncore pairs project delivery with native CRM, e-signature proposals, and flat team pricing.
+- [EidonCore vs AgencyHandy](https://eidoncore.com/compare/agencyhandy/): EidonCore includes a native AI Workspace (111+ tools), digital e-signature proposals, and transparent flat pricing without per-seat penalties.
+- [EidonCore vs Bonsai](https://eidoncore.com/compare/bonsai/): Bonsai focuses on solo freelancers; EidonCore is engineered for scaling multi-member agencies with team permissions, budget burndowns, and MCP agent orchestration.
+- [EidonCore vs HoneyBook](https://eidoncore.com/compare/honeybook/): HoneyBook targets event planners and solo creative businesses; EidonCore provides deep white-label CNAME portals, sprint boards, and developer-grade AI tools.
+- [EidonCore vs Kitchen.co](https://eidoncore.com/compare/kitchen/): EidonCore delivers complete end-to-end agency operations including milestone budgets, automated intake forms, and AI copilots.
+- [EidonCore vs Moxie](https://eidoncore.com/compare/moxie/): EidonCore offers native model context protocol agent tools, unlimited client portals, and superior scalability for scaling teams.
+- [EidonCore vs Productive](https://eidoncore.com/compare/productive/): EidonCore offers flat pricing ($0/$29/$79) without per-seat fees, native white-label client portals, and 111+ MCP AI tools.
+- [EidonCore vs Scoro](https://eidoncore.com/compare/scoro/): EidonCore removes Scoro's 5-seat minimum and adds a custom-domain client portal and MCP AI Workspace.
+- [EidonCore vs Teamwork.com](https://eidoncore.com/compare/teamwork/): EidonCore pairs project delivery with native CRM, e-signature proposals, and flat team pricing.
 
 ## Documentation & Developer Resources
 
@@ -70,9 +70,9 @@ Eidoncore is an AI agency management platform built for digital agencies, design
 
 ## Leadership & Company
 
-- [About Eidoncore](https://eidoncore.com/about/): Built by agency operators to unify fragmented client delivery, billing, and AI workflows under Eidoncore, Inc.
-- [Zaed Bin Abedin Tonmoy](https://eidoncore.com/about/zaed/): Founder & CEO of Eidoncore, Inc.
-- [Md Sakib Shahariar Tanoy](https://eidoncore.com/about/sakib/): CTO & Head of Development at Eidoncore, Inc.
+- [About EidonCore](https://eidoncore.com/about/): Built by agency operators to unify fragmented client delivery, billing, and AI workflows under EidonCore.
+- [Zaed Bin Abedin Tonmoy](https://eidoncore.com/about/zaed/): Founder & CEO of EidonCore
+- [Md Sakib Shahariar Tanoy](https://eidoncore.com/about/sakib/): CTO & Head of Development at EidonCore
 
 ## Full Context Document
 

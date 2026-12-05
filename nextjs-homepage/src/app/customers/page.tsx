@@ -18,7 +18,7 @@ const CASE_STUDIES = [
     company: "Spectra Digital",
     niche: "Full-Service Creative Agency",
     result: "Saved $340/mo and eliminated tool switching",
-    quote: "We replaced Trello, HubSpot, and QuickBooks with just Eidoncore. Having our project budgets, client CRM, and invoicing connected in one platform saved us 15+ hours every week.",
+    quote: "We replaced Trello, HubSpot, and QuickBooks with just EidonCore. Having our project budgets, client CRM, and invoicing connected in one platform saved us 15+ hours every week.",
     author: "Sarah Kim, Operations Lead",
     stats: [
       { label: "Software Spend", value: "$79/mo", before: "$420/mo" },
@@ -37,7 +37,7 @@ const CASE_STUDIES = [
     company: "Northline Studio",
     niche: "Web & Product Design Studio",
     result: "$4.2k monthly savings & automated billing",
-    quote: "Switching from Asana, Mailchimp, and Harvest felt risky, but Eidoncore paid for itself in a month. Client reporting is now fully automated and billing errors dropped to zero.",
+    quote: "Switching from Asana, Mailchimp, and Harvest felt risky, but EidonCore paid for itself in a month. Client reporting is now fully automated and billing errors dropped to zero.",
     author: "Marcus Patel, Founder",
     stats: [
       { label: "Monthly Savings", value: "$4.2k", before: "Reclaimed" },
@@ -107,7 +107,7 @@ export default function CustomersPage() {
                   One Operating System Instead of Five Disconnected Tools
                 </h2>
                 <p className="mt-3 text-sm sm:text-base text-[#6B6F76] leading-relaxed">
-                  Growing digital, creative, and consulting agencies typically outgrow patchwork stacks of spreadsheets, standalone project trackers, separate billing apps, and shared email inboxes. Eidoncore brings all 21 operational modules into a single shared workspace with flat team pricing.
+                  Growing digital, creative, and consulting agencies typically outgrow patchwork stacks of spreadsheets, standalone project trackers, separate billing apps, and shared email inboxes. EidonCore brings all 21 operational modules into a single shared workspace with flat team pricing.
                 </p>
               </div>
 
@@ -174,7 +174,7 @@ function CustomersPageContent() {
             { label: "Customers" },
           ]}
           eyebrow="Agency Workflows"
-          title="Agencies That Thrive With Eidoncore"
+          title="Agencies That Thrive With EidonCore"
           description="Real case studies from boutique studios and scaling 50-person agencies. Discover how teams reclaimed billable hours, consolidated tool spend, and delighted clients."
           ctaPrimary={{
             label: "Start Free Trial →",

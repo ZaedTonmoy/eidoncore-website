@@ -210,7 +210,7 @@ export default function SaaSConvergenceGraphic() {
         })}
       </svg>
 
-      {/* Central Eidoncore Nucleus / Core */}
+      {/* Central EidonCore Nucleus / Core */}
       <div className="relative z-30 flex flex-col items-center justify-center">
         {/* Expanding Transformation Shockwave */}
         <div
@@ -227,7 +227,7 @@ export default function SaaSConvergenceGraphic() {
             <EidoncoreLogo className="w-7 h-6 sm:w-10 sm:h-9 text-[#0B0B0F]" />
           </div>
           <span className="text-[11px] sm:text-sm font-extrabold tracking-tight text-slate-900 group-hover:text-[#3F72AF] transition-colors whitespace-nowrap">
-            Eidoncore
+            EidonCore
           </span>
           <span className="text-[7.5px] sm:text-[9px] font-mono font-semibold uppercase tracking-wider text-blue-600 bg-blue-50 px-1.5 sm:px-2 py-0.5 rounded-full border border-blue-200/60 whitespace-nowrap">
             Unified Core
@@ -278,7 +278,7 @@ export default function SaaSConvergenceGraphic() {
           <span>
             {activeTool ? (
               <span>
-                <strong>{tools.find((t) => t.id === activeTool)?.name}</strong> converged into <strong>Eidoncore {tools.find((t) => t.id === activeTool)?.category}</strong>
+                <strong>{tools.find((t) => t.id === activeTool)?.name}</strong> converged into <strong>EidonCore {tools.find((t) => t.id === activeTool)?.category}</strong>
               </span>
             ) : (
               <span>5 Disconnected SaaS Tools ➔ <strong>1 Single Operating Platform</strong></span>
