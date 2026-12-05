@@ -32,6 +32,8 @@ app = ROOT / 'nextjs-homepage/src/app'
 source_routes = {str(p.parent.relative_to(app)) for p in app.rglob('page.tsx')} - {'.', 'logo-preview'}
 assert set(pages) == source_routes, 'Every route must have explicit metadata'
 titles = set()
+# Routes kept out of search on purpose until they have real content.
+NOINDEX = {'customers'}
 # Pass an export directory to verify a fresh build before copying it to root.
 deployment = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT
 for route, expected in pages.items():
@@ -52,7 +54,10 @@ for route, expected in pages.items():
     for key in ['og:image', 'twitter:image']:
         image = urlsplit(head.meta[key])
         assert image.netloc == 'eidoncore.com' and (ROOT / image.path.lstrip('/')).is_file(), f'{route}: missing image'
-    assert 'noindex' not in head.meta.get('robots', ''), f'{route}: unexpectedly noindexed'
+    if route in NOINDEX:
+        assert 'noindex' in head.meta.get('robots', ''), f'{route}: should stay noindexed until it has real content'
+    else:
+        assert 'noindex' not in head.meta.get('robots', ''), f'{route}: unexpectedly noindexed'
     assert '<h1' in (deployment / route / 'index.html').read_text(), f'{route}: missing H1'
 
 comparison = Head((deployment / 'compare/index.html').read_text())
@@ -64,7 +69,8 @@ assert '#contact' not in home.hrefs and '/contact/' in home.hrefs, 'Broken homep
 
 urls = [n.text for n in ET.parse(ROOT / 'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 assert len(urls) == len(set(urls)), 'Duplicate sitemap URLs'
-assert {f'{SITE}/{route}/' for route in pages} <= set(urls), 'Missing route in sitemap'
+assert {f'{SITE}/{route}/' for route in pages if route not in NOINDEX} <= set(urls), 'Missing route in sitemap'
+assert not {f'{SITE}/{route}/' for route in NOINDEX} & set(urls), 'Noindexed route in sitemap'
 assert SITE + '/' in urls, 'Missing homepage in sitemap'
 for url in urls:
     parsed = urlsplit(url)
