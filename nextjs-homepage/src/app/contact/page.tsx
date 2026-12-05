@@ -295,7 +295,7 @@ export default function ContactPage() {
                       href="/security/"
                       className="p-3.5 bg-white border border-[#E2E8F0] rounded-xl text-xs font-semibold text-[#0F172A] hover:border-[#3F72AF]/40 hover:text-[#3F72AF] transition-colors flex items-center justify-between shadow-2xs"
                     >
-                      <span>Security Whitepaper</span>
+                      <span>Security overview</span>
                       <ArrowRight size={13} />
                     </Link>
                   </div>
