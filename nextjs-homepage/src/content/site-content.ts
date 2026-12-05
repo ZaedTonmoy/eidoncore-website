@@ -176,8 +176,6 @@ export const siteContent = {
           "Full White-Label Removal",
           "Advanced Security & Audit Logs",
           "100 GB Cloud Storage",
-          "Dedicated Success Manager",
-          "Priority 24/7 SLA Support",
         ],
         cta: "Contact Sales",
         href: "/contact/",

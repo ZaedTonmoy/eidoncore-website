@@ -128,7 +128,7 @@ Agencies can point a custom DNS CNAME record (e.g., `portal.youragency.com`) to 
 - **Enterprise Plan**: $79/month ($63/month billed annually)
   - Unlimited team members (zero per-seat fees), unlimited client organizations, unlimited projects
   - Custom CNAME domains with automated SSL and custom SMTP email gateway
-  - 100 GB cloud storage, OAuth 2.1 MCP access, and priority 24/7 SLA support
+  - 100 GB cloud storage, and OAuth 2.1 MCP access
 - **Trial Policy**: 14-day free Pro trial. No credit card required. No automatic lockouts.
 
 ---

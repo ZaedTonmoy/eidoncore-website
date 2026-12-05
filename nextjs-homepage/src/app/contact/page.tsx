@@ -71,7 +71,7 @@ export default function ContactPage() {
             "Reach EidonCore support and sales directly at hello@eidoncore.com for product questions, enterprise onboarding, or custom migration assistance.",
             "Free migration assistance is included for Pro ($29/mo) and Enterprise ($79/mo) plans to import clients, projects, tasks, and invoices.",
             "Every new workspace includes a 14-day Pro trial with full access to all 21 modules and no credit card required.",
-            "Enterprise workspaces include custom CNAME white-label domains, unlimited team members, and dedicated 24/7 SLA support.",
+            "Enterprise workspaces include custom CNAME white-label domains and unlimited team members.",
           ]}
         />
 
@@ -245,7 +245,7 @@ export default function ContactPage() {
                       <div>
                         <h3 className="text-xs font-bold text-[#0F172A]">Live Support Hours</h3>
                         <p className="text-xs text-[#64748B]">
-                          Mon – Fri, 9am – 6pm EST (Average response &lt; 4 hours · 24/7 SLA for Enterprise)
+                          Mon – Fri, 9am – 6pm EST (Average response &lt; 4 hours)
                         </p>
                       </div>
                     </div>
@@ -257,7 +257,7 @@ export default function ContactPage() {
                       <div>
                         <h3 className="text-xs font-bold text-[#0F172A]">Headquarters</h3>
                         <p className="text-xs text-[#64748B]">
-                          Remote-first engineering team serving agencies globally.
+                          EidonCore · Dhaka, Bangladesh
                         </p>
                       </div>
                     </div>

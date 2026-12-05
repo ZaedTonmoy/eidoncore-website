@@ -20,7 +20,7 @@ const EXTENDED_FAQS: FAQItem[] = [
   },
   {
     q: "What are your support hours and SLA options?",
-    a: "Free plans include community support. Pro plans ($29/mo) include standard support Mon–Fri, 9am–6pm EST with an average response time under 4 hours. Enterprise plans ($79/mo) include dedicated 24/7 SLA support.",
+    a: "Free plans include community support. Pro plans ($29/mo) include standard support Mon–Fri, 9am–6pm EST with an average response time under 4 hours. Enterprise plans ($79/mo) include priority email support.",
   },
   {
     q: "How do client payments and Stripe Connect payouts work?",
@@ -87,7 +87,7 @@ export default function FAQPage() {
                     Responsive Support
                   </h2>
                   <p className="mt-2 text-xs text-[#64748B] leading-relaxed">
-                    Standard support Mon–Fri, 9am–6pm EST on Pro, plus dedicated 24/7 SLA support on Enterprise.
+                    Standard support Mon–Fri, 9am–6pm EST on Pro, plus priority email support on Enterprise.
                   </p>
                 </div>
                 <div className="mt-6 pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-xs text-[#64748B] group-hover:text-[#0F172A] transition-colors">
