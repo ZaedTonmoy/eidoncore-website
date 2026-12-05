@@ -1,0 +1,66 @@
+name: Deploy Built Site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: nextjs-homepage/package-lock.json
+
+      - name: Install and build Next.js static export
+        working-directory: nextjs-homepage
+        run: |
+          npm ci
+          npm run build
+
+      - name: Assemble clean _site directory (built files only)
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp -r nextjs-homepage/out/* _site/
+          for dir in use-cases developers images; do
+            if [ -d "$dir" ]; then
+              mkdir -p "_site/$dir"
+              cp -rn "$dir/"* "_site/$dir/" 2>/dev/null || cp -r "$dir/"* "_site/$dir/"
+            fi
+          done
+          for file in robots.txt sitemap.xml llms.txt llms-full.txt CNAME .nojekyll favicon.ico site.webmanifest; do
+            if [ -f "$file" ]; then
+              cp "$file" "_site/$file"
+            fi
+          done
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
