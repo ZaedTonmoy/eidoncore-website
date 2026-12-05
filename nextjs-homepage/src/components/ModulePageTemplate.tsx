@@ -17,7 +17,8 @@ import BlendedFeaturePreview from "@/components/BlendedFeaturePreview";
 import ScreenshotComingSoon from "@/components/ScreenshotComingSoon";
 import JsonLd from "@/components/JsonLd";
 import KeyTakeaways from "@/components/KeyTakeaways";
-import { getServiceSchema } from "@/lib/schema";
+import FAQSection from "@/components/FAQSection";
+import { getServiceSchema, getFAQSchema } from "@/lib/schema";
 import { Check, ArrowRight, Sparkles } from "lucide-react";
 
 export interface ModuleFeature {
@@ -57,6 +58,7 @@ export interface ModulePageProps {
   bentoCards: BentoCard[];
   customSection?: React.ReactNode;
   useBlendedImages?: boolean;
+  faqs?: Array<{ q: string; a: string }>;
 }
 
 export default function ModulePageTemplate({
@@ -74,7 +76,21 @@ export default function ModulePageTemplate({
   bentoCards,
   customSection,
   useBlendedImages,
+  faqs,
 }: ModulePageProps) {
+  const effectiveFaqs =
+    faqs && faqs.length > 0
+      ? faqs
+      : [
+          {
+            q: `What does Eidoncore's ${name} module do?`,
+            a: description,
+          },
+          {
+            q: `How does ${name} work with the rest of Eidoncore?`,
+            a: `${name} connects directly to Eidoncore's white-label client portal, CRM, project delivery, invoicing, and MCP AI Workspace under flat team pricing ($0 Free, $29/mo Pro, $79/mo Enterprise).`,
+          },
+        ];
   const isBlended =
     useBlendedImages ||
     name.toLowerCase() === "projects" ||
@@ -95,6 +111,7 @@ export default function ModulePageTemplate({
   return (
     <div className="min-h-screen bg-white text-[#0B0B0F] flex flex-col antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F] overflow-x-clip">
       <JsonLd schema={getServiceSchema(name, description, name.toLowerCase().replace(/\s+/g, "-"))} />
+      <JsonLd schema={getFAQSchema(effectiveFaqs)} />
       <Navbar />
 
       <main id="main-content" className="flex-1 overflow-x-clip">
@@ -302,7 +319,8 @@ export default function ModulePageTemplate({
         {/* Testimonials */}
         <Testimonials />
 
-        {/* FAQ - Identical to homepage FAQ */}
+        {/* FAQ - Matched 1:1 with FAQPage JSON-LD */}
+        <FAQSection items={effectiveFaqs} title={`${name} FAQ`} />
         {/* Global CTA */}
         <CTA />
       </main>

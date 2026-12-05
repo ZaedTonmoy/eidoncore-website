@@ -3,6 +3,7 @@
 import React from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import WhatIsEidoncore from "@/components/WhatIsEidoncore";
 import TrustBento from "@/components/TrustBento";
 import FeaturesBento from "@/components/FeaturesBento";
 import HowItWorks from "@/components/HowItWorks";
@@ -24,6 +25,9 @@ export default function Home() {
       <main id="main-content" className="flex-1">
         {/* 2. HERO WITH INTERACTIVE DASHBOARD & CURSOR SIMULATION */}
         <Hero />
+
+        {/* 2.5 CANONICAL DEFINITION BLOCK */}
+        <WhatIsEidoncore />
 
         {/* 3. TRUSTED BY 500+ AGENCIES WORLDWIDE & SECURITY BENTO */}
         <TrustBento />

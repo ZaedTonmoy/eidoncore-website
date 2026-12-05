@@ -569,6 +569,37 @@ export default function UseCasesPage() {
           </div>
         </section>
 
+        <section className="py-12 bg-[#F8FAFC] border-b border-[#E7E7EA]">
+          <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
+            <h2 className="text-lg font-bold text-[#0F172A] mb-4">
+              Explore by Agency Type
+            </h2>
+            <div className="flex flex-wrap gap-2.5 text-xs font-semibold">
+              {[
+                { label: "Marketing Agencies", href: "/use-cases/marketing-agencies/" },
+                { label: "Design Studios", href: "/use-cases/design-studios/" },
+                { label: "Development Agencies", href: "/use-cases/development-agencies/" },
+                { label: "Consulting Firms", href: "/use-cases/consulting-firms/" },
+                { label: "Freelancers", href: "/use-cases/freelancers/" },
+                { label: "SEO Agencies", href: "/use-cases/seo-agencies/" },
+                { label: "Social Media Agencies", href: "/use-cases/social-media-agencies/" },
+                { label: "Web Design & WordPress Agencies", href: "/use-cases/web-design-agencies/" },
+                { label: "Branding Agencies", href: "/use-cases/branding-agencies/" },
+                { label: "Video Production Studios", href: "/use-cases/video-production-studios/" },
+              ].map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="px-3.5 py-2 rounded-lg bg-white border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1.5"
+                >
+                  {item.label}
+                  <ArrowRight size={12} />
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <Testimonials />
         <CTA />
       </main>

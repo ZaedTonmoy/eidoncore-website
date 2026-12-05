@@ -6,6 +6,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import WhatIsEidoncore from "@/components/WhatIsEidoncore";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import Testimonials from "@/components/Testimonials";
@@ -99,6 +100,8 @@ export default function AboutPage() {
           ctaPrimary={{ label: "Explore Platform", href: "/features/" }}
           ctaSecondary={{ label: "Meet the Team", href: "#leadership" }}
         />
+
+        <WhatIsEidoncore />
 
         <KeyTakeaways
           items={[

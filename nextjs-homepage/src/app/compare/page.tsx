@@ -336,6 +336,54 @@ export default function ComparePage() {
                   <Link href="/compare/teamwork/">Eidoncore vs Teamwork.com</Link>
                   <ArrowRight size={12} />
                 </span>
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/compare/suitedash/">Eidoncore vs SuiteDash</Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/compare/plutio/">Eidoncore vs Plutio</Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/compare/agiled/">Eidoncore vs Agiled</Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/compare/nifty/">Eidoncore vs Nifty</Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/compare/clickup/">Eidoncore vs ClickUp</Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/compare/monday/">Eidoncore vs Monday.com</Link>
+                  <ArrowRight size={12} />
+                </span>
+              </div>
+            </div>
+            <div className="mt-4 bg-white border border-[#E2E8F0] rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h3 className="text-base font-bold text-[#0F172A]">
+                  Exploring Alternatives Guides?
+                </h3>
+                <p className="text-xs text-[#64748B] mt-1">
+                  Full market roundups comparing pricing, portals, and agency delivery workflows.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3 text-xs font-semibold">
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/alternatives/agencyhandy/">AgencyHandy Alternatives</Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/alternatives/suitedash/">SuiteDash Alternatives</Link>
+                  <ArrowRight size={12} />
+                </span>
+                <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
+                  <Link href="/alternatives/honeybook/">HoneyBook Alternatives</Link>
+                  <ArrowRight size={12} />
+                </span>
               </div>
             </div>
           </div>

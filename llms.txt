@@ -1,8 +1,8 @@
 # Eidoncore
 
-> Eidoncore is the unified, AI-native agency management platform and white-label client portal built for modern digital agencies, creative studios, software dev shops, and consulting practices.
+## What is Eidoncore?
 
-Eidoncore eliminates agency tool fragmentation by combining client portals, project milestone management, Kanban task boards, recurring retainer billing, CRM timelines, interactive proposals with e-signatures, intake forms, digital product sales, and native AI workspace agent orchestration into a single high-performance operating system.
+Eidoncore is an AI agency management platform built for digital agencies, design studios, software development shops, consulting firms, and freelancers. It replaces separate subscriptions for client portals, project and task management, CRM, proposals with e-signatures, invoicing, support ticketing, and team messaging in one unified workspace, alongside a native AI Workspace with 111+ Model Context Protocol (MCP) tools for Claude, Cursor, and custom AI agents. Eidoncore offers flat workspace pricing with zero per-seat fees across three plans: Free ($0/month forever), Pro ($29/month, or $23/month billed annually), and Enterprise ($79/month, or $63/month billed annually), with a 14-day free trial on paid plans. Built by Eidoncore.
 
 ## Core Capabilities & Feature Modules
 

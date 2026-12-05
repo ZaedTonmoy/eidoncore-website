@@ -230,5 +230,61 @@
   "developers": {
     "title": "Developers - MCP, Integrations & Roadmap | Eidoncore",
     "description": "Connect AI assistants via MCP with OAuth 2.1, Stripe Connect, and custom SMTP today, and follow our REST API and webhook roadmap."
+  },
+  "compare/suitedash": {
+    "title": "Eidoncore vs SuiteDash (2026) | Modern Agency Portal & MCP AI",
+    "description": "Compare Eidoncore vs SuiteDash: modern client portal UI, 111+ MCP AI tools, flat pricing ($0 Free, $29/mo Pro), and fast agency onboarding."
+  },
+  "compare/plutio": {
+    "title": "Eidoncore vs Plutio (2026) | Flat Agency Pricing & Portals",
+    "description": "Compare Eidoncore vs Plutio: 15 team members on $29/mo Pro, white-label CNAME portals, SLA ticketing, and native MCP AI workflows."
+  },
+  "compare/agiled": {
+    "title": "Eidoncore vs Agiled (2026) | Focused Agency OS & Portals",
+    "description": "Compare Eidoncore vs Agiled: streamlined client portals, real-time messaging, productized storefronts, and 111+ MCP AI tools."
+  },
+  "compare/nifty": {
+    "title": "Eidoncore vs Nifty (2026) | Portals, Billing & CRM Built In",
+    "description": "Compare Eidoncore vs Nifty: flat team pricing with white-label client portals, proposals, recurring Stripe billing, and CRM included."
+  },
+  "compare/clickup": {
+    "title": "Eidoncore vs ClickUp for Agencies (2026) | Portals & Billing",
+    "description": "Compare Eidoncore vs ClickUp for agencies: turnkey white-label portals, proposals, Stripe invoicing, and flat pricing without per-seat fees."
+  },
+  "compare/monday": {
+    "title": "Eidoncore vs Monday.com for Agencies (2026) | Flat Pricing",
+    "description": "Compare Eidoncore vs Monday.com: save on per-seat bloat with native white-label client portals, e-signature proposals, and Stripe billing."
+  },
+  "alternatives/agencyhandy": {
+    "title": "Best AgencyHandy Alternatives for Agencies (2026) | Eidoncore",
+    "description": "Compare the best AgencyHandy alternatives in 2026: pricing, free tiers, e-signature proposals, white-label portals, and MCP AI workflows."
+  },
+  "alternatives/suitedash": {
+    "title": "Best SuiteDash Alternatives for Modern Agencies (2026) | Eidoncore",
+    "description": "Looking for a faster, modern SuiteDash alternative? Compare Eidoncore, Plutio, Agiled, Kitchen.co, and Teamwork.com side by side."
+  },
+  "alternatives/honeybook": {
+    "title": "Best HoneyBook Alternatives for Agencies (2026) | Eidoncore",
+    "description": "Outgrowing HoneyBook? Compare the best HoneyBook alternatives for digital, design, dev, and marketing agencies in 2026."
+  },
+  "use-cases/seo-agencies": {
+    "title": "Eidoncore for SEO Agencies - Retainers, Audits & Reporting",
+    "description": "Run SEO retainers, technical audit sprints, content deliverables, and monthly client reporting in one white-label agency portal."
+  },
+  "use-cases/social-media-agencies": {
+    "title": "Eidoncore for Social Media Agencies - Approvals & Retainers",
+    "description": "Streamline content calendars, multi-brand client channels, creative approvals, and recurring retainers without per-seat fees."
+  },
+  "use-cases/web-design-agencies": {
+    "title": "Eidoncore for Web Design & WordPress Agencies | Eidoncore",
+    "description": "Manage discovery intake, milestone billing, staging QA, and WordPress care-plan retainers in one unified agency workspace."
+  },
+  "use-cases/branding-agencies": {
+    "title": "Eidoncore for Branding Agencies - Proposals & Asset Handoff",
+    "description": "Deliver brand strategy, interactive scope proposals, revision rounds, and final brand-kit asset handoffs in a white-label portal."
+  },
+  "use-cases/video-production-studios": {
+    "title": "Eidoncore for Video Production Studios - Cut Reviews & Budgets",
+    "description": "Coordinate pre-production, shoot budgets, contractor editors, cut approvals, and milestone invoicing in one studio OS."
   }
 }
