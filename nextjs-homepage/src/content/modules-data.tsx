@@ -73,7 +73,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Full Workspace Actions",
         title: "Ask AI To Run Complex Multi-Step Tasks",
         description:
-          "Instruct your assistant: 'Draft an invoice for Acme Corp milestones', 'Find all overdue tasks and notify assignees', or 'Summarize monthly agency profits'.",
+          "Instruct your assistant: 'Draft an invoice for Aetheris Corp milestones', 'Find all overdue tasks and notify assignees', or 'Summarize monthly agency profits'.",
         points: [
           "Natural language project updates and task creation",
           "Automatic invoice generation from tracked billables",

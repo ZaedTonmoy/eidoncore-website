@@ -236,9 +236,11 @@ export default function PricingPage() {
                         </span>
                         <span className="text-xs sm:text-sm text-[#64748B] font-medium">
                           / month{" "}
-                          {annual && price > 0 && (
+                          {plan.annualPrice > 0 && (
                             <span className="text-[11px] text-emerald-600 font-semibold">
-                              (billed annually · ${price * 12}/yr)
+                              {annual
+                                ? `(billed annually · $${plan.annualPrice * 12}/yr)`
+                                : `(or $${plan.annualPrice}/mo · $${plan.annualPrice * 12}/yr annually)`}
                             </span>
                           )}
                         </span>

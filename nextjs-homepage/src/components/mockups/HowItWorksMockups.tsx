@@ -190,7 +190,7 @@ export function AgencyProfileMockup() {
               <div>
                 <label className="text-[11px] font-medium text-[#334155] block mb-1">Phone</label>
                 <div className="px-3.5 py-2 bg-white border border-[#CBD5E1] rounded-lg text-xs font-mono text-[#0F172A] shadow-2xs">
-                  +1 (415) 890-4200
+                  +1 (415) 555-0142
                 </div>
               </div>
 
@@ -198,7 +198,7 @@ export function AgencyProfileMockup() {
               <div>
                 <label className="text-[11px] font-medium text-[#334155] block mb-1">Address</label>
                 <div className="px-3.5 py-2 bg-white border border-[#CBD5E1] rounded-lg text-xs text-[#0F172A] leading-relaxed shadow-2xs truncate">
-                  550 Montgomery St, Suite 700, San Francisco, CA 94111
+                  742 Evergreen Terrace, Suite 4B, Springfield, OR 97477
                 </div>
               </div>
             </div>

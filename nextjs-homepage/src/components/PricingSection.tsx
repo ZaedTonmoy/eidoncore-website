@@ -101,9 +101,11 @@ export default function PricingSection() {
                     </span>
                     <span className="text-xs text-[#6B6F76]">
                       / month
-                      {isAnnual && tier.annualPrice > 0 && (
+                      {tier.annualPrice > 0 && (
                         <span className="ml-1 text-[11px] font-medium text-emerald-700">
-                          · billed annually (${tier.annualPrice * 12}/yr)
+                          {isAnnual
+                            ? `· billed annually ($${tier.annualPrice * 12}/yr)`
+                            : `· or $${tier.annualPrice}/mo ($${tier.annualPrice * 12}/yr) annually`}
                         </span>
                       )}
                     </span>

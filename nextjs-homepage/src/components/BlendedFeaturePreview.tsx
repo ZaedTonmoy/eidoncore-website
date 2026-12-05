@@ -5059,7 +5059,7 @@ export default function BlendedFeaturePreview({
                             </span>
                             <span className="w-2 h-2 rounded-full bg-blue-600 shrink-0" />
                           </div>
-                          <span className="text-[11px] text-slate-500 block">Acme Portal / Canadian Health</span>
+                          <span className="text-[11px] text-slate-500 block">Aetheris Portal / Canadian Health</span>
                           <span className="text-[10px] text-slate-400 font-mono block mt-0.5">9/25/2026</span>
                         </div>
                       </div>
@@ -6655,14 +6655,14 @@ export default function BlendedFeaturePreview({
                     PROJECTS
                   </span>
                   <div className="flex flex-col gap-1">
-                    {/* Active Project 1: Acme Corp Website */}
+                    {/* Active Project 1: Aetheris Corp Website */}
                     <div className="p-1.5 sm:p-2 rounded-xl bg-white border border-slate-200/90 shadow-2xs flex items-center justify-between">
                       <div className="flex items-center gap-2 min-w-0">
                         <div className="w-6 h-6 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 border border-blue-100">
                           <Folder size={12} />
                         </div>
                         <div className="min-w-0">
-                          <span className="font-semibold text-slate-900 text-xs block truncate">Acme Portal Redesign</span>
+                          <span className="font-semibold text-slate-900 text-xs block truncate">Aetheris Portal Redesign</span>
                           <span className="text-[10px] text-slate-400 block truncate">Internal scope note</span>
                         </div>
                       </div>
