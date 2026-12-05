@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 export const metadata = {
   title: "Page not found — Eidoncore",
   robots: { index: false },
+  alternates: { canonical: null },
 };
 
 export default function NotFound() {

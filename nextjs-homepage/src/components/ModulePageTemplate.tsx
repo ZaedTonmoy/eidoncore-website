@@ -117,44 +117,8 @@ export default function ModulePageTemplate({
 
         <KeyTakeaways
           items={[
-            `We provide ${name} as one of 21 unified agency modules in Eidoncore, included in the Free plan ($0 per month for 2 team members), Pro plan ($29 per month for 15 team members), and Enterprise plan ($79 per month for unlimited team members).`,
-            <span key="module-connections">
-              Eidoncore {name} connects directly with{" "}
-              <Link href="/portal/" className="text-[#3F72AF] underline hover:opacity-80">
-                client portals
-              </Link>
-              ,{" "}
-              <Link href="/tasks/" className="text-[#3F72AF] underline hover:opacity-80">
-                Kanban tasks
-              </Link>
-              ,{" "}
-              <Link href="/crm/" className="text-[#3F72AF] underline hover:opacity-80">
-                CRM pipelines
-              </Link>
-              , and{" "}
-              <Link href="/invoicing/" className="text-[#3F72AF] underline hover:opacity-80">
-                Stripe billing
-              </Link>{" "}
-              across 135 currencies on one shared database.
-            </span>,
-            "Agencies replace 6 separate SaaS subscriptions with Eidoncore and save $200 per month while onboarding new workspaces in 2 minutes with a 14-day free Pro trial.",
             description,
-            ...(features[0] ? [`Core capability: ${features[0].title} — ${features[0].description}`] : []),
-            <span key="platform-links">
-              Every workspace supports{" "}
-              <Link href="/white-label/" className="text-[#3F72AF] underline hover:opacity-80">
-                white-label custom CNAME domains
-              </Link>
-              ,{" "}
-              <Link href="/invoicing/" className="text-[#3F72AF] underline hover:opacity-80">
-                Stripe billing integration
-              </Link>
-              , and{" "}
-              <Link href="/ai-workspace/" className="text-[#3F72AF] underline hover:opacity-80">
-                111 MCP AI Workspace tools
-              </Link>{" "}
-              secured by OAuth 2.1 PKCE.
-            </span>,
+            ...features.slice(0, 3).map((f) => `${f.title} — ${f.description}`),
           ]}
         />
 

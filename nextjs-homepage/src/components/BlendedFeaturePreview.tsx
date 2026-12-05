@@ -7927,7 +7927,7 @@ export default function BlendedFeaturePreview({
     return (
       <div className="relative w-full max-w-xl group">
         <BlendMockupCard className="bg-white rounded-2xl w-full min-w-0 overflow-hidden">
-          <img src={image} alt={title} className="w-full h-auto object-cover" />
+          <img src={image} alt={title} width={1440} height={900} loading="lazy" decoding="async" className="w-full h-auto object-cover" />
         </BlendMockupCard>
       </div>
     );

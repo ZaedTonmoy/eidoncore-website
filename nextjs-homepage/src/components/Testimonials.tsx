@@ -21,7 +21,7 @@ const TESTIMONIALS: Testimonial[] = [
   {
     name: "Sarah Kim",
     role: "Operations Lead, Spectra Digital",
-    avatar: "/images/testimonials/sarah-kim.jpg",
+    avatar: "/images/testimonials/sarah-kim.webp",
     replaced: ["Trello", "HubSpot", "QuickBooks"],
     quote: (
       <>
@@ -36,7 +36,7 @@ const TESTIMONIALS: Testimonial[] = [
   {
     name: "Marcus Patel",
     role: "Founder, Northline Studio",
-    avatar: "/images/testimonials/marcus-patel.jpg",
+    avatar: "/images/testimonials/marcus-patel.webp",
     replaced: ["Asana", "Mailchimp", "Harvest"],
     quote: (
       <>
@@ -51,7 +51,7 @@ const TESTIMONIALS: Testimonial[] = [
   {
     name: "Elena Ruiz",
     role: "Managing Director, Fieldworks",
-    avatar: "/images/testimonials/elena-ruiz.jpg",
+    avatar: "/images/testimonials/elena-ruiz.webp",
     replaced: ["Monday", "Zendesk", "Xero"],
     quote: (
       <>
@@ -65,7 +65,7 @@ const TESTIMONIALS: Testimonial[] = [
   {
     name: "David Chen",
     role: "COO, Halyard Agency",
-    avatar: "/images/testimonials/david-chen.jpg",
+    avatar: "/images/testimonials/david-chen.webp",
     replaced: ["ClickUp", "Pipedrive", "FreshBooks"],
     quote: (
       <>
@@ -79,7 +79,7 @@ const TESTIMONIALS: Testimonial[] = [
   {
     name: "Amara Voss",
     role: "Head of Delivery, Loop & Co.",
-    avatar: "/images/testimonials/amara-voss.jpg",
+    avatar: "/images/testimonials/amara-voss.webp",
     replaced: ["Notion", "Close", "Wave"],
     quote: (
       <>

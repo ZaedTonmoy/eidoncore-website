@@ -206,5 +206,29 @@
   "about/sakib": {
     "title": "Md Sakib Shahariar Tanoy | CTO & Head of Development, Eidoncore",
     "description": "Meet Md Sakib Shahariar Tanoy, CTO & Head of Development at Eidoncore, Inc. | leading distributed systems, database security, APIs, and MCP infrastructure."
+  },
+  "use-cases/marketing-agencies": {
+    "title": "Eidoncore for Marketing Agencies - Campaign Mgmt",
+    "description": "Discover how marketing agencies use Eidoncore to manage campaigns, track retainers, automate reporting, and streamline client communication in one platform."
+  },
+  "use-cases/design-studios": {
+    "title": "Eidoncore for Design Studios - Creative Project Mgmt",
+    "description": "Learn how design studios use Eidoncore to manage creative projects, share deliverables via client portal, track revision rounds, and invoice per milestone."
+  },
+  "use-cases/development-agencies": {
+    "title": "Eidoncore for Dev Agencies - Sprint Mgmt & Billing",
+    "description": "See how development agencies use Eidoncore to run sprints, track billable hours, manage client backlogs, and automate invoicing for software projects."
+  },
+  "use-cases/consulting-firms": {
+    "title": "Eidoncore for Consulting Firms - Engagement Management",
+    "description": "Discover how consulting firms use Eidoncore to manage client engagements, track billable hours, automate invoicing, and generate executive reports."
+  },
+  "use-cases/freelancers": {
+    "title": "Eidoncore for Freelancers - All-In-One Business Tool",
+    "description": "Discover how freelancers use Eidoncore to manage projects, send professional invoices, track clients, and automate their entire business from one platform."
+  },
+  "developers": {
+    "title": "Developers - MCP, Integrations & Roadmap | Eidoncore",
+    "description": "Connect AI assistants via MCP with OAuth 2.1, Stripe Connect, and custom SMTP today, and follow our REST API and webhook roadmap."
   }
 }

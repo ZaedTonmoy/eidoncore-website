@@ -606,9 +606,8 @@ export default function DocsPage() {
                 className="mb-8"
                 items={[
                   `Guide ${activeIndex + 1} of ${docsData.length} in the ${activeArticle.category} section of Eidoncore Documentation.`,
-                  "Eidoncore unifies 21 agency modules—CRM, client portals, projects, billing, and MCP AI workflows—on one workspace.",
-                  "All workspaces include OAuth 2.1 PKCE security, custom CNAME white-label support, and flat $0 / $29 / $79 monthly pricing.",
-                  "Maintained by the Eidoncore Documentation Team · Last updated December 2, 2026.",
+                  `Step-by-step setup and usage guide for ${activeArticle.title}.`,
+                  "Maintained by the Eidoncore Documentation Team.",
                 ]}
               />
               <div

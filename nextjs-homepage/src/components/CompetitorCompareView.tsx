@@ -226,11 +226,10 @@ export default function CompetitorCompareView({ slug }: { slug: string }) {
 
         <KeyTakeaways
           items={[
-            `Eidoncore is an all-in-one agency operating system compared against ${comp.name}: ${comp.summary}`,
-            `Eidoncore offers three flat-rate plans: Free at $0 per month for 2 team members, Pro at $29 per month for 15 team members and 50 clients, and Enterprise at $79 per month for unlimited team members.`,
-            comp.pricingComparison || comp.eidoncoreAdvantage,
-            "Eidoncore unifies 21 native agency modules, custom CNAME white-label portals, and 111 MCP AI Workspace tools in one shared database.",
-            "Agencies replace 6 separate SaaS tools with Eidoncore and save $200 per month while onboarding new workspaces in 2 minutes with a 14-day free Pro trial.",
+            comp.summary,
+            `Eidoncore advantage: ${comp.eidoncoreAdvantage}`,
+            `Best for Eidoncore: ${comp.bestForEidoncore}`,
+            ...(comp.pricingComparison ? [comp.pricingComparison] : []),
           ]}
         />
 

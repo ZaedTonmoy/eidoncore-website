@@ -50,12 +50,29 @@ find . \( -type d \( -name .git -o -name node_modules -o -name nextjs-homepage -
   url="${SITE}${path}"
   priority=$(get_priority "$f")
   freq=$(get_freq "$f")
-  lastmod=$(date -r "$f" "+%Y-%m-%d" 2>/dev/null || date "+%Y-%m-%d")
+
+  route="${path#/}"
+  route="${route%/}"
+  if [ -z "$route" ]; then
+    src_file="nextjs-homepage/src/app/page.tsx"
+  elif [ -f "nextjs-homepage/src/app/${route}/page.tsx" ]; then
+    src_file="nextjs-homepage/src/app/${route}/page.tsx"
+  else
+    src_file="$f"
+  fi
+  lastmod=$(git log -1 --format=%cs -- "$src_file" 2>/dev/null || true)
+  if [ -z "$lastmod" ] && [ "$src_file" != "$f" ]; then
+    lastmod=$(git log -1 --format=%cs -- "$f" 2>/dev/null || true)
+  fi
 
   cat >> "$OUT" << EOF
   <url>
     <loc>${url}</loc>
-    <lastmod>${lastmod}</lastmod>
+EOF
+  if [ -n "$lastmod" ]; then
+    echo "    <lastmod>${lastmod}</lastmod>" >> "$OUT"
+  fi
+  cat >> "$OUT" << EOF
     <changefreq>${freq}</changefreq>
     <priority>${priority}</priority>
   </url>

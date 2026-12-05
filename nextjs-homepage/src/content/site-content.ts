@@ -9,7 +9,7 @@ export const siteContent = {
     eyebrowHref: "#features",
     headline: "Run your AI-powered agency from one platform",
     subheadline:
-      "We provide an all-in-one AI agency management platform that unifies client portals, projects, CRM, Stripe invoicing, and 111 MCP AI tools in one workspace. Eidoncore serves digital agencies and consulting firms with plans starting at $0 per month and a 14-day free Pro trial.",
+      "Eidoncore gives digital agencies, design studios, and consulting firms one workspace for client portals, projects, CRM, and invoicing—replacing 6 separate subscriptions.",
     ctaPrimary: {
       label: "Start Free Trial →",
       href: "https://register.eidoncore.com/",
