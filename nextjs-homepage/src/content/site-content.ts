@@ -270,7 +270,7 @@ export const siteContent = {
       },
     ],
     legal: {
-      copyright: `© ${new Date().getFullYear()} Eidoncore, Inc. All rights reserved.`,
+      copyright: `© ${new Date().getFullYear()} Eidoncore All rights reserved.`,
       badges: ["TLS & Encrypted Storage", "Tenant Isolated", "Privacy-First"],
       links: [
         { label: "Privacy Policy", href: "/privacy/" },

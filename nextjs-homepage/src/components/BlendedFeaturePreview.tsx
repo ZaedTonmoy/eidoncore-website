@@ -1233,11 +1233,11 @@ export default function BlendedFeaturePreview({
                     <div className="w-6 h-6 rounded bg-slate-100 text-slate-700 flex items-center justify-center text-xs">
                       <Briefcase size={13} />
                     </div>
-                    <span className="text-xs font-bold text-slate-800">Eidoncore, Inc.</span>
+                    <span className="text-xs font-bold text-slate-800">Eidoncore</span>
                   </div>
 
                   <div>
-                    <h3 className="text-sm font-bold text-slate-900 leading-tight">Pay Eidoncore, Inc.</h3>
+                    <h3 className="text-sm font-bold text-slate-900 leading-tight">Pay Eidoncore</h3>
                     <p className="text-[11px] text-slate-400 mt-0.5">Invoice INV-00052</p>
                   </div>
 
@@ -1283,7 +1283,7 @@ export default function BlendedFeaturePreview({
                 <div className="pt-3 border-t border-slate-100 flex items-center justify-between mt-3">
                   <div>
                     <span className="text-xs font-bold text-slate-900 block">Invoice INV-00052</span>
-                    <span className="text-[10px] text-slate-400">Payment to Eidoncore, Inc.</span>
+                    <span className="text-[10px] text-slate-400">Payment to Eidoncore</span>
                   </div>
                   <span className="text-sm font-bold font-mono text-slate-900">
                     {invoiceCurrency === "usd" ? "US$160.00" : "BDT 20,504"}
@@ -1442,7 +1442,7 @@ export default function BlendedFeaturePreview({
                   <div className="text-[11px] leading-tight">
                     <span className="font-bold text-slate-800 block">Save my information for faster checkout</span>
                     <span className="text-slate-400 text-[10px]">
-                      Pay securely at Eidoncore, Inc. and everywhere Link is accepted.
+                      Pay securely at Eidoncore and everywhere Link is accepted.
                     </span>
                   </div>
                 </div>

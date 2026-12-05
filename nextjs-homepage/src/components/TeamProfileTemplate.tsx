@@ -25,7 +25,7 @@ export default function TeamProfileTemplate({ profile }: { profile: LeaderProfil
     url: `https://eidoncore.com/about/${profile.slug}/`,
     worksFor: {
       "@type": "Organization",
-      name: "Eidoncore, Inc.",
+      name: "Eidoncore",
       url: "https://eidoncore.com",
     },
   };
@@ -78,7 +78,7 @@ export default function TeamProfileTemplate({ profile }: { profile: LeaderProfil
                   className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#0F172A] leading-[1.1]"
                 />
                 <p className="mt-2 text-base sm:text-lg font-semibold text-[#3F72AF]">
-                  {profile.role} — Eidoncore, Inc.
+                  {profile.role} — Eidoncore
                 </p>
 
                 <p className="mt-4 text-sm sm:text-base text-[#334155] leading-relaxed">
@@ -127,7 +127,7 @@ export default function TeamProfileTemplate({ profile }: { profile: LeaderProfil
 
         <KeyTakeaways
           items={[
-            `${profile.name} serves as ${profile.role} at Eidoncore, Inc., founded in 2024.`,
+            `${profile.name} serves as ${profile.role} at Eidoncore, founded in 2024.`,
             profile.bio,
             ...profile.focusAreas
               .slice(0, 2)
