@@ -78,7 +78,7 @@ export default function TeamProfileTemplate({ profile }: { profile: LeaderProfil
                   className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#0F172A] leading-[1.1]"
                 />
                 <p className="mt-2 text-base sm:text-lg font-semibold text-[#3F72AF]">
-                  {profile.role} — EidonCore
+                  {profile.role} - EidonCore
                 </p>
 
                 <p className="mt-4 text-sm sm:text-base text-[#334155] leading-relaxed">

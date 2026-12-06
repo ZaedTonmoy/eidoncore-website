@@ -9,7 +9,7 @@ export const siteContent = {
     eyebrowHref: "#features",
     headline: "Run your AI-powered agency from one platform",
     subheadline:
-      "EidonCore gives digital agencies, design studios, and consulting firms one workspace for client portals, projects, CRM, and invoicing—replacing 6 separate subscriptions.",
+      "EidonCore gives digital agencies, design studios, and consulting firms one workspace for client portals, projects, CRM, and invoicing, replacing 6 separate subscriptions.",
     ctaPrimary: {
       label: "Start Free Trial →",
       href: "https://register.eidoncore.com/",
@@ -28,7 +28,7 @@ export const siteContent = {
   // 5. CORE MODULES / FEATURES
   modulesHeading: {
     eyebrow: "Platform modules",
-    title: "Everything Your Agency Needs — Now With AI",
+    title: "Everything Your Agency Needs - Now With AI",
     description:
       "From first proposal to final invoice, run the complete client lifecycle seamlessly without stitching together disjointed apps.",
   },
@@ -38,7 +38,7 @@ export const siteContent = {
       tag: "NEW",
       title: "AI Workspace",
       description:
-        "Connect AI assistants to manage tasks, invoices, and projects via MCP — with role-based access and OAuth 2.1 security.",
+        "Connect AI assistants to manage tasks, invoices, and projects via MCP - with role-based access and OAuth 2.1 security.",
       href: "/ai-workspace/",
       color: "indigo",
     },
@@ -74,7 +74,7 @@ export const siteContent = {
       tag: "CORE",
       title: "CRM & Client Portals",
       description:
-        "Full client lifecycle — deal pipelines, shared deliverables, contact directories, follow-ups, and health metrics.",
+        "Full client lifecycle - deal pipelines, shared deliverables, contact directories, follow-ups, and health metrics.",
       href: "/crm/",
       color: "amber",
     },
@@ -103,7 +103,7 @@ export const siteContent = {
     eyebrow: "Consolidate",
     title: "Replace Your Entire Tool Stack",
     description:
-      "EidonCore replaces 6 separate SaaS tools—Asana, HubSpot, QuickBooks, PandaDoc, Notion, and Zendesk—with one unified agency platform starting at $0 per month.",
+      "EidonCore replaces 6 separate SaaS tools, Asana, HubSpot, QuickBooks, PandaDoc, Notion, and Zendesk, with one unified agency platform starting at $0 per month.",
     savingsNote: "Estimated agency savings: $200+/month",
     rows: [
       { need: "Project Management", traditional: "Asana / Monday.com", eidoncore: "Built-in" },
@@ -199,7 +199,7 @@ export const siteContent = {
       },
       {
         q: "What happens after the 14-day trial?",
-        a: "Your workspace automatically downgrades to the Free plan. No data is lost — you can upgrade anytime to restore Pro or Enterprise capabilities.",
+        a: "Your workspace automatically downgrades to the Free plan. No data is lost - you can upgrade anytime to restore Pro or Enterprise capabilities.",
       },
       {
         q: "Can I migrate from another tool?",

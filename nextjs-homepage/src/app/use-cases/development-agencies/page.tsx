@@ -7,7 +7,7 @@ export default function DevelopmentAgenciesPage() {
       slug="development-agencies"
       eyebrow="Development Agencies"
       title="Ship Code And Get Paid on Time"
-      description="EidonCore gives development agencies sprint-ready project management, integrated time tracking, and automated billing—so your team can focus on building, not admin."
+      description="EidonCore gives development agencies sprint-ready project management, integrated time tracking, and automated billing, so your team can focus on building, not admin."
       takeaways={[
         "Engineering teams run sprint boards, subtasks, and built-in timers tied directly to client project budgets.",
         "Revenue and utilization analytics show profitability per project, per client, and per developer.",

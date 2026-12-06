@@ -22,7 +22,7 @@ export default function DesignStudiosPage() {
         },
         {
           title: "Productized Offerings",
-          description: "Build a catalog of standardized design packages—logo design, brand identity, or UI sprints—with fixed pricing.",
+          description: "Build a catalog of standardized design packages, logo design, brand identity, or UI sprints, with fixed pricing.",
         },
         {
           title: "Utilization Reports",

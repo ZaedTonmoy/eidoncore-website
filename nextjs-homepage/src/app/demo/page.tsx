@@ -136,7 +136,7 @@ export default function DemoPage() {
           ]}
           eyebrow="Interactive Agency Walkthrough"
           title="See EidonCore in Action"
-          description="Walk through the complete lifecycle of an agency workflow — from winning a high-ticket client to delivering milestones and collecting payment. No credit card required."
+          description="Walk through the complete lifecycle of an agency workflow - from winning a high-ticket client to delivering milestones and collecting payment. No credit card required."
           ctaPrimary={{
             label: "Start 14-Day Free Trial →",
             href: "https://register.eidoncore.com/",

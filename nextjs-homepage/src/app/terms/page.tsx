@@ -15,7 +15,7 @@ export default function TermsPage() {
     <div className="min-h-screen bg-white text-[#0B0B0F] flex flex-col antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F]">
       <JsonLd
         schema={getArticleSchema({
-          title: "Terms of Service — EidonCore",
+          title: "Terms of Service - EidonCore",
           description:
             "Last updated: March 1, 2026. Please read these terms carefully before accessing or using EidonCore's agency management platform and API services.",
           path: "/terms/",

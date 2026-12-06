@@ -40,7 +40,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
     eyebrow: "Next-Gen Autonomous Agency",
     title: "Your Agency, AI-Supercharged",
     description:
-      "Connect Claude, Cursor, Windsurf, or any MCP-compatible AI assistant to manage your projects, tasks, invoices, and more — with enterprise-grade security and role-based access.",
+      "Connect Claude, Cursor, Windsurf, or any MCP-compatible AI assistant to manage your projects, tasks, invoices, and more - with enterprise-grade security and role-based access.",
     badge: "Flagship Innovation",
     breadcrumbs: [
       { label: "Home", href: "/" },
@@ -148,7 +148,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
     eyebrow: "Budget-Aware Delivery",
     title: "Project Management That Just Works",
     description:
-      "Create projects with budgets, milestones, and real-time health scoring. Track progress, allocate team bandwidth, and monitor billable hours — all automatically.",
+      "Create projects with budgets, milestones, and real-time health scoring. Track progress, allocate team bandwidth, and monitor billable hours - all automatically.",
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "Features", href: "/features/" },
@@ -530,7 +530,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         icon: <Shield size={20} className="text-blue-600" />,
         title: "PCI-DSS Level 1 Safe",
         description:
-          "Zero cardholder data touches your servers — powered securely by Stripe.",
+          "Zero cardholder data touches your servers - powered securely by Stripe.",
       },
       {
         icon: <Sparkles size={20} className="text-indigo-600" />,
@@ -1354,7 +1354,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Role-Based Permissions",
         title: "Five Distinct Roles For Seamless Operations",
         description:
-          "Easily assign team members to pre-configured security roles: Owner, Admin, Project Manager, Member, and Contractor — keeping financials private from contractors.",
+          "Easily assign team members to pre-configured security roles: Owner, Admin, Project Manager, Member, and Contractor - keeping financials private from contractors.",
         points: [
           "Financial visibility locked to Owners and Admins only",
           "Project Managers limited to their assigned projects",
@@ -1736,7 +1736,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         description:
           "Launch digital product checkout pages in minutes. Upload ZIP files, Figma templates, or video courses and let EidonCore handle payment and instant fulfillment.",
         points: [
-          "Zero platform marketplace fees — you keep 100% minus Stripe fees",
+          "Zero platform marketplace fees - you keep 100% minus Stripe fees",
           "Automated expiring download links prevent unauthorized file sharing",
           "License key generation and validation for software tools",
           "Pay-what-you-want and discount coupon code support",

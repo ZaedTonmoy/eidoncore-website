@@ -44,7 +44,7 @@ export default function FAQSection({
           />
         </div>
 
-        {/* FAQ Accordion Items — all answers remain in the HTML DOM for SEO/crawlers */}
+        {/* FAQ Accordion Items - all answers remain in the HTML DOM for SEO/crawlers */}
         <div className="flex flex-col divide-y divide-[#E7E7EA] border-t border-b border-[#E7E7EA]">
           {items.map((item, idx) => {
             const isOpen = openIndex === idx;

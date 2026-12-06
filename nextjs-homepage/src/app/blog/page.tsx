@@ -30,7 +30,7 @@ const ARTICLES = [
     date: "Nov 2026",
     isoDate: "2026-11-24",
     summary:
-      "A branded portal under your own domain isn't a vanity luxury — it centralizes deliverables, approvals, files, tickets, and invoices under your agency brand.",
+      "A branded portal under your own domain isn't a vanity luxury - it centralizes deliverables, approvals, files, tickets, and invoices under your agency brand.",
     href: "/blog/white-label-client-portal-for-agencies/",
   },
   {

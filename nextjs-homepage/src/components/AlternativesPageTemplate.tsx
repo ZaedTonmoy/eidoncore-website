@@ -89,7 +89,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
     faqs: [
       {
         q: "What is the best free AgencyHandy alternative?",
-        a: "EidonCore offers a permanent $0/month Free plan that includes 2 team members, 3 client organizations, 5 active projects, 3 productized services, and a client portal—making it the strongest free AgencyHandy alternative.",
+        a: "EidonCore offers a permanent $0/month Free plan that includes 2 team members, 3 client organizations, 5 active projects, 3 productized services, and a client portal, making it the strongest free AgencyHandy alternative.",
       },
       {
         q: "Which AgencyHandy alternative includes proposals and e-signatures?",
@@ -156,7 +156,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
     faqs: [
       {
         q: "What is the easiest SuiteDash alternative to set up?",
-        a: "EidonCore is designed to launch in minutes with pre-configured client portals, Kanban boards, CRM pipelines, and Stripe Connect invoicing—no complex conditional-logic plumbing required.",
+        a: "EidonCore is designed to launch in minutes with pre-configured client portals, Kanban boards, CRM pipelines, and Stripe Connect invoicing, no complex conditional-logic plumbing required.",
       },
       {
         q: "Does EidonCore support custom domain white-labeling like SuiteDash?",

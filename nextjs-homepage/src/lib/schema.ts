@@ -204,7 +204,7 @@ export function getServiceSchema(name: string, description: string, path: string
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: `${name} — EidonCore`,
+    name: `${name} - EidonCore`,
     serviceType: name,
     provider: {
       "@id": `${BASE_URL}/#organization`,

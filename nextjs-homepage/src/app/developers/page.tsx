@@ -11,7 +11,7 @@ export default function DevelopersPage() {
       ]}
       eyebrow="Developers & Integrations"
       title="Build On EidonCore"
-      description="Connect AI assistants via MCP with OAuth 2.1, Stripe Connect, and custom SMTP today—and follow our REST API and webhook roadmap."
+      description="Connect AI assistants via MCP with OAuth 2.1, Stripe Connect, and custom SMTP today, and follow our REST API and webhook roadmap."
       takeaways={[
         "Available today: Model Context Protocol (MCP) AI Workspace with OAuth 2.1 PKCE, Stripe Connect billing, and custom SMTP email routing.",
         "AI assistants like Claude Desktop, Cursor, and Windsurf connect securely with role-scoped workspace permissions.",

@@ -56,7 +56,7 @@ const CASE_STUDIES = [
     company: "Fieldworks",
     niche: "Performance Marketing Firm",
     result: "5x faster client & employee onboarding",
-    quote: "We were paying for Monday, Zendesk, and Xero separately and none of it talked to each other. Now every ticket, task, and invoice lives in one place — onboarding takes a day, not a week.",
+    quote: "We were paying for Monday, Zendesk, and Xero separately and none of it talked to each other. Now every ticket, task, and invoice lives in one place - onboarding takes a day, not a week.",
     author: "Elena Ruiz, Managing Director",
     stats: [
       { label: "Onboarding Speed", value: "5x", before: "Faster" },
@@ -262,7 +262,7 @@ function CustomersPageContent() {
                         &ldquo;{study.quote}&rdquo;
                       </p>
                       <span className="block mt-2 text-[11px] font-mono font-semibold text-[#64748B]">
-                        — {study.author}
+                        - {study.author}
                       </span>
                     </div>
 

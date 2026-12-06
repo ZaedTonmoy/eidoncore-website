@@ -74,7 +74,7 @@ export default function TrustBento() {
                 <span className="text-base sm:text-lg text-[#64748B] font-semibold">modules</span>
               </div>
               <p className="mt-2.5 sm:mt-3 text-xs sm:text-sm text-[#64748B] leading-relaxed max-w-md">
-                Client portals, CRM, Kanban tasks, recurring Stripe billing, and 111+ MCP AI tools—connected in one unified agency workspace.
+                Client portals, CRM, Kanban tasks, recurring Stripe billing, and 111+ MCP AI tools, connected in one unified agency workspace.
               </p>
             </div>
 

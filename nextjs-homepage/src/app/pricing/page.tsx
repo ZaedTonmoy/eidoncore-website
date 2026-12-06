@@ -157,7 +157,7 @@ export default function PricingPage() {
           ]}
           eyebrow="Predictable Agency Pricing"
           title="Plans That Scale With Your Agency"
-          description="Start with a 14-day free PRO trial. No credit card required. Flat transparent pricing — never pay per-seat penalties again."
+          description="Start with a 14-day free PRO trial. No credit card required. Flat transparent pricing - never pay per-seat penalties again."
         >
           {/* Monthly / Annual Toggle */}
           <div className="inline-flex items-center gap-1 sm:gap-2 p-1 sm:p-1.5 max-w-full bg-[#F8FAFC] border border-[#E2E8F0] rounded-full shadow-2xs">

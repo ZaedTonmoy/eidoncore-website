@@ -267,7 +267,7 @@ export default function FeaturesPage() {
           ]}
           eyebrow="21 Core Platform Modules"
           title="Every Tool Your Agency Needs. One Platform."
-          description="Integrated modules designed to replace your entire disjointed software stack. From project inception to final invoice — every step seamlessly connected."
+          description="Integrated modules designed to replace your entire disjointed software stack. From project inception to final invoice - every step seamlessly connected."
           ctaPrimary={{ label: "Start Free Trial →", href: "https://register.eidoncore.com/" }}
           ctaSecondary={{ label: "View Pricing", href: "/pricing/" }}
         >

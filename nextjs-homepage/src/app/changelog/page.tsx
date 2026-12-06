@@ -52,7 +52,7 @@ export default function ChangelogPage() {
     <div className="min-h-screen bg-white text-[#0B0B0F] flex flex-col antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F]">
       <JsonLd
         schema={getArticleSchema({
-          title: "What's New in EidonCore — Changelog",
+          title: "What's New in EidonCore - Changelog",
           description:
             "All notable changes, new features, improvements, and bug fixes across every EidonCore platform release.",
           path: "/changelog/",
@@ -83,7 +83,7 @@ export default function ChangelogPage() {
 
         <KeyTakeaways
           items={[
-            `Latest release: v${latest?.version || "9.16.1"} (${latest?.date || "2026-11-30"}) — ${latest?.title || "Phone Notifications Follow the Phone"}.`,
+            `Latest release: v${latest?.version || "9.16.1"} (${latest?.date || "2026-11-30"}) - ${latest?.title || "Phone Notifications Follow the Phone"}.`,
             "Recent v9.x releases added AI Copilot, Email & Gmail integration, Mobile app support, Expenses, and unified monthly AI token allowances.",
             "Every release is documented alongside our guides at /docs/ and on documentation.eidoncore.com/changelog.",
           ]}

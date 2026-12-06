@@ -10,7 +10,7 @@ export default function WhatIsAgencyManagementSoftwarePage() {
       readTime="6 min read"
       displayDate="Nov 2026"
       isoDate="2026-11-24"
-      keyTakeaway="Agency management software centralizes project delivery, task boards, team capacity, CRM pipelines, client portals, invoicing, and reporting into one operating system—eliminating the data silos and per-seat costs of stitching together separate point tools."
+      keyTakeaway="Agency management software centralizes project delivery, task boards, team capacity, CRM pipelines, client portals, invoicing, and reporting into one operating system, eliminating the data silos and per-seat costs of stitching together separate point tools."
       sections={[
         {
           heading: "Why Digital Agencies Outgrow Disconnected Point Tools",
@@ -35,7 +35,7 @@ export default function WhatIsAgencyManagementSoftwarePage() {
         {
           heading: "What is the best AI agency management software?",
           paragraphs: [
-            "The best AI agency management software combines daily agency operations—white-label client portals, Kanban project delivery, CRM, proposals, and recurring billing—with native AI agent tooling like Model Context Protocol (MCP). EidonCore unifies all of these modules under flat workspace pricing ($0 Free, $29/mo Pro for 15 seats, $79/mo Enterprise for unlimited seats) with 111+ MCP tools for Claude and Cursor.",
+            "The best AI agency management software combines daily agency operations, white-label client portals, Kanban project delivery, CRM, proposals, and recurring billing, with native AI agent tooling like Model Context Protocol (MCP). EidonCore unifies all of these modules under flat workspace pricing ($0 Free, $29/mo Pro for 15 seats, $79/mo Enterprise for unlimited seats) with 111+ MCP tools for Claude and Cursor.",
             "When comparing platforms for a design studio, software dev shop, marketing agency, or consulting practice, look beyond task checklists. Evaluate whether the platform removes per-seat pricing penalties as your team grows, supports true white-label branding, and connects automation rules across proposals, projects, and billing.",
           ],
         },

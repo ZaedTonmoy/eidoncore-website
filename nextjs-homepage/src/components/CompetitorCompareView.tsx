@@ -119,7 +119,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     competitorStartingPrice: "From $29/mo",
     competitorPricingUrl: "https://kitchen.co/pricing",
     summary:
-      "Kitchen.co focuses mainly on conversation channels and file sharing. EidonCore integrates your entire financial ledger — recurring billing, proposals, CRM, and AI automations in one suite.",
+      "Kitchen.co focuses mainly on conversation channels and file sharing. EidonCore integrates your entire financial ledger - recurring billing, proposals, CRM, and AI automations in one suite.",
     eidoncoreAdvantage:
       "Full recurring billing, proposal contracts, and autonomous AI agents in addition to real-time chat.",
     bestForEidoncore:
@@ -301,7 +301,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     competitorStartingPrice: "From $15/mo",
     competitorPricingUrl: "https://agiled.app/pricing/",
     summary:
-      "Agiled bundles CRM, HR, payroll, and client portals into one suite, which can feel cluttered for client-facing delivery. EidonCore stays laser-focused on agency operations—portals, projects, CRM, billing, and MCP AI agents.",
+      "Agiled bundles CRM, HR, payroll, and client portals into one suite, which can feel cluttered for client-facing delivery. EidonCore stays laser-focused on agency operations, portals, projects, CRM, billing, and MCP AI agents.",
     eidoncoreAdvantage:
       "Cleaner client experience, real-time project messaging, and native Claude/Cursor MCP orchestration.",
     bestForEidoncore:
@@ -322,7 +322,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
   },
   nifty: {
     name: "Nifty",
-    tagline: "Client Portals, Billing & CRM Built In — Not Bolted On",
+    tagline: "Client Portals, Billing & CRM Built In - Not Bolted On",
     lastChecked: "December 2026",
     competitorStartingPrice: "From $7/member/mo",
     competitorPricingUrl: "https://niftypm.com/pricing",

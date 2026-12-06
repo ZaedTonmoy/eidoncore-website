@@ -34,7 +34,7 @@ const VALUES = [
   {
     icon: <Sparkles size={20} className="text-[#3F72AF]" />,
     title: "Simplicity First",
-    desc: "Complex functionality, simple interface. Every feature should feel intuitive on day one — no multi-week training manuals required.",
+    desc: "Complex functionality, simple interface. Every feature should feel intuitive on day one - no multi-week training manuals required.",
   },
   {
     icon: <Shield size={20} className="text-emerald-600" />,
@@ -44,7 +44,7 @@ const VALUES = [
   {
     icon: <Zap size={20} className="text-amber-500" />,
     title: "Speed Obsessed",
-    desc: "Every interaction should feel instant. We optimize for speed at every level — from optimistic UI state to sub-50ms query execution.",
+    desc: "Every interaction should feel instant. We optimize for speed at every level - from optimistic UI state to sub-50ms query execution.",
   },
   {
     icon: <Layers size={20} className="text-purple-600" />,
@@ -54,12 +54,12 @@ const VALUES = [
   {
     icon: <Users2 size={20} className="text-indigo-600" />,
     title: "Agency-Centric",
-    desc: "Every single feature is tailored to how agencies actually work — multi-client, multi-project, multi-brand, and asynchronous team workflows.",
+    desc: "Every single feature is tailored to how agencies actually work - multi-client, multi-project, multi-brand, and asynchronous team workflows.",
   },
   {
     icon: <TrendingUp size={20} className="text-blue-600" />,
     title: "Growth Enabler",
-    desc: "From solo freelancer to 100-person agency — EidonCore scales with you without hitting pricing walls or requiring database migrations.",
+    desc: "From solo freelancer to 100-person agency - EidonCore scales with you without hitting pricing walls or requiring database migrations.",
   },
 ];
 
@@ -68,7 +68,7 @@ const LEADERS = [
     name: "Zaed Bin Abedin Tonmoy",
     role: "Founder & CEO",
     href: "/about/zaed/",
-    bio: "Engineer turned founder with 6+ years in tech. Designed, architected, and built EidonCore end-to-end — from database schema to pixel-perfect UI. Also founded Creation Wave LLC.",
+    bio: "Engineer turned founder with 6+ years in tech. Designed, architected, and built EidonCore end-to-end - from database schema to pixel-perfect UI. Also founded Creation Wave LLC.",
     image: "/images/team-zaed-modern.webp",
     highlights: ["Product Architecture", "UI / UX Systems", "Growth & Strategy", "Agency Ops"],
   },
@@ -106,7 +106,7 @@ export default function AboutPage() {
         <KeyTakeaways
           items={[
             "EidonCore was founded in 2024 by Zaed Bin Abedin Tonmoy and Md Sakib Shahariar Tanoy to eliminate tool sprawl for digital agencies.",
-            "The platform unifies 21 agency modules—CRM, white-label client portals, project tracking, invoicing, and AI workflows—on a single shared database.",
+            "The platform unifies 21 agency modules, CRM, white-label client portals, project tracking, invoicing, and AI workflows, on a single shared database.",
             "Flat workspace pricing ($0 Free, $29/mo Pro for 15 members, $79/mo Enterprise for unlimited members) eliminates per-seat SaaS taxes.",
             "Built-in MCP AI Workspace connects Claude, Cursor, and Windsurf with 111+ native agency tools secured by OAuth 2.1 PKCE.",
           ]}
@@ -179,7 +179,7 @@ export default function AboutPage() {
                   Derived from εἶδος (Eidos)
                 </span>
                 <p className="mt-4 text-xs sm:text-sm text-[#64748B] leading-relaxed">
-                  Meaning <strong className="text-[#0F172A]">form, structure, or essential nature</strong> — the underlying architectural design that gives things clarity and meaning. In philosophy, Eidos represents the ideal blueprint behind every reality.
+                  Meaning <strong className="text-[#0F172A]">form, structure, or essential nature</strong> - the underlying architectural design that gives things clarity and meaning. In philosophy, Eidos represents the ideal blueprint behind every reality.
                 </p>
               </div>
 
@@ -194,7 +194,7 @@ export default function AboutPage() {
                   The central, indispensable heart
                 </span>
                 <p className="mt-4 text-xs sm:text-sm text-[#64748B] leading-relaxed">
-                  Represents the <strong className="text-[#0F172A]">central engine and bedrock</strong> that everything runs on — the unified operating system that holds agency operations together and orchestrates every workflow from within.
+                  Represents the <strong className="text-[#0F172A]">central engine and bedrock</strong> that everything runs on - the unified operating system that holds agency operations together and orchestrates every workflow from within.
                 </p>
               </div>
             </div>
@@ -252,7 +252,7 @@ export default function AboutPage() {
                 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-[#0F172A] justify-center"
               />
               <p className="mt-4 text-[#64748B] text-base leading-relaxed">
-                We&apos;ve been in your shoes — managing clients across fragmented tools. That lived frustration became our fuel to build something radically better.
+                We&apos;ve been in your shoes - managing clients across fragmented tools. That lived frustration became our fuel to build something radically better.
               </p>
             </div>
 

@@ -15,7 +15,7 @@ export default function ScaleAgencyWithoutToolSprawlPage() {
         {
           heading: "How Agency Tool Sprawl Quietly Erodes Profit Margins",
           paragraphs: [
-            "At 3 people, stitching together a task board, a spreadsheet CRM, a form builder, and an invoicing tool feels manageable. By 10–25 team members, every new client requires duplicating data across five separate tabs—and every new hire triggers another round of per-seat SaaS fees.",
+            "At 3 people, stitching together a task board, a spreadsheet CRM, a form builder, and an invoicing tool feels manageable. By 10–25 team members, every new client requires duplicating data across five separate tabs, and every new hire triggers another round of per-seat SaaS fees.",
             "Worse than subscription cost is operational drag: account managers spend hours reconciling logged hours in one tool against quoted milestones in another, while clients ask for status updates because they don't know which link holds the latest deliverable.",
           ],
         },
@@ -35,7 +35,7 @@ export default function ScaleAgencyWithoutToolSprawlPage() {
         {
           heading: "Replacing Per-Seat Penalties With Predictable Flat Tiers",
           paragraphs: [
-            "Per-seat pricing punishes agencies for bringing contractors, part-time specialists, and account leads into the same workspace. EidonCore removes per-seat fees with flat plans—Free ($0 for 2 members), Pro ($29/mo for 15 members), and Enterprise ($79/mo for unlimited members)—so your software bill stays predictable as headcount grows.",
+            "Per-seat pricing punishes agencies for bringing contractors, part-time specialists, and account leads into the same workspace. EidonCore removes per-seat fees with flat plans, Free ($0 for 2 members), Pro ($29/mo for 15 members), and Enterprise ($79/mo for unlimited members), so your software bill stays predictable as headcount grows.",
           ],
         },
       ]}
@@ -64,7 +64,7 @@ export default function ScaleAgencyWithoutToolSprawlPage() {
       faqs={[
         {
           q: "What is agency tool sprawl?",
-          a: "Agency tool sprawl occurs when an agency relies on disconnected point tools for project management, CRM, proposals, client portals, chat, and invoicing—causing duplicated work, data silos, and rising per-seat costs.",
+          a: "Agency tool sprawl occurs when an agency relies on disconnected point tools for project management, CRM, proposals, client portals, chat, and invoicing, causing duplicated work, data silos, and rising per-seat costs.",
         },
         {
           q: "How does EidonCore help agencies consolidate their stack?",

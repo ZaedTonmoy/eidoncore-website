@@ -15,7 +15,7 @@ export default function PrivacyPage() {
     <div className="min-h-screen bg-white text-[#0B0B0F] flex flex-col antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F]">
       <JsonLd
         schema={getArticleSchema({
-          title: "Privacy Policy — EidonCore",
+          title: "Privacy Policy - EidonCore",
           description:
             "Last updated: March 1, 2026. At EidonCore, your privacy matters. We maintain strict tenant isolation, zero third-party tracking, and GDPR-compliant data standards.",
           path: "/privacy/",
@@ -66,11 +66,11 @@ export default function PrivacyPage() {
                 <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-4">1. Information We Collect</h2>
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">Account Information</h3>
                 <p>
-                  When you register for EidonCore, we collect your name, email address, agency name, and workspace credentials. When subscribing to paid tiers, credit card and payment information is securely processed directly via Stripe — zero cardholder details are ever stored on EidonCore servers.
+                  When you register for EidonCore, we collect your name, email address, agency name, and workspace credentials. When subscribing to paid tiers, credit card and payment information is securely processed directly via Stripe - zero cardholder details are ever stored on EidonCore servers.
                 </p>
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">Agency Data</h3>
                 <p>
-                  All records created within your tenant — including client profiles, project tasks, milestones, proposals, messages, files, and invoice items — remain strictly your confidential property. We process this data solely to provide and maintain the EidonCore platform.
+                  All records created within your tenant - including client profiles, project tasks, milestones, proposals, messages, files, and invoice items - remain strictly your confidential property. We process this data solely to provide and maintain the EidonCore platform.
                 </p>
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">Usage Telemetry</h3>
                 <p>
@@ -120,7 +120,7 @@ export default function PrivacyPage() {
                 
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">What we access</h3>
                 <p>
-                  When you use the EidonCore add-on for Gmail or the EidonCore browser extension, we read only the email that is open when you choose an EidonCore action — its subject, sender, recipients, date, body and the attachments you select. We never scan, index or sync your mailbox. If you connect your Google account to send replies from EidonCore, we use permission to send email on your behalf only when you press Send; we cannot read your mailbox with it. Email you forward, copy (BCC) or auto-forward to your personal EidonCore address is received by us like any other email.
+                  When you use the EidonCore add-on for Gmail or the EidonCore browser extension, we read only the email that is open when you choose an EidonCore action - its subject, sender, recipients, date, body and the attachments you select. We never scan, index or sync your mailbox. If you connect your Google account to send replies from EidonCore, we use permission to send email on your behalf only when you press Send; we cannot read your mailbox with it. Email you forward, copy (BCC) or auto-forward to your personal EidonCore address is received by us like any other email.
                 </p>
 
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">What we store</h3>

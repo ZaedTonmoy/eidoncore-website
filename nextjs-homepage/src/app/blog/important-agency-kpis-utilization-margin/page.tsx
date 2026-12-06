@@ -5,12 +5,12 @@ export default function ImportantAgencyKpisPage() {
     <BlogArticleTemplate
       slug="important-agency-kpis-utilization-margin"
       title="Important Agency KPIs: Utilization, Margin & On-Time Delivery"
-      description="Learn the core operational and financial KPIs every digital agency owner should monitor—including billable utilization, project budget burndown, client health, and on-time delivery."
+      description="Learn the core operational and financial KPIs every digital agency owner should monitor, including billable utilization, project budget burndown, client health, and on-time delivery."
       tag="Agency Intelligence"
       readTime="6 min read"
       displayDate="Nov 2026"
       isoDate="2026-11-24"
-      keyTakeaway="Healthy agencies track four core operational metrics together: billable utilization rate, project budget burndown (margin), on-time milestone delivery, and client health score—so scope creep and capacity bottlenecks are caught before profitability drops."
+      keyTakeaway="Healthy agencies track four core operational metrics together: billable utilization rate, project budget burndown (margin), on-time milestone delivery, and client health score, so scope creep and capacity bottlenecks are caught before profitability drops."
       sections={[
         {
           heading: "Why Revenue Alone Hides Agency Health Problems",

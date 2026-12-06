@@ -7,7 +7,7 @@ export default function ConsultingFirmsPage() {
       slug="consulting-firms"
       eyebrow="Consulting Firms"
       title="Consulting Firms Need Clarity, Not Complexity"
-      description="Manage client engagements, track billable hours across consultants, generate executive reports, and automate recurring invoicing—all from one platform your entire firm can use."
+      description="Manage client engagements, track billable hours across consultants, generate executive reports, and automate recurring invoicing, all from one platform your entire firm can use."
       takeaways={[
         "Consulting firms formalize SOWs, deliverables, and change requests to prevent scope creep across engagements.",
         "Each client organization gets a dedicated portal with engagement progress, shared documents, and invoices.",

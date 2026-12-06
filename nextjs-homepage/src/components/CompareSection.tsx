@@ -68,7 +68,7 @@ export default function CompareSection() {
               <span className="font-semibold text-xs sm:text-sm text-[#0B0B0F]">
                 {savingsNote}{" "}
                 <span className="text-xs text-[#6B6F76] font-normal block sm:inline">
-                  (based on replacing 6 separate tools—PM, CRM, invoicing, proposals, portal &amp; helpdesk—for a 5-person team)
+                  (based on replacing 6 separate tools, PM, CRM, invoicing, proposals, portal &amp; helpdesk, for a 5-person team)
                 </span>
               </span>
               <AnimatedButton

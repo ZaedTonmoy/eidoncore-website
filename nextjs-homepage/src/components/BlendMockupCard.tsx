@@ -5,7 +5,7 @@ import React from "react";
 // BlendMockupCard.tsx
 // Wraps a dashboard/mockup UI so its edges fade smoothly into the page
 // background instead of showing a hard card border/edge.
-// Works for light OR dark themes — it just fades to transparent, so
+// Works for light OR dark themes - it just fades to transparent, so
 // whatever background color sits behind it "shows through" naturally.
 
 type BlendMockupCardProps = {

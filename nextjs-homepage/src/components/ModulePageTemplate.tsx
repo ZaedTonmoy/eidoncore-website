@@ -135,7 +135,7 @@ export default function ModulePageTemplate({
         <KeyTakeaways
           items={[
             description,
-            ...features.slice(0, 3).map((f) => `${f.title} — ${f.description}`),
+            ...features.slice(0, 3).map((f) => `${f.title} - ${f.description}`),
           ]}
         />
 

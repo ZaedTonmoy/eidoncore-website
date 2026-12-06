@@ -415,7 +415,7 @@ export default function DocsPage() {
       <JsonLd
         schema={getArticleSchema({
           type: ["TechArticle", "Article"],
-          title: activeArticle ? `${activeArticle.title} — EidonCore Documentation` : "EidonCore Documentation",
+          title: activeArticle ? `${activeArticle.title} - EidonCore Documentation` : "EidonCore Documentation",
           description: "Comprehensive guides and technical documentation for the EidonCore agency operating system.",
           path: `/docs/${activeArticle ? `?article=${activeArticle.slug}` : ""}`,
           datePublished: "2026-01-15",

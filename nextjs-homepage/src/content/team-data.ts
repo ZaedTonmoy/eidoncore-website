@@ -30,7 +30,7 @@ export const TEAM_PROFILES: Record<"zaed" | "sakib", LeaderProfile> = {
     shortName: "Zaed Tonmoy",
     role: "Founder & CEO",
     eyebrow: "Founder & Chief Executive Officer",
-    bio: "Engineer turned founder with 6+ years in tech. Designed, architected, and built EidonCore end-to-end — from database schema to pixel-perfect UI. Also founded Creation Wave LLC.",
+    bio: "Engineer turned founder with 6+ years in tech. Designed, architected, and built EidonCore end-to-end - from database schema to pixel-perfect UI. Also founded Creation Wave LLC.",
     extendedBio:
       "After years of running client delivery and agency operations at Creation Wave LLC across fragmented tools, Zaed architected EidonCore to bring CRM, client portals, project tracking, invoicing, and AI workflows into one cohesive operating system.",
     image: "/images/team-zaed-modern.webp",
@@ -39,7 +39,7 @@ export const TEAM_PROFILES: Record<"zaed" | "sakib", LeaderProfile> = {
       {
         title: "End-to-End Product Architecture",
         description:
-          "Designed EidonCore from the ground up — unifying 21 agency modules on a single shared data model so proposals, projects, and invoices stay in sync.",
+          "Designed EidonCore from the ground up - unifying 21 agency modules on a single shared data model so proposals, projects, and invoices stay in sync.",
       },
       {
         title: "UI / UX & Design Systems",

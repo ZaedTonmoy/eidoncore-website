@@ -10,7 +10,7 @@ export default function McpAiWorkflowsPage() {
       readTime="5 min read"
       displayDate="Nov 2026"
       isoDate="2026-11-24"
-      keyTakeaway="Model Context Protocol (MCP) lets AI assistants like Claude, Cursor, and Windsurf interact securely with live agency data—inspecting project status, breaking down tasks, summarizing tickets, and drafting proposals under strict role-based permissions."
+      keyTakeaway="Model Context Protocol (MCP) lets AI assistants like Claude, Cursor, and Windsurf interact securely with live agency data, inspecting project status, breaking down tasks, summarizing tickets, and drafting proposals under strict role-based permissions."
       sections={[
         {
           heading: "Why Generic AI Chatbots Fall Short for Agency Operations",
@@ -35,7 +35,7 @@ export default function McpAiWorkflowsPage() {
         {
           heading: "Combining Deterministic Automations with AI Agents",
           paragraphs: [
-            "AI works best alongside deterministic trigger-and-action rules. Use EidonCore Automations for predictable workflows—like spinning up a project when a proposal is signed or an invoice is paid—and use the MCP AI Workspace for reasoning, summarization, and planning.",
+            "AI works best alongside deterministic trigger-and-action rules. Use EidonCore Automations for predictable workflows, like spinning up a project when a proposal is signed or an invoice is paid, and use the MCP AI Workspace for reasoning, summarization, and planning.",
           ],
         },
       ]}

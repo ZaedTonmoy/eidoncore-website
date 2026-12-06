@@ -42,7 +42,7 @@ export default function PartnersPage() {
           items={[
             "EidonCore Partners earn up to 30% recurring monthly commissions for the lifetime of every referred agency workspace.",
             <span key="partner-modules">
-              Agencies you refer gain 21 unified modules—
+              Agencies you refer gain 21 unified modules, 
               <Link href="/white-label/" className="text-[#3F72AF] underline hover:opacity-80">
                 white-label portals
               </Link>
@@ -62,7 +62,7 @@ export default function PartnersPage() {
               <Link href="/ai-workspace/" className="text-[#3F72AF] underline hover:opacity-80">
                 111 MCP AI tools
               </Link>
-              —at flat $29 per month Pro and $79 per month Enterprise pricing.
+              , at flat $29 per month Pro and $79 per month Enterprise pricing.
             </span>,
             "Zero minimum referral quotas and dedicated partner onboarding support make it easy for consultants, creators, and dev shops to participate.",
             "Partner referrals start with a 14-day free Pro trial with no credit card required, increasing conversion from trial to paid.",

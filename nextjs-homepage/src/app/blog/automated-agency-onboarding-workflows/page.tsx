@@ -5,7 +5,7 @@ export default function AutomatedOnboardingWorkflowsPage() {
     <BlogArticleTemplate
       slug="automated-agency-onboarding-workflows"
       title="How to Build Automated Agency Onboarding Workflows"
-      description="Step-by-step blueprint for automating client onboarding—from signed proposal and intake form submission to instant project creation, portal access, and kickoff invoicing."
+      description="Step-by-step blueprint for automating client onboarding, from signed proposal and intake form submission to instant project creation, portal access, and kickoff invoicing."
       tag="Agency Operations"
       readTime="5 min read"
       displayDate="Nov 2026"
@@ -26,14 +26,14 @@ export default function AutomatedOnboardingWorkflowsPage() {
           bullets: [
             "1. Interactive Proposal & E-Signature: Client reviews scope options, toggles optional add-ons, and signs digitally.",
             "2. Kickoff Invoice & Payment: Signing the proposal or ordering from your service catalog automatically generates the deposit or retainer invoice via Stripe Connect.",
-            "3. Multi-Page Conditional Intake Form: Client submits brand assets, credentials, and project requirements—saved directly as a pinned project document.",
+            "3. Multi-Page Conditional Intake Form: Client submits brand assets, credentials, and project requirements, saved directly as a pinned project document.",
             "4. Auto-Spinup Project & Portal Invite: Trigger-and-action automations create the project from a template, assign initial tasks, notify the delivery channel, and invite the client to your white-label portal.",
           ],
         },
         {
           heading: "Maintaining Accountability After Kickoff",
           paragraphs: [
-            "With EidonCore's nudge reminders and SLA-backed support tickets, if a client hasn't completed their intake form within 24 hours, the system automatically sends a reminder—keeping delivery timelines on track without awkward follow-up emails.",
+            "With EidonCore's nudge reminders and SLA-backed support tickets, if a client hasn't completed their intake form within 24 hours, the system automatically sends a reminder, keeping delivery timelines on track without awkward follow-up emails.",
           ],
         },
       ]}

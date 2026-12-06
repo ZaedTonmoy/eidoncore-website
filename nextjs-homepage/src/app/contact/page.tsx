@@ -88,7 +88,7 @@ export default function ContactPage() {
                       <CheckCircle2 size={28} />
                     </div>
                     <h2 className="text-2xl font-bold text-[#0F172A] tracking-tight">
-                      Almost there — send it from your email app
+                      Almost there - send it from your email app
                     </h2>
                     <p className="mt-3 text-sm text-[#64748B] max-w-md leading-relaxed">
                       We&apos;ve opened a draft addressed to <strong className="text-[#0F172A]">hello@eidoncore.com</strong> with your details. Press send there and we&apos;ll reply to <strong className="text-[#0F172A]">{formData.email || "your email"}</strong>. Nothing opened? Email us directly at{" "}

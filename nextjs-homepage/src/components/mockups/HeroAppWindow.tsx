@@ -280,7 +280,7 @@ export default function HeroAppWindow() {
       issueDate: "Oct 6, 2026",
       paymentTerms: "Net 30",
       organization: "Kroma Fintech",
-      createdBy: "—",
+      createdBy: ", ",
       notes: "Q4 Mobile Checkout SDK performance optimization & bridge updates.",
       lineItems: [
         {
@@ -290,7 +290,7 @@ export default function HeroAppWindow() {
           type: "One-time",
           qty: 1,
           rate: 6500,
-          tax: "—",
+          tax: ", ",
           total: 6500,
         },
       ],
@@ -305,7 +305,7 @@ export default function HeroAppWindow() {
       issueDate: "Sep 5, 2026",
       paymentTerms: "Net 30",
       organization: "Arcturus Robotics",
-      createdBy: "—",
+      createdBy: ", ",
       notes: "Robotics fleet vision models integration and UI system tokens.",
       lineItems: [
         {
@@ -315,7 +315,7 @@ export default function HeroAppWindow() {
           type: "One-time",
           qty: 1,
           rate: 15200,
-          tax: "—",
+          tax: ", ",
           total: 15200,
         },
       ],
@@ -330,7 +330,7 @@ export default function HeroAppWindow() {
       issueDate: "Sep 24, 2026",
       paymentTerms: "Net 30",
       organization: "Solari Logistics",
-      createdBy: "—",
+      createdBy: ", ",
       notes: "Dispatch dashboard real-time websocket pipeline setup.",
       lineItems: [
         {
@@ -340,7 +340,7 @@ export default function HeroAppWindow() {
           type: "One-time",
           qty: 1,
           rate: 2500,
-          tax: "—",
+          tax: ", ",
           total: 2500,
         },
       ],
@@ -355,7 +355,7 @@ export default function HeroAppWindow() {
       issueDate: "Sep 3, 2026",
       paymentTerms: "Net 30",
       organization: "Nebula Health",
-      createdBy: "—",
+      createdBy: ", ",
       notes: "HIPAA telemedicine portal security review and compliance updates.",
       lineItems: [
         {
@@ -365,7 +365,7 @@ export default function HeroAppWindow() {
           type: "One-time",
           qty: 1,
           rate: 8500,
-          tax: "—",
+          tax: ", ",
           total: 8500,
         },
       ],
@@ -380,7 +380,7 @@ export default function HeroAppWindow() {
       issueDate: "Sep 2, 2026",
       paymentTerms: "Net 30",
       organization: "Kroma Fintech",
-      createdBy: "—",
+      createdBy: ", ",
       notes: "Monthly payment gateway infrastructure maintenance.",
       lineItems: [
         {
@@ -390,7 +390,7 @@ export default function HeroAppWindow() {
           type: "One-time",
           qty: 1,
           rate: 1200,
-          tax: "—",
+          tax: ", ",
           total: 1200,
         },
       ],
@@ -416,7 +416,7 @@ export default function HeroAppWindow() {
           type: "One-time",
           qty: 1,
           rate: 9500,
-          tax: "—",
+          tax: ", ",
           total: 9500,
         },
       ],
@@ -442,7 +442,7 @@ export default function HeroAppWindow() {
           type: "One-time",
           qty: 1,
           rate: 6500,
-          tax: "—",
+          tax: ", ",
           total: 6500,
         },
       ],
@@ -468,7 +468,7 @@ export default function HeroAppWindow() {
           type: "One-time",
           qty: 1,
           rate: 14500,
-          tax: "—",
+          tax: ", ",
           total: 14500,
         },
       ],
@@ -494,7 +494,7 @@ export default function HeroAppWindow() {
           type: "One-time",
           qty: 1,
           rate: 6500,
-          tax: "—",
+          tax: ", ",
           total: 6500,
         },
       ],
@@ -520,7 +520,7 @@ export default function HeroAppWindow() {
           type: "One-time",
           qty: 1,
           rate: 4800,
-          tax: "—",
+          tax: ", ",
           total: 4800,
         },
       ],
@@ -546,7 +546,7 @@ export default function HeroAppWindow() {
           type: "One-time",
           qty: 1,
           rate: 8500,
-          tax: "—",
+          tax: ", ",
           total: 8500,
         },
       ],
@@ -2478,7 +2478,7 @@ export default function HeroAppWindow() {
                               </td>
                               <td className="py-2.5 px-2.5 text-[#64748B] font-mono text-right">$0</td>
                               <td className="py-2.5 px-2.5 text-[#64748B] font-mono text-right">$0</td>
-                              <td className="py-2.5 px-2.5 text-[#94A3B8] text-center font-mono">—</td>
+                              <td className="py-2.5 px-2.5 text-[#94A3B8] text-center font-mono">, </td>
                               <td className="py-2.5 px-2.5 text-[#64748B] font-mono text-right">0</td>
                               <td className="py-2.5 px-2.5">
                                 <div className="flex items-center gap-2">
@@ -2497,7 +2497,7 @@ export default function HeroAppWindow() {
                               </td>
                               <td className="py-2.5 px-2.5 text-[#64748B] font-mono text-right">$0</td>
                               <td className="py-2.5 px-2.5 text-[#64748B] font-mono text-right">$0</td>
-                              <td className="py-2.5 px-2.5 text-[#94A3B8] text-center font-mono">—</td>
+                              <td className="py-2.5 px-2.5 text-[#94A3B8] text-center font-mono">, </td>
                               <td className="py-2.5 px-2.5 text-[#64748B] font-mono text-right">0</td>
                               <td className="py-2.5 px-2.5">
                                 <div className="flex items-center gap-2">
@@ -2516,7 +2516,7 @@ export default function HeroAppWindow() {
                               </td>
                               <td className="py-2.5 px-2.5 text-[#64748B] font-mono text-right">$0</td>
                               <td className="py-2.5 px-2.5 text-[#64748B] font-mono text-right">$0</td>
-                              <td className="py-2.5 px-2.5 text-[#94A3B8] text-center font-mono">—</td>
+                              <td className="py-2.5 px-2.5 text-[#94A3B8] text-center font-mono">, </td>
                               <td className="py-2.5 px-2.5 text-[#64748B] font-mono text-right">0</td>
                               <td className="py-2.5 px-2.5">
                                 <div className="flex items-center gap-2">
@@ -3080,7 +3080,7 @@ export default function HeroAppWindow() {
                           <div>
                             <div className="text-xs font-bold text-[#0F172A]">Business instruments</div>
                             <span className="text-[10px] text-[#64748B]">
-                              Calibrated 0–100 ratios from real counts — never targets or forecasts
+                              Calibrated 0–100 ratios from real counts - never targets or forecasts
                             </span>
                           </div>
                         </div>
@@ -3942,7 +3942,7 @@ export default function HeroAppWindow() {
                                   style={{ height: v > 0 ? "45px" : "3px" }}
                                 />
                               </div>
-                              <span className="text-[8px] font-mono text-[#94A3B8] mt-1">—</span>
+                              <span className="text-[8px] font-mono text-[#94A3B8] mt-1">, </span>
                             </div>
                           ))}
                         </div>
@@ -4833,7 +4833,7 @@ export default function HeroAppWindow() {
                           <span className="font-bold font-mono text-[#0F172A] text-xs">38,000.00</span>
                         </td>
                         <td className="py-3 px-3 text-center text-[11px] text-[#94A3B8] font-mono">
-                          —
+                          , 
                         </td>
                         <td className="py-3 px-3">
                           <div className="flex items-center gap-1.5">
@@ -4871,7 +4871,7 @@ export default function HeroAppWindow() {
                           <span className="font-bold font-mono text-[#0F172A] text-xs">24,500.00</span>
                         </td>
                         <td className="py-3 px-3 text-center text-[11px] text-[#94A3B8] font-mono">
-                          —
+                          , 
                         </td>
                         <td className="py-3 px-3">
                           <div className="flex items-center gap-1.5">
@@ -4909,7 +4909,7 @@ export default function HeroAppWindow() {
                           <span className="font-bold font-mono text-[#0F172A] text-xs">29,000.00</span>
                         </td>
                         <td className="py-3 px-3 text-center text-[11px] text-[#94A3B8] font-mono">
-                          —
+                          , 
                         </td>
                         <td className="py-3 px-3">
                           <div className="flex items-center gap-1.5">
@@ -4947,7 +4947,7 @@ export default function HeroAppWindow() {
                           <span className="font-bold font-mono text-[#0F172A] text-xs">32,000.00</span>
                         </td>
                         <td className="py-3 px-3 text-center text-[11px] text-[#94A3B8] font-mono">
-                          —
+                          , 
                         </td>
                         <td className="py-3 px-3">
                           <div className="flex items-center gap-1.5">
@@ -4985,7 +4985,7 @@ export default function HeroAppWindow() {
                           <span className="font-bold font-mono text-[#0F172A] text-xs">45,000.00</span>
                         </td>
                         <td className="py-3 px-3 text-center text-[11px] text-[#94A3B8] font-mono">
-                          —
+                          , 
                         </td>
                         <td className="py-3 px-3">
                           <div className="flex items-center gap-1.5">
@@ -5333,7 +5333,7 @@ export default function HeroAppWindow() {
                     init: "SA",
                     color: "bg-sky-600 text-white",
                     client: "Apex Architecture",
-                    title: "Apex Architecture — Custom Website & Portfolio",
+                    title: "Apex Architecture - Custom Website & Portfolio",
                     status: "Not Started",
                     health: "On Track",
                     tasksLabel: "No tasks yet",
@@ -7722,7 +7722,7 @@ export default function HeroAppWindow() {
               },
               {
                 id: "srv-3",
-                title: "Protect Package — Monthly",
+                title: "Protect Package - Monthly",
                 description: "Enterprise-grade security, real-time WAF threat defense, e-commerce checkout audits, full AI...",
                 type: "Recurring",
                 price: "$299",
@@ -7734,7 +7734,7 @@ export default function HeroAppWindow() {
               },
               {
                 id: "srv-4",
-                title: "Essential Package — Monthly",
+                title: "Essential Package - Monthly",
                 description: "High-performance website care featuring daily cloud backups, Core Web Vitals speed optimizatio...",
                 type: "Recurring",
                 price: "$199",
@@ -7746,7 +7746,7 @@ export default function HeroAppWindow() {
               },
               {
                 id: "srv-5",
-                title: "Maintain Package — Monthly",
+                title: "Maintain Package - Monthly",
                 description: "Essential 24/7 uptime monitoring, proactive security scans, weekly cloud backups, automated safe...",
                 type: "Recurring",
                 price: "$99",
@@ -8032,7 +8032,7 @@ export default function HeroAppWindow() {
               {
                 id: "prod-4",
                 title: "SureDash Lifetime",
-                description: "SureDash client portal — lifetime deal",
+                description: "SureDash client portal - lifetime deal",
                 type: "One-Time",
                 price: "$49",
                 period: "",
@@ -8050,7 +8050,7 @@ export default function HeroAppWindow() {
               {
                 id: "prod-5",
                 title: "Sure Trigger",
-                description: "WordPress automation — 1000+ app integrations",
+                description: "WordPress automation - 1000+ app integrations",
                 type: "Recurring",
                 price: "$20",
                 period: "/yr",
@@ -8068,7 +8068,7 @@ export default function HeroAppWindow() {
               {
                 id: "prod-6",
                 title: "Elementor Advanced Plan",
-                description: "Elementor Pro — 3 site license",
+                description: "Elementor Pro - 3 site license",
                 type: "Recurring",
                 price: "$75",
                 period: "/yr",
@@ -8091,7 +8091,7 @@ export default function HeroAppWindow() {
               {
                 id: "prod-7",
                 title: "Essential Addons for Elementor (Lifetime)",
-                description: "Essential Addons — lifetime deal",
+                description: "Essential Addons - lifetime deal",
                 type: "One-Time",
                 price: "$49",
                 period: "",
@@ -8112,7 +8112,7 @@ export default function HeroAppWindow() {
               {
                 id: "prod-8",
                 title: "Sure Member Lifetime",
-                description: "SureMember — lifetime deal",
+                description: "SureMember - lifetime deal",
                 type: "One-Time",
                 price: "$25",
                 period: "",
@@ -9394,7 +9394,7 @@ export default function HeroAppWindow() {
                     senderAvatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120&auto=format&fit=crop&q=80",
                     timestamp: "05:38 AM (edited)",
                     isPinned: true,
-                    text: "Elena, October is shaping up to be our strongest month this year — over $148k total invoiced and $109k collected!",
+                    text: "Elena, October is shaping up to be our strongest month this year - over $148k total invoiced and $109k collected!",
                     reactions: [
                       { emoji: "🔥", count: 1 },
                       { emoji: "🎉", count: 1 },
@@ -10234,7 +10234,7 @@ export default function HeroAppWindow() {
                                   <span className="text-[#334155]">{inv.createdBy}</span>
                                 </div>
                               ) : (
-                                <span className="text-[#94A3B8]">—</span>
+                                <span className="text-[#94A3B8]">, </span>
                               )}
                             </td>
                           </tr>

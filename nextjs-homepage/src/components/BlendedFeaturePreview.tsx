@@ -1097,7 +1097,7 @@ export default function BlendedFeaturePreview({
                       className="px-3.5 py-1.5 rounded-lg bg-[#3F72AF] text-white text-xs font-bold hover:bg-[#325a8d] transition-colors shadow-2xs flex items-center gap-1.5 cursor-pointer"
                     >
                       <Receipt size={13} />
-                      <span>Generate Draft — $6,422.00</span>
+                      <span>Generate Draft - $6,422.00</span>
                     </button>
                   </div>
                 </div>
@@ -2811,21 +2811,21 @@ export default function BlendedFeaturePreview({
         { name: "Projects", desc: "View project dashboards, track budgets and milestones", read: 6, write: 7 },
         { name: "Invoices", desc: "View invoice history, create new invoices, check financial stats", read: 4, write: 6 },
         { name: "Proposals", desc: "Manage proposals from drafts through sending and acceptance", read: 2, write: 3 },
-        { name: "Clients", desc: "CRM operations — view client organizations, add notes, schedule", read: 3, write: 7 },
-        { name: "Tickets", desc: "Manage support tickets — view, create, reply, and update", read: 4, write: 6 },
-        { name: "Reports", desc: "Agency-wide dashboards — project health, task velocity, analytics", read: 8, write: 0 },
-        { name: "Messaging", desc: "Access team and client chat — channels, messages, and threads", read: 3, write: 2 },
+        { name: "Clients", desc: "CRM operations - view client organizations, add notes, schedule", read: 3, write: 7 },
+        { name: "Tickets", desc: "Manage support tickets - view, create, reply, and update", read: 4, write: 6 },
+        { name: "Reports", desc: "Agency-wide dashboards - project health, task velocity, analytics", read: 8, write: 0 },
+        { name: "Messaging", desc: "Access team and client chat - channels, messages, and threads", read: 3, write: 2 },
         { name: "Services", desc: "Browse the service catalog and manage client offerings", read: 3, write: 2 },
         { name: "Files", desc: "Browse file metadata, attachments, and cloud storage", read: 2, write: 1 },
-        { name: "Search", desc: "Universal search — find tasks, projects, contacts, and docs", read: 1, write: 0 },
-        { name: "Dashboard", desc: "Executive briefings — KPIs, project health, and activity", read: 3, write: 0 },
-        { name: "Team", desc: "Team management — member profiles, workloads, and roles", read: 4, write: 0 },
-        { name: "Automations", desc: "Workflow automation — view workflows, triggers, and runs", read: 3, write: 2 },
+        { name: "Search", desc: "Universal search - find tasks, projects, contacts, and docs", read: 1, write: 0 },
+        { name: "Dashboard", desc: "Executive briefings - KPIs, project health, and activity", read: 3, write: 0 },
+        { name: "Team", desc: "Team management - member profiles, workloads, and roles", read: 4, write: 0 },
+        { name: "Automations", desc: "Workflow automation - view workflows, triggers, and runs", read: 3, write: 2 },
         { name: "Client Reports", desc: "Generate and send professional client status summaries", read: 1, write: 2 },
         { name: "Notifications", desc: "View and manage your in-app and delivery notifications", read: 2, write: 1 },
         { name: "Templates", desc: "Browse project templates, document scopes, and presets", read: 2, write: 1 },
         { name: "Recurring Invoices", desc: "View and create recurring retainer billing schedules", read: 1, write: 1 },
-        { name: "Settings", desc: "View workspace configuration — profile, security, branding", read: 1, write: 0 },
+        { name: "Settings", desc: "View workspace configuration - profile, security, branding", read: 1, write: 0 },
         { name: "Email", desc: "Client email threads linked to workspaces and tickets", read: 3, write: 1 },
       ];
 
@@ -2977,10 +2977,10 @@ export default function BlendedFeaturePreview({
                         { id: "projects", name: "Projects", desc: "View dashboards, track budgets, milestones, and updates" },
                         { id: "invoices", name: "Invoices", desc: "View invoice history, create invoices, check stats" },
                         { id: "proposals", name: "Proposals", desc: "Manage drafts, proposals, scope, timeline, and terms" },
-                        { id: "clients", name: "Clients", desc: "CRM operations — client orgs, notes, and communications" },
-                        { id: "tickets", name: "Tickets", desc: "Support tickets — view, reply, and update status" },
+                        { id: "clients", name: "Clients", desc: "CRM operations - client orgs, notes, and communications" },
+                        { id: "tickets", name: "Tickets", desc: "Support tickets - view, reply, and update status" },
                         { id: "reports", name: "Reports", desc: "Agency analytics, financial summaries, and velocity" },
-                        { id: "messaging", name: "Messaging", desc: "Access team and client chat — channels and messages" },
+                        { id: "messaging", name: "Messaging", desc: "Access team and client chat - channels and messages" },
                       ].map((mod) => {
                         const isEnabled = mcpExposedModules[mod.id] ?? true;
                         return (
@@ -3025,7 +3025,7 @@ export default function BlendedFeaturePreview({
                   <div className="p-3 bg-white rounded-xl border border-slate-200/80 shadow-2xs">
                     <span className="font-bold text-slate-900 text-xs block">Connection Details</span>
                     <p className="text-[11px] text-slate-500 mt-0.5">
-                      Use this URL in your MCP client configuration. Authentication is handled via OAuth — your AI tool will prompt you to sign in.
+                      Use this URL in your MCP client configuration. Authentication is handled via OAuth - your AI tool will prompt you to sign in.
                     </p>
 
                     <div className="mt-2.5">
@@ -3858,7 +3858,7 @@ export default function BlendedFeaturePreview({
                     Accept &amp; Sign Proposal
                   </div>
                   <p className="text-[10.5px] font-mono text-[#64748B] mt-0.5">
-                    #PROP-002 — WEB DESIGN &amp; DEVELOPMENT PROPOSAL (Copy)
+                    #PROP-002 - WEB DESIGN &amp; DEVELOPMENT PROPOSAL (Copy)
                   </p>
                 </div>
                 <button
@@ -4039,7 +4039,7 @@ export default function BlendedFeaturePreview({
                     Accept &amp; Sign Proposal
                   </div>
                   <p className="text-[10.5px] font-mono text-[#64748B] mt-0.5">
-                    #PROP-002 — WEB DESIGN &amp; DEVELOPMENT PROPOSAL (Copy)
+                    #PROP-002 - WEB DESIGN &amp; DEVELOPMENT PROPOSAL (Copy)
                   </p>
                 </div>
                 <button
@@ -7853,7 +7853,7 @@ export default function BlendedFeaturePreview({
                   <span className={`w-2.5 h-2.5 rounded-full ${isTimerRunning ? 'bg-[#2563EB] ring-4 ring-blue-100 animate-pulse' : 'bg-slate-400 ring-4 ring-slate-100'}`} />
                   <span className="text-xs font-bold text-slate-800">This task</span>
                 </div>
-                <span className="text-slate-400 hover:text-slate-700 text-sm font-bold cursor-default">—</span>
+                <span className="text-slate-400 hover:text-slate-700 text-sm font-bold cursor-default">, </span>
               </div>
 
               {/* Big Stopwatch Digits: 00:00:10 (Live updating seconds) */}

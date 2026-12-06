@@ -30,7 +30,7 @@ export default function CTA() {
               The agency playbook, monthly.
             </h3>
             <p className="mt-1.5 sm:mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
-              New workflows, fresh integrations, and what we shipped — one email, no fluff.
+              New workflows, fresh integrations, and what we shipped - one email, no fluff.
             </p>
           </div>
 
@@ -83,7 +83,7 @@ export default function CTA() {
 
             {/* Subheading */}
             <p className="mt-3.5 sm:mt-5 text-[#94A3B8] text-sm sm:text-lg leading-relaxed max-w-xl">
-              Run your entire client workflow from a single unified platform. Start your 14-day free PRO trial — no credit card required.
+              Run your entire client workflow from a single unified platform. Start your 14-day free PRO trial - no credit card required.
             </p>
 
             {/* Action Buttons (100% width on phone for tap ergonomics, auto on desktop) */}

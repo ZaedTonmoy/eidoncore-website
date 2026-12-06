@@ -10,7 +10,7 @@ export default function WhiteLabelClientPortalPage() {
       readTime="5 min read"
       displayDate="Nov 2026"
       isoDate="2026-11-24"
-      keyTakeaway="A white-label client portal gives clients one branded destination on your own domain (e.g. portal.youragency.com) to check project progress, approve deliverables, download files, submit tickets, and pay invoices—replacing scattered email threads and third-party vendor branding."
+      keyTakeaway="A white-label client portal gives clients one branded destination on your own domain (e.g. portal.youragency.com) to check project progress, approve deliverables, download files, submit tickets, and pay invoices, replacing scattered email threads and third-party vendor branding."
       sections={[
         {
           heading: "The Hidden Cost of Scattered Client Communication",
@@ -22,7 +22,7 @@ export default function WhiteLabelClientPortalPage() {
         {
           heading: "What Belongs Inside an Agency Client Portal",
           paragraphs: [
-            "An effective client portal surfaces only what clients need to see—while keeping internal team discussions, drafts, and operational notes private.",
+            "An effective client portal surfaces only what clients need to see, while keeping internal team discussions, drafts, and operational notes private.",
           ],
           bullets: [
             "Custom Domain & Branding: Point a CNAME like portal.youragency.com with automatic SSL, your agency logo, color palette, and custom SMTP emails.",
@@ -35,7 +35,7 @@ export default function WhiteLabelClientPortalPage() {
         {
           heading: "Connecting the Portal Directly to Internal Operations",
           paragraphs: [
-            "The biggest mistake agencies make is bolting on a standalone portal that isn't connected to their internal task board or billing engine. In EidonCore, the client portal reads directly from the same project, ticket, file, and invoice records your team works in—so updates appear in real time without duplicate data entry.",
+            "The biggest mistake agencies make is bolting on a standalone portal that isn't connected to their internal task board or billing engine. In EidonCore, the client portal reads directly from the same project, ticket, file, and invoice records your team works in, so updates appear in real time without duplicate data entry.",
           ],
         },
       ]}
