@@ -26,9 +26,6 @@ export default function Home() {
         {/* 2. HERO WITH INTERACTIVE DASHBOARD & CURSOR SIMULATION */}
         <Hero />
 
-        {/* 2.5 CANONICAL DEFINITION BLOCK */}
-        <WhatIsEidoncore />
-
         {/* 3. TRUSTED BY 500+ AGENCIES WORLDWIDE & SECURITY BENTO */}
         <TrustBento />
 
@@ -52,6 +49,9 @@ export default function Home() {
 
         {/* 10. TESTIMONIALS CAROUSEL (5 SLIDES + AVATAR NAVIGATION) */}
         <Testimonials />
+
+        {/* 10.5 CANONICAL DEFINITION BLOCK */}
+        <WhatIsEidoncore />
 
         {/* 11. FREQUENTLY ASKED QUESTIONS */}
         <FAQSection />
