@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[9755],{95306:(e,r,s)=>{Promise.resolve().then(s.bind(s,89970))},89970:(e,r,s)=>{"use strict";s.r(r),s.d(r,{default:()=>n});var u=s(95155);s(12115);var a=s(34729);function n(){return(0,u.jsx)(a.A,{slug:"teamwork"})}}},e=>{var r=r=>e(e.s=r);e.O(0,[2375,6566,5565,9936,7932,4729,8441,1517,7358],()=>r(95306)),_N_E=e.O()}]);
