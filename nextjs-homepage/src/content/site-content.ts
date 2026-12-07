@@ -249,6 +249,7 @@ export const siteContent = {
         title: "Resources",
         links: [
           { label: "Documentation", href: "/docs/" },
+          { label: "Developers", href: "/developers/" },
           { label: "Changelog", href: "/changelog/" },
           { label: "Demo", href: "/demo/" },
           { label: "FAQ", href: "/faq/" },

@@ -289,6 +289,7 @@ export function getBlogPostingSchema(article: {
   title: string;
   summary: string;
   date: string;
+  dateModified?: string;
   href: string;
   author?: string;
 }) {
@@ -303,7 +304,7 @@ export function getBlogPostingSchema(article: {
     description: article.summary,
     url: articleUrl,
     datePublished: article.date,
-    dateModified: article.date,
+    dateModified: article.dateModified || article.date,
     publisher: {
       "@id": `${BASE_URL}/#organization`,
     },

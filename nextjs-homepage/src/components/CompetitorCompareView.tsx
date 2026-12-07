@@ -411,7 +411,7 @@ export default function CompetitorCompareView({ slug }: { slug: string }) {
           description: comp.tagline,
           path: `/compare/${slug}/`,
           datePublished: "2026-07-01",
-          dateModified: "2026-12-02",
+          dateModified: "2026-12-07",
         })}
       />
       <Navbar />

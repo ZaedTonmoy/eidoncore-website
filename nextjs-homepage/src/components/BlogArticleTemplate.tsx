@@ -48,6 +48,7 @@ export default function BlogArticleTemplate({
     title,
     summary: description,
     date: isoDate,
+    dateModified: "2026-12-07",
     href: `/blog/${slug}/`,
   });
 
