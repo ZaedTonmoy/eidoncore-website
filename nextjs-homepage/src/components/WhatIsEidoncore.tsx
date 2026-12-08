@@ -3,7 +3,7 @@ import Link from "next/link";
 import SectionBadge from "@/components/SectionBadge";
 
 export const WHAT_IS_EIDONCORE_TEXT =
-  "Eidoncore is an AI agency management platform built for digital agencies, design studios, software development shops, consulting firms, and freelancers. It replaces separate subscriptions for client portals, project and task management, CRM, proposals with e-signatures, invoicing, support ticketing, and team messaging in one unified workspace, alongside a native AI Workspace with 111+ Model Context Protocol (MCP) tools for Claude, Cursor, and custom AI agents. Eidoncore offers flat workspace pricing with zero per-seat fees across three plans: Free ($0/month forever), Pro ($29/month, or $23/month billed annually), and Enterprise ($79/month, or $63/month billed annually), with a 14-day free trial on paid plans. Built by Eidoncore.";
+  "Eidoncore is an AI agency management platform built for digital agencies, design studios, software development shops, consulting firms, and freelancers. It replaces separate subscriptions for client portals, project and task management, CRM, proposals with e-signatures, invoicing, support ticketing, and team messaging across 21 unified modules, alongside a native AI Workspace with 111+ Model Context Protocol (MCP) tools secured with OAuth 2.1 for Claude, Cursor, and custom AI agents. Eidoncore offers flat workspace pricing with zero per-seat fees across three plans: Free ($0/month forever for 2 team members, 3 client organizations, 5 active projects, and 500 MB storage), Pro ($29/month, or $276/year billed annually for 15 team members, 50 client organizations, 100 active projects, and 10 GB storage), and Enterprise ($79/month, or $756/year billed annually for unlimited team members, unlimited projects, and 100 GB storage), with a 14-day free Pro trial, AES-256 encryption at rest, TLS 1.3 in transit, and 0% platform markup on Stripe Connect payments. Built by Eidoncore.";
 
 export default function WhatIsEidoncore() {
   return (
@@ -48,6 +48,27 @@ export default function WhatIsEidoncore() {
             </h2>
             <p className="text-sm sm:text-base text-[#4A4E57] leading-relaxed">
               {WHAT_IS_EIDONCORE_TEXT}
+            </p>
+            <p className="mt-3 text-xs text-[#64748B]">
+              Supports the open{" "}
+              <a
+                href="https://modelcontextprotocol.io/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#3F72AF] underline hover:text-[#2F5F96]"
+              >
+                Model Context Protocol (MCP)
+              </a>{" "}
+              standard and direct{" "}
+              <a
+                href="https://stripe.com/connect"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#3F72AF] underline hover:text-[#2F5F96]"
+              >
+                Stripe Connect
+              </a>{" "}
+              payouts.
             </p>
           </div>
         </div>

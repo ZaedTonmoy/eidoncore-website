@@ -9,7 +9,7 @@ export const siteContent = {
     eyebrowHref: "#features",
     headline: "Run your AI-powered agency from one platform",
     subheadline:
-      "EidonCore gives digital agencies, design studios, and consulting firms one workspace for client portals, projects, CRM, and invoicing, replacing 6 separate subscriptions.",
+      "EidonCore is an AI agency management platform that gives digital agencies, design studios, and consulting firms one workspace for client portals, projects, CRM, and invoicing, replacing 6 separate subscriptions.",
     ctaPrimary: {
       label: "Start Free Trial →",
       href: "https://register.eidoncore.com/",
