@@ -5,7 +5,15 @@ import Link from "next/link";
 import AnimatedHeading from "./AnimatedHeading";
 import AnimatedText from "./AnimatedText";
 import SectionBadge from "./SectionBadge";
+import dynamic from "next/dynamic";
 import { LayoutGrid, Palette, ShieldCheck, Cpu, Check, ArrowRight } from "lucide-react";
+
+const McpWorkspaceDemo = dynamic(() => import("./mockups/McpWorkspaceDemo"), {
+  ssr: false,
+  loading: () => (
+    <div className="mt-5 h-[375px] rounded-xl border border-[#E2E8F0] bg-[#0B0D12]" />
+  ),
+});
 
 interface DiffCard {
   num: string;
@@ -36,7 +44,7 @@ const CARDS: DiffCard[] = [
   {
     num: "04 / 04",
     title: "AI-Native Workspace",
-    desc: "Connect Claude, Cursor, or any MCP-compatible AI assistant to manage your workspace. Role-based access, OAuth 2.1 security, and 111+ tools across 21 modules.",
+    desc: "Connect Antigravity, Claude, or Cursor to summarize live project status or check open tasks automatically. When it's time to create tasks, change statuses, or message clients, the assistant always asks for your confirmation first.",
     icon: <Cpu size={20} className="text-blue-600" />,
   },
 ];
@@ -121,6 +129,8 @@ export default function WhyEidoncore() {
                 <p className="mt-2.5 sm:mt-3 text-xs sm:text-[15px] text-[#64748B] leading-relaxed">
                   {card.desc}
                 </p>
+
+                {card.num === "04 / 04" && <McpWorkspaceDemo />}
               </div>
             ))}
             {/* Desktop spacer to ensure all 4 cards have ample scroll track to stack and remain visible */}
