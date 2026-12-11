@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[9998],{87120:(e,s,r)=>{Promise.resolve().then(r.bind(r,6735))},6735:(e,s,r)=>{"use strict";r.r(s),r.d(s,{default:()=>t});var u=r(95155);r(12115);var n=r(34729);function t(){return(0,u.jsx)(n.A,{slug:"plutio"})}}},e=>{var s=s=>e(e.s=s);e.O(0,[2375,5140,5565,9936,7932,4729,8441,1517,7358],()=>s(87120)),_N_E=e.O()}]);

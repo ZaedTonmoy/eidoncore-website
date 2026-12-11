@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useInView } from "framer-motion";
 import {
   ArrowRight,
   Check,
@@ -62,6 +62,8 @@ export default function McpWorkspaceDemo() {
   const [switchingTo, setSwitchingTo] = useState<"antigravity" | "browser" | null>(null);
   const [cursorXY, setCursorXY] = useState<{ x: number; y: number }>({ x: 320, y: 190 });
 
+  const rootRef = useRef<HTMLDivElement | null>(null);
+  const isInView = useInView(rootRef, { once: true, amount: 0.35 });
   const viewportRef = useRef<HTMLDivElement | null>(null);
   const chatScrollRef = useRef<HTMLDivElement | null>(null);
   const sendBtnRef = useRef<HTMLDivElement | null>(null);
@@ -83,9 +85,9 @@ export default function McpWorkspaceDemo() {
     }
   }, [isStudio]);
 
-  // Slower, comfortable reading pace
+  // Slower, comfortable reading pace — only starts once scrolled into viewport
   useEffect(() => {
-    if (isPaused) return;
+    if (!isInView || isPaused) return;
 
     const durations: Record<Phase, number> = {
       "studio-before": 3800,
@@ -118,7 +120,7 @@ export default function McpWorkspaceDemo() {
     }, durations[phase]);
 
     return () => clearTimeout(timer);
-  }, [phase, isPaused]);
+  }, [phase, isPaused, isInView]);
 
   // Typing / pasting animation for READ_PROMPT and WRITE_PROMPT
   useEffect(() => {
@@ -256,6 +258,7 @@ export default function McpWorkspaceDemo() {
 
   return (
     <div
+      ref={rootRef}
       className="mt-5 rounded-xl border border-[#E2E8F0] bg-[#08090C] overflow-hidden shadow-[0_12px_36px_rgba(15,23,42,0.08)] select-none"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
