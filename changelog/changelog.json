@@ -1,5 +1,869 @@
 [
     {
+        "version": "9.17.0",
+        "date": "2026-12-11",
+        "title": "Richer Portal Announcements, Bug Reports From Your AI Assistant & Phone Permissions That Match the Web",
+        "summary": "Portal announcements take formatting and links and open the client home, your AI assistant can post them and report bugs, the phone app follows the same role rules as the web, and Write with AI drafts a whole offering, cover included.",
+        "changes": [
+            {
+                "type": "feature",
+                "text": "Portal announcements use the rich text editor: bold, lists and links (which open in a new tab), up to 20,000 characters; older plain-text announcements keep their line breaks"
+            },
+            {
+                "type": "improvement",
+                "text": "Announcements now open the client home, full width above everything else, instead of sitting at the bottom of the side column"
+            },
+            {
+                "type": "feature",
+                "text": "AI Connector: your AI assistant can post, change or delete portal announcements (Clients module, with your approval), and report a bug or read your bug reports as the Report a bug button does"
+            },
+            {
+                "type": "fix",
+                "text": "Phone app: people without access to invoice amounts no longer see them in invoice lists and stats, proposals or purchases; Project Managers and Team Members see the total of the invoices they created"
+            },
+            {
+                "type": "fix",
+                "text": "Phone app: the Revenue and Time reports, editing or deleting an organization, the timer project picker, turning a ticket into a task and the automation switch follow the same permissions as the web"
+            },
+            {
+                "type": "fix",
+                "text": "Phone app: client contacts can no longer open team-only conversations, and a client never sees a staff member's email address on a ticket"
+            },
+            {
+                "type": "improvement",
+                "text": "Offerings: Write with AI drafts the whole offering in one go for your review: category, a full What you get, How it works, FAQ, Not included, policy, delivery instructions or an intake form, and add-on ideas (created as private drafts without a price)"
+            },
+            {
+                "type": "feature",
+                "text": "Offerings: Write with AI suggests a cover image in your brand colour, added only when you apply it"
+            },
+            {
+                "type": "fix",
+                "text": "Offerings: Write with AI no longer falls back to the offline draft so often, and no longer copies your notes into the Summary and Description"
+            },
+            {
+                "type": "fix",
+                "text": "Offerings: in Quick create, typing in Describe the offering no longer moves the cursor to Name"
+            }
+        ]
+    },
+    {
+        "version": "9.16.1",
+        "date": "2026-11-30",
+        "title": "Phone Notifications Follow the Phone",
+        "summary": "After an iPhone is reinstalled or a phone is handed to someone else, its notifications move to the account now signed in, once the updated app confirms the phone.",
+        "changes": [
+            {
+                "type": "fix",
+                "text": "Phone app: a phone's notifications can only be moved or switched off by its own account, and after a reinstall they follow the account now signed in once the updated app confirms the phone"
+            }
+        ]
+    },
+    {
+        "version": "9.16.0",
+        "date": "2026-11-30",
+        "title": "Fair Limits for New Workspaces, Clients' AI Share & A Grace Period After Downgrades",
+        "summary": "New workspaces send a limited number of emails in their first two weeks, clients have their own share of the AI, push and Slack volumes have sensible caps, and a downgrade gives you 14 days before features above your new plan switch off.",
+        "changes": [
+            {
+                "type": "improvement",
+                "text": "After a downgrade, custom email server, white label and full branding keep working for 14 days with a notice, then switch off; nothing is deleted, and upgrading again brings them back at once"
+            },
+            {
+                "type": "improvement",
+                "text": "Clients using AI in the portal have their own share (20% of your plan's monthly AI runs), shown on Settings › Plan, so they can never use up your team's AI"
+            },
+            {
+                "type": "improvement",
+                "text": "New workspaces send up to 50 emails a day to people outside the workspace during their first 14 days (sign-in and invitation emails never count; your own email server is exempt), and the send drawer shows what is left"
+            },
+            {
+                "type": "improvement",
+                "text": "Push notifications and Slack messages are capped at 1,000 and 200 an hour per workspace to stop runaway automations; the in-app bell is never capped"
+            },
+            {
+                "type": "improvement",
+                "text": "Invoices: the send drawer flags a {{name}} that is not a merge field while you type it"
+            },
+            {
+                "type": "fix",
+                "text": "Project documents count toward your plan's storage, and a client report is sent only once even when Send is pressed twice"
+            }
+        ]
+    },
+    {
+        "version": "9.15.0",
+        "date": "2026-11-30",
+        "title": "One AI Allowance, AI Usage by Feature & Refunds That Say How",
+        "summary": "Every AI feature, email AI included, now draws on one monthly AI allowance, Settings › Plan shows where your AI went this month, and recording a refund says how the money went back.",
+        "changes": [
+            {
+                "type": "improvement",
+                "text": "AI: every AI feature, the email AI included (email analysis, reply drafts, invoice-reply triage), now counts toward your plan's monthly AI token allowance; past it, email triage and reply drafts fall back to their rules and templates"
+            },
+            {
+                "type": "improvement",
+                "text": "Settings › Plan shows this month's AI tokens by feature, largest first, for owners and anyone who can view the plan"
+            },
+            {
+                "type": "fix",
+                "text": "Refunds: recording a refund asks how the money went back (through Stripe, bank transfer, cash or other), and only a refund through Stripe is matched with one made in your Stripe Dashboard"
+            }
+        ]
+    },
+    {
+        "version": "9.14.0",
+        "date": "2026-11-30",
+        "title": "Client Screens in Formal German & Sturdier Sign-Outs",
+        "summary": "The screens your clients see now speak formal or neutral German, and signing people out keeps working even when a step fails or the live-updates service is slow.",
+        "changes": [
+            {
+                "type": "improvement",
+                "text": "German: the client portal, pay and shared pages, a client's billing and the parts of the app clients share with your team now use the formal Sie or neutral wording; your team's own screens keep their voice"
+            },
+            {
+                "type": "fix",
+                "text": "Signing someone out or removing them still ends their open live connections when an earlier step fails, and adding people to a project's chats stays quick when the live-updates service is slow"
+            },
+            {
+                "type": "fix",
+                "text": "Paused seats and account deletions end live connections within their job's time, even for many people at once"
+            }
+        ]
+    },
+    {
+        "version": "9.13.0",
+        "date": "2026-11-29",
+        "title": "Faster Sign-Outs, Friendlier German Emails & Exact AI Summaries",
+        "summary": "Removing client users now ends their live connections within seconds even when the live-updates service is slow, more German notifications suit clients, a single overdue task reads in the singular in every language, and AI Connector repeats your approval summaries word for word.",
+        "changes": [
+            {
+                "type": "fix",
+                "text": "Removing client portal users or changing a project's client ends their live connections within seconds, even when the live-updates service is slow to answer"
+            },
+            {
+                "type": "improvement",
+                "text": "German notification titles a client can receive, the notification bell and the unsubscribe pages use neutral wording, and clients always see the bell's plain wording whatever your workspace's notification voice"
+            },
+            {
+                "type": "fix",
+                "text": "Overdue task emails say \"1 overdue task\" in the singular in every language, and project status changes are translated in non-English emails, push notifications and digests"
+            },
+            {
+                "type": "improvement",
+                "text": "AI Connector: the summary your AI tool repeats before you approve an action matches the words you approve exactly, and long answers never cut an emoji in half"
+            }
+        ]
+    },
+    {
+        "version": "9.12.0",
+        "date": "2026-11-29",
+        "title": "Safer Password Resets, Invoice Emails in Your Name & Clearer Automation Errors",
+        "summary": "A password reset always signs your AI tools and add-ons out, signing out of every device closes open live connections, invoice emails name your company like every other client email, more German client emails use the formal Sie, and an automation with invalid steps is refused with what to fix.",
+        "changes": [
+            {
+                "type": "fix",
+                "text": "Password resets and sign-outs: your AI tools and add-ons are always signed out, even when the live-updates service is slow to answer, and the security alert is always sent"
+            },
+            {
+                "type": "improvement",
+                "text": "Phone app: Sign out of all devices also closes live connections that are already open"
+            },
+            {
+                "type": "improvement",
+                "text": "Invoice emails name your company the same way as every other client email (your brand name when your plan includes custom branding, otherwise your workspace's name); your legal name stays on the invoice and its PDF"
+            },
+            {
+                "type": "improvement",
+                "text": "More German client emails use the formal Sie or neutral wording"
+            },
+            {
+                "type": "fix",
+                "text": "Automations: a workflow with invalid steps is refused with the list of what to fix instead of a server error, and AI Connector shows every issue it found"
+            }
+        ]
+    },
+    {
+        "version": "9.11.0",
+        "date": "2026-11-28",
+        "title": "Steadier Sign-Out, One Name in Every Email & Lighter Background Work",
+        "summary": "Signing out or removing someone now ends their phone access everywhere within seconds, every client email names your company the same way, refunds round the way each currency does, long billing lists say when they are cut, and the app's background work uses far less of its shared services.",
+        "changes": [
+            {
+                "type": "improvement",
+                "text": "Phone app: signing out, a password change or removing a team member ends that sign-in on every server within 5 seconds, and a signed-out phone can no longer reconnect to live chat updates"
+            },
+            {
+                "type": "improvement",
+                "text": "Client emails name your company the same way on every line (your brand name when your plan includes custom branding, otherwise your workspace's name); your From name appears only as the sender"
+            },
+            {
+                "type": "fix",
+                "text": "Refunds: the amount is rounded once in the invoice's currency (whole yen, for example), and an amount too small to pay back is refused with a clear message"
+            },
+            {
+                "type": "improvement",
+                "text": "The work list, Reports › Financial and the Billing hub say when a very long list shows only part of your work"
+            },
+            {
+                "type": "improvement",
+                "text": "Typing indicators stay steady, and bulk task changes say plainly which tasks may not have been sent"
+            },
+            {
+                "type": "improvement",
+                "text": "AI Connector: what your AI tools write is checked faster and more safely, automations it builds are checked against your workflow rules before you approve them, and long styled emails are kept"
+            },
+            {
+                "type": "improvement",
+                "text": "Background jobs (console) shows this month's count of the app's rate-limit and job service use against its free allowance"
+            },
+            {
+                "type": "fix",
+                "text": "Fixes across email wording (German client emails now speak consistently), the phone app's task status, the sending-domain check and notifications"
+            }
+        ]
+    },
+    {
+        "version": "9.10.0",
+        "date": "2026-11-27",
+        "title": "Team Notices, Faster Reports & Safer Refunds",
+        "summary": "Notices meant for your team reach everyone with the right access again, reports load with far less waiting, refunds made in Stripe and in the app are counted once, bulk task changes arrive, long lists are searched and paged on the server, and more of the app speaks your clients' language.",
+        "changes": [
+            {
+                "type": "fix",
+                "text": "Notices meant for your team (new tickets, invoices to approve, payments and refunds, proposals, plan and integration alerts) reach every teammate whose role gives them access again, not only the workspace owner"
+            },
+            {
+                "type": "improvement",
+                "text": "Reports: Financial, Proposals, Expenses and the support charts are worked out in one pass and load much faster; Invoices › To bill tells you when it shows only part of a very long list"
+            },
+            {
+                "type": "fix",
+                "text": "Refunds: a refund made in the Stripe Dashboard and the same refund recorded in the app count once, in either order, and the client is told once; an amount too small to pay back is refused with a clear message"
+            },
+            {
+                "type": "improvement",
+                "text": "A paid order that cannot be fulfilled now alerts your team instead of waiting silently, and contract time left unbilled at a cancellation is noted on the draft for your team only"
+            },
+            {
+                "type": "improvement",
+                "text": "Paid notices and account-deletion emails use the reader's language and your agency's branding; invoice PDFs name your agency as their creator; a written-off late fee shows as open and a refunded one is hidden"
+            },
+            {
+                "type": "improvement",
+                "text": "AI approvals: a person's name is shown as a mention only when it displays in full, automation notices show your rule's whole message in the bell, and large task descriptions (long checklists, big tables) from your AI tools are kept"
+            },
+            {
+                "type": "feature",
+                "text": "Work: change the status, priority, assignee, milestone or list of up to 25 tasks, or delete them, in one step; each task follows the same rules as when you change it alone, and the board accepts any status your workspace uses"
+            },
+            {
+                "type": "improvement",
+                "text": "Automation run history, the client report library and the triage queue are searched and paged on the server, so long histories open quickly"
+            },
+            {
+                "type": "improvement",
+                "text": "Your clients' language: proposal PDFs, the proposal page and its email, and portal invitation, welcome and password-reset emails follow the client's language; the audit log and notification history name every action and notice type in your language"
+            },
+            {
+                "type": "improvement",
+                "text": "Clearer messages when something cannot be done (creating a project, accepting a proposal, timers, AI features), in every language"
+            },
+            {
+                "type": "fix",
+                "text": "Fixes across invoices, pay pages, late fees, statements, the AI Connector and notifications"
+            }
+        ]
+    },
+    {
+        "version": "9.9.0",
+        "date": "2026-11-27",
+        "title": "Safer AI Connector, VS Code Sign-In & Smoother Messaging",
+        "summary": "What your AI tools write now uses your editor's formatting, every tool tells your AI which formatting it can use, edits to a published offering wait for your approval, AI tools in VS Code can connect, messaging and invoices update with less waiting, and money rounds the way each currency does.",
+        "changes": [
+            {
+                "type": "improvement",
+                "text": "AI Connector: what your AI tool writes (messages, ticket replies, proposal sections, task text, automation emails) is kept to the formatting your own editor uses, so nothing in it can be hidden from the person approving it; your AI is told which formatting each field supports and is told when something was simplified"
+            },
+            {
+                "type": "feature",
+                "text": "AI approvals: an AI change to an offering that is live in your store, or switching one back on, now waits for your approval and shows every changed field in full"
+            },
+            {
+                "type": "improvement",
+                "text": "AI mentions use the person's name as stored in EidonCore, and automation notices keep your rule's own words in every copy (bell, email, push and Slack), however long the filled-in values are"
+            },
+            {
+                "type": "feature",
+                "text": "AI tools in VS Code (and VS Code Insiders) can now connect to the AI Connector, alongside Cursor and Windsurf"
+            },
+            {
+                "type": "improvement",
+                "text": "Messaging: on the phone, the chat list and badge update as soon as you read a conversation; the people pickers search on the server, so you find the right teammate even with hundreds of client contacts"
+            },
+            {
+                "type": "improvement",
+                "text": "An open invoice refreshes when something changes instead of re-reading everything every 20 seconds, and the task board shows 60 cards per column at a time with Show more"
+            },
+            {
+                "type": "improvement",
+                "text": "Branded emails follow your plan's branding the same way your pages do, and password-reset and sign-in emails always go out"
+            },
+            {
+                "type": "fix",
+                "text": "Amounts round the way each currency does (for example whole yen), and screens no longer fall back to \"USD\" or \"$\" when your workspace uses another currency"
+            },
+            {
+                "type": "fix",
+                "text": "Tasks and proposals the Copilot creates follow the same rules as the ones you create on the page, and new tasks start in your workflow's open status"
+            },
+            {
+                "type": "fix",
+                "text": "Fixes across messaging, invoices, the phone app, notifications and the AI Connector"
+            }
+        ]
+    },
+    {
+        "version": "9.8.1",
+        "date": "2026-11-26",
+        "title": "Clearer AI Approvals",
+        "summary": "AI approvals now point out anything your client won't be able to read, list every link with the site it really opens, and the automatic clean-up announced in 9.8.0 starts running.",
+        "changes": [
+            {
+                "type": "improvement",
+                "text": "AI approvals point out text your client won't be able to read, such as words in the colour of their background, too small to read, pushed off the page or covered by something else, so you approve exactly what they'll see"
+            },
+            {
+                "type": "improvement",
+                "text": "Links in an AI approval are listed after the message, each with the site it really opens, and your client's words are shown quoted, so nothing in the message can pass as the app's own notes"
+            },
+            {
+                "type": "improvement",
+                "text": "An AI request whose formatting browsers would show differently is declined with a note asking for plainer text"
+            },
+            {
+                "type": "fix",
+                "text": "The automatic clean-up of old notifications, activity and records announced in 9.8.0 now runs"
+            }
+        ]
+    },
+    {
+        "version": "9.8.0",
+        "date": "2026-11-26",
+        "title": "AI Approvals, Advanced CRM, Read-Only \"View As\" & Safer Payments",
+        "summary": "The AI Connector now asks you before it deletes or sends anything, Advanced CRM gathers the pipeline board, saved views, bulk changes and forecasts, \"view as\" shows exactly what a teammate sees without changing anything, scheduling later payments needs the client to sign in, a clearer guide to what each plan includes, faster background work, and automatic clean-up of old activity.",
+        "changes": [
+            {
+                "type": "feature",
+                "text": "AI approvals: before the AI Connector deletes something or sends anything to a client, you approve it in EidonCore (Approve / Deny in the bell, or Settings › AI Connector). Each request says exactly what will happen, including the record, the recipients, the total, the full message and where every link goes, and works once, within 10 minutes"
+            },
+            {
+                "type": "feature",
+                "text": "Chat by email: a new setting in Settings › Messaging lets clients read and answer conversations by email (off by default for new workspaces)"
+            },
+            {
+                "type": "feature",
+                "text": "A clearer plan page: Settings › Plan says what each plan includes, area by area, with what Advanced CRM covers"
+            },
+            {
+                "type": "improvement",
+                "text": "Advanced CRM (Pro and up) now covers the pipeline board and summary, saving new views, bulk changes and forecasts, alongside follow-ups, call and email logs. The client list, one-at-a-time edits, notes, tags, health, import, export, merging duplicates and custom fields stay on every plan, and views you saved keep working"
+            },
+            {
+                "type": "improvement",
+                "text": "Advanced reports cover the projection, run rate, pipeline value and profitability; the revenue trend, period comparison and cash flow are on every plan"
+            },
+            {
+                "type": "improvement",
+                "text": "\"View as\" is read-only: see exactly what a teammate or client sees, with nothing changed while you look"
+            },
+            {
+                "type": "improvement",
+                "text": "Automations act with their author's permissions: a rule stops when its author can no longer do what it does, and the owners are told"
+            },
+            {
+                "type": "improvement",
+                "text": "Payment links: anyone with the link can pay now; scheduling a later payment, turning on autopay or saving a card for later needs the client to sign in"
+            },
+            {
+                "type": "improvement",
+                "text": "A partly refunded invoice becomes due again while money is still owed, and access to digital products follows what is paid"
+            },
+            {
+                "type": "improvement",
+                "text": "Client emails on plans without branding show your agency's name"
+            },
+            {
+                "type": "improvement",
+                "text": "Email captures (web, .eml, the extension and the add-on) count toward your monthly inbound emails; stored email doesn't count toward storage"
+            },
+            {
+                "type": "improvement",
+                "text": "Permanent public file links can be published by members who manage files (pictures and proposal attachments excepted)"
+            },
+            {
+                "type": "improvement",
+                "text": "Faster background work: notifications and reminders reach every workspace on time, even on busy days"
+            },
+            {
+                "type": "improvement",
+                "text": "Automatic clean-up: notifications and activity older than 180 days, security events older than a year, automation history older than 90 days, older AI records and ended phone sessions are removed"
+            },
+            {
+                "type": "fix",
+                "text": "Fixes across the AI Connector, the client portal, automations, file uploads and email"
+            }
+        ]
+    },
+    {
+        "version": "9.7.0",
+        "date": "2026-11-25",
+        "title": "Plans, Lifetime Deals, Custom Domains & a Faster, Safer Platform",
+        "summary": "Lifetime plans you can redeem with a licence code, every monthly allowance shown clearly on your plan page, your own domain for your client portal on Enterprise, uploaded files checked for viruses before clients see them, your installable app under your own name, faster pages and background jobs, and a long list of reliability and security improvements across the web, the phone and the AI Connector.",
+        "changes": [
+            {
+                "type": "feature",
+                "text": "Lifetime plans: redeem a licence code at the redeem page and your workspace moves to its lifetime tier, with the licence shown in Settings › Plan"
+            },
+            {
+                "type": "feature",
+                "text": "Clear monthly allowances: Settings › Plan shows what your plan includes and how much you've used this month (AI, platform emails, PDFs, file scans, chat messages, AI Connector calls and automation runs), and you're told when one runs out"
+            },
+            {
+                "type": "feature",
+                "text": "Custom domains (Enterprise): serve your client portal and store from your own domain, with a guided DNS check and secure HTTPS"
+            },
+            {
+                "type": "feature",
+                "text": "File safety: new uploads are checked for viruses, and a file stays hidden from clients until it's confirmed clean"
+            },
+            {
+                "type": "feature",
+                "text": "Your app, your name: the installable app carries your agency's name and icon, and your clients see your brand and your own terms and privacy links everywhere they look"
+            },
+            {
+                "type": "feature",
+                "text": "Team and portal seats follow each person's role, so the right people count toward the right seats"
+            },
+            {
+                "type": "improvement",
+                "text": "Plans now work exactly as the plan page describes, the same on the web, the phone app and the AI Connector"
+            },
+            {
+                "type": "improvement",
+                "text": "Faster pages and fairer background work: busy workspaces no longer slow down everyone else, and accounting sync, reminders, digests and scheduled sends keep pace with large accounts"
+            },
+            {
+                "type": "improvement",
+                "text": "Payment receipts are retried automatically if sending one fails, and proposal share links end on the same rule as pay links, with staff able to extend them"
+            },
+            {
+                "type": "improvement",
+                "text": "Phone app: the new organization records, project workspace, client screens and conversations; sign-in survives a weak connection, and a plan change confirms the price you saw"
+            },
+            {
+                "type": "improvement",
+                "text": "Security: longer recovery codes, a second factor that locks after repeated wrong codes, and clearer suspended-account handling"
+            },
+            {
+                "type": "improvement",
+                "text": "A public account-deletion page lets anyone request their account's deletion without the app"
+            },
+            {
+                "type": "fix",
+                "text": "Hundreds of fixes across invoices, proposals, offerings, files, chat and the phone app found in a full platform review"
+            }
+        ]
+    },
+    {
+        "version": "9.6.0",
+        "date": "2026-11-13",
+        "title": "Organizations 2.0, Projects 2.0, Client Portal 2.0 & Messaging 2.0",
+        "summary": "Rebuilt organization and project records with AI briefs you can trust, a project workspace with milestones, time and budget, Calendar and Timeline views, a new client portal built around what clients need to do, ticket triage, and a new messaging experience with Needs reply, Send later, email replies for clients, translation and Turn into work.",
+        "changes": [
+            {
+                "type": "feature",
+                "text": "Organizations 2.0: a new record page with tabs for everything about a client, what needs attention, health with the reasons behind it, and Ask AI briefs that cite their sources"
+            },
+            {
+                "type": "feature",
+                "text": "List workspace: organization and project lists remember your filters, let you choose columns, save views, preview a record without leaving the list, switch to a board and act on many at once"
+            },
+            {
+                "type": "feature",
+                "text": "Projects 2.0: a project workspace with Work (lists, tasks and milestones), Time & budget, status updates with comments and reactions, and billing time straight from the work"
+            },
+            {
+                "type": "feature",
+                "text": "Calendar and Timeline views for tasks, and a portfolio timeline across all your projects"
+            },
+            {
+                "type": "feature",
+                "text": "Client portal 2.0: a Home that shows clients what needs them, one Requests list for everything they've asked for, and a Company page for their people, services and billing"
+            },
+            {
+                "type": "feature",
+                "text": "Preview the portal as a client sees it, read-only, before you share it"
+            },
+            {
+                "type": "feature",
+                "text": "AI for client work: a monthly client summary to review and publish, and reply drafts in tickets and chat"
+            },
+            {
+                "type": "feature",
+                "text": "Ticket triage: every incoming request in one place, matched to the right project and person"
+            },
+            {
+                "type": "feature",
+                "text": "Messaging 2.0: new conversation screens with Needs reply and owners, Mark handled, Waiting on client and Send later"
+            },
+            {
+                "type": "feature",
+                "text": "Clients can read and answer your messages by email, and the reply lands back in the conversation"
+            },
+            {
+                "type": "feature",
+                "text": "Translate a message, mark a decision, ask for an acknowledgement, turn a message into tasks, and ask the Copilot about a whole conversation"
+            },
+            {
+                "type": "improvement",
+                "text": "Every 2.0 feature is now on for every workspace"
+            },
+            {
+                "type": "improvement",
+                "text": "Authenticator codes are accepted for a few seconds after they roll over, and each code works only once"
+            }
+        ]
+    },
+    {
+        "version": "9.5.0",
+        "date": "2026-11-03",
+        "title": "Offerings 2.0, Shareable Cart Links & Complete Translations",
+        "summary": "A rebuilt offerings catalog and storefront with plan families, add-ons and package choice in proposals, a My services hub where clients see usage, request work and change plans, shareable cart links with a price lock, and every screen translated in all six languages.",
+        "changes": [
+            {
+                "type": "feature",
+                "text": "Offerings 2.0: offering families with tiers, family pages in your store, and package choice in proposals so clients pick one tier"
+            },
+            {
+                "type": "feature",
+                "text": "Add-ons are sold only with the offering they belong to, at checkout and on renewal"
+            },
+            {
+                "type": "feature",
+                "text": "Plan changes a client schedules take effect at the end of the current period"
+            },
+            {
+                "type": "feature",
+                "text": "My services: one place for clients to see usage, request work with the cost shown first, top up, and change plan, with request limits you set per offering"
+            },
+            {
+                "type": "feature",
+                "text": "Shareable cart links: send a ready-made cart with a locked price, shown on a branded storefront page"
+            },
+            {
+                "type": "improvement",
+                "text": "AI help on every Offerings page, and a store order you control in Storefront settings"
+            },
+            {
+                "type": "improvement",
+                "text": "Every screen, email and document is translated in all six languages: English, Spanish, German, French, Japanese and Bengali"
+            },
+            {
+                "type": "improvement",
+                "text": "The phone app has the new offering pages, buy box, add-ons and My services"
+            },
+            {
+                "type": "fix",
+                "text": "Hours on contracts without a set quota are recorded and invoiced correctly"
+            },
+            {
+                "type": "fix",
+                "text": "Checkout fixes for guest carts and prices shown on shared carts"
+            }
+        ]
+    },
+    {
+        "version": "9.4.0",
+        "date": "2026-10-31",
+        "title": "Invoicing 2.0: Payment Schedules, Discounts, Refunds & Notifications 2.0",
+        "summary": "Split invoices into instalments and milestones, agree payment plans with clients, reward early payment, charge late fees only when you opt in, refund Stripe payments from the app, let clients pay with wallets and bank debit, send statements with Pay all, and a rebuilt notification inbox with actions right in the bell.",
+        "changes": [
+            {
+                "type": "feature",
+                "text": "Payment schedules: split an invoice into instalments or milestones, and agree a payment plan with a client after it's issued, including plan requests from the client"
+            },
+            {
+                "type": "feature",
+                "text": "Early-payment discounts: reward clients who pay before a date you choose"
+            },
+            {
+                "type": "feature",
+                "text": "Late fees, opt-in and disclosed to the client before the due date (turn them on in Settings › Invoices)"
+            },
+            {
+                "type": "feature",
+                "text": "Refund Stripe payments from the invoice, fully or in part"
+            },
+            {
+                "type": "feature",
+                "text": "Autopay for instalments, client-chosen payment dates, and bank-debit and Link mandates"
+            },
+            {
+                "type": "feature",
+                "text": "A faster online payment page with Apple Pay, Google Pay, Link and bank payments built in"
+            },
+            {
+                "type": "feature",
+                "text": "Statements of account and Pay all, so a client can settle every open invoice at once"
+            },
+            {
+                "type": "feature",
+                "text": "Design rules choose the right invoice design per client or document automatically"
+            },
+            {
+                "type": "feature",
+                "text": "Notifications 2.0: read, snooze and act on notifications right from the bell, with a new email design"
+            },
+            {
+                "type": "improvement",
+                "text": "These new payment documents flow into QuickBooks and Xero, and work on the phone app"
+            },
+            {
+                "type": "fix",
+                "text": "Notifications that could silently fail to send now always arrive or report why"
+            }
+        ]
+    },
+    {
+        "version": "9.3.0",
+        "date": "2026-10-23",
+        "title": "Invoicing 2.0: Tax, Compliance & Xero",
+        "summary": "Invoice numbers assigned on issue from your own number series, pro forma, advance and final invoices, tax on every line with exemption reasons and service periods, country packs, Revise for issued invoices, an invoice archive, and Xero sync alongside QuickBooks.",
+        "changes": [
+            {
+                "type": "feature",
+                "text": "Number series: choose how invoice numbers look, and numbers are assigned when an invoice is issued, never skipped"
+            },
+            {
+                "type": "feature",
+                "text": "Pro forma, advance and final invoices, with advances deducted on the final invoice"
+            },
+            {
+                "type": "feature",
+                "text": "Tax on every line: named rates, exemption reasons, service periods, HSN / SAC codes, tax-inclusive prices and place of supply"
+            },
+            {
+                "type": "feature",
+                "text": "Country packs set the right invoice wording and tax rules for your country"
+            },
+            {
+                "type": "feature",
+                "text": "Revise: an issued invoice changes only through Revise or an adjustment, with a clear record of what changed"
+            },
+            {
+                "type": "feature",
+                "text": "Xero sync, next to QuickBooks Online, with the same accounting rules for both"
+            },
+            {
+                "type": "feature",
+                "text": "An invoice archive you can download"
+            },
+            {
+                "type": "improvement",
+                "text": "Sharper invoice documents: new fonts, long statements split over pages, and US Letter credit notes on one page"
+            }
+        ]
+    },
+    {
+        "version": "9.2.0",
+        "date": "2026-10-20",
+        "title": "Invoicing 2.0: Collections, Credit Notes, Autopay & QuickBooks",
+        "summary": "A collections workspace that shows who owes what, credit notes as real documents with client credit, deposit requests, card autopay, more invoice designs, AI reply suggestions for client replies, and QuickBooks Online sync with Stripe fees captured.",
+        "changes": [
+            {
+                "type": "feature",
+                "text": "Collections: see what's overdue and who owes what, with collections metrics and reminder policies"
+            },
+            {
+                "type": "feature",
+                "text": "Credit notes are proper documents, with an Adjust wizard and client credit you can apply to future invoices"
+            },
+            {
+                "type": "feature",
+                "text": "Deposit requests before work starts"
+            },
+            {
+                "type": "feature",
+                "text": "Card autopay: clients save a card and invoices are paid automatically"
+            },
+            {
+                "type": "feature",
+                "text": "QuickBooks Online sync, with Stripe fees recorded"
+            },
+            {
+                "type": "feature",
+                "text": "AI reply suggestions when a client answers an invoice email"
+            },
+            {
+                "type": "improvement",
+                "text": "More invoice designs, new money emails (receipts, reminders, credit notes), and invoices sent from your own address on higher plans"
+            },
+            {
+                "type": "improvement",
+                "text": "Everything new here also works in the phone app"
+            }
+        ]
+    },
+    {
+        "version": "9.1.0",
+        "date": "2026-10-15",
+        "title": "Invoicing 2.0: A New Look & More Ways to Get Paid",
+        "summary": "A redesigned invoice workspace and pay page, bank transfer and \"I've paid\" claims, receipts, a true Viewed status that link scanners can't trigger, smarter reminders, invoice AI, and an upgraded phone app.",
+        "changes": [
+            {
+                "type": "feature",
+                "text": "The new invoice workspace: list, detail, draft and design screens rebuilt, with keyboard shortcuts and ⌘K sections"
+            },
+            {
+                "type": "feature",
+                "text": "A new pay page and client invoice portal, in six languages"
+            },
+            {
+                "type": "feature",
+                "text": "More ways to get paid: bank transfer, an option to hide card payment, and \"I've paid\" claims you can confirm"
+            },
+            {
+                "type": "feature",
+                "text": "Receipts sent automatically when an invoice is paid"
+            },
+            {
+                "type": "feature",
+                "text": "A Viewed status you can trust: only a real person opening the invoice counts, never an email link scanner"
+            },
+            {
+                "type": "feature",
+                "text": "Invoice AI: draft invoices and lines from your work, with numbers checked"
+            },
+            {
+                "type": "improvement",
+                "text": "Reminders rebuilt, and new clients inherit your invoice defaults"
+            },
+            {
+                "type": "improvement",
+                "text": "Project managers and team members can edit and send the invoices they created"
+            },
+            {
+                "type": "improvement",
+                "text": "Recurring invoices use the same schedules, units and invoice types as one-off invoices"
+            },
+            {
+                "type": "improvement",
+                "text": "Phone app upgraded to the latest platform, with invoice PDFs you can share"
+            },
+            {
+                "type": "fix",
+                "text": "Sign-in reliability fixes"
+            }
+        ]
+    },
+    {
+        "version": "9.0.0",
+        "date": "2026-09-27",
+        "title": "A New EidonCore: Redesigned Workspace, AI Copilot, Gmail & Smarter Onboarding",
+        "summary": "A redesigned workspace from top to bottom, an AI Copilot you can talk to that acts across 18 modules, guided onboarding on every page, rebuilt notifications with branded emails, Gmail integration with an add-on, capture addresses and a browser extension, profitability reports, capacity planning, a client credentials vault and a rebuilt automation studio.",
+        "changes": [
+            {
+                "type": "feature",
+                "text": "A redesigned workspace: organizations, projects and proposals rebuilt as command centers, with a new page header for global search, shortcuts, language and your account"
+            },
+            {
+                "type": "feature",
+                "text": "AI Copilot: a conversational assistant that knows where you are, works across 18 modules, runs actions in one click and keeps your conversation history"
+            },
+            {
+                "type": "feature",
+                "text": "Guided onboarding on every page, with walkthroughs you can replay from your profile settings"
+            },
+            {
+                "type": "feature",
+                "text": "Gmail integration: a Gmail add-on, personal capture addresses, a browser extension and a Capture inbox that turn emails into tasks and tickets, privacy-safe"
+            },
+            {
+                "type": "feature",
+                "text": "Notifications rebuilt: smarter delivery, links straight to the right place, branded emails and new notifications for what matters"
+            },
+            {
+                "type": "feature",
+                "text": "Profitability reports per client and project, expense tracking and team hourly rates"
+            },
+            {
+                "type": "feature",
+                "text": "Resource capacity planning and a secure client credentials vault"
+            },
+            {
+                "type": "feature",
+                "text": "The automation studio, rebuilt, with duplicate events handled for you"
+            },
+            {
+                "type": "feature",
+                "text": "Proposals can be private or public, and an accepted proposal always becomes a project"
+            },
+            {
+                "type": "improvement",
+                "text": "A live operations board on the dashboard with trends, and renewal dates in the MRR breakdown"
+            },
+            {
+                "type": "improvement",
+                "text": "A refreshed phone app with an action-first Home, gestures, search and drafts"
+            },
+            {
+                "type": "improvement",
+                "text": "Security hardening across the platform, and the new EidonCore logo"
+            }
+        ]
+    },
+    {
+        "version": "8.10.0",
+        "date": "2026-08-31",
+        "title": "The Phone App, Complete",
+        "summary": "The EidonCore phone app now covers the whole platform: projects, tasks, invoices, proposals with e-signatures, tickets, time tracking, offerings, forms, reports, messaging and settings, with push notifications, offline drafts, light and dark themes and instant updates.",
+        "changes": [
+            {
+                "type": "feature",
+                "text": "Every module on the phone: organizations, projects and milestones, tasks and checklists, invoices, proposals with e-signatures, tickets, time and timesheets, offerings, intake forms, reports and automations"
+            },
+            {
+                "type": "feature",
+                "text": "Push notifications, grouped and colour-coded by priority"
+            },
+            {
+                "type": "feature",
+                "text": "Work offline: changes are queued and sent when you're back online"
+            },
+            {
+                "type": "feature",
+                "text": "Signature pad, document previews and live activity updates"
+            },
+            {
+                "type": "feature",
+                "text": "The client portal on the phone, adapted to each role"
+            },
+            {
+                "type": "improvement",
+                "text": "Light and dark themes, profile pictures in messaging, and a refreshed design on every screen"
+            },
+            {
+                "type": "improvement",
+                "text": "Messaging on the phone: pinned messages, search inside a channel and channel details"
+            },
+            {
+                "type": "improvement",
+                "text": "Instant updates: improvements reach the app without a store update"
+            }
+        ]
+    },
+    {
         "version": "8.9.0",
         "date": "2026-07-09",
         "title": "Full Platform Localization, Observability Stack & Invoice Overhaul",
@@ -7,147 +871,147 @@
         "changes": [
             {
                 "type": "feature",
-                "text": "Full platform localization - 6 languages via next-intl with translated auth, cart, invoices, proposals, tickets, account, offerings, timer, PWA, onboarding, command palette, and email modules"
+                "text": "Full platform localization — 6 languages via next-intl with translated auth, cart, invoices, proposals, tickets, account, offerings, timer, PWA, onboarding, command palette, and email modules"
             },
             {
                 "type": "feature",
-                "text": "Observability stack - 4-tier structured logging (financial → communication → infrastructure → auxiliary) with Sentry SDK v10 migration, 18 formerly-silent catch blocks instrumented with logger.error"
+                "text": "Observability stack — 4-tier structured logging (financial → communication → infrastructure → auxiliary) with Sentry SDK v10 migration, 18 formerly-silent catch blocks instrumented with logger.error"
             },
             {
                 "type": "feature",
-                "text": "Sentry Cron Monitors - all 15 cron jobs report heartbeat check-ins with maxRuntime synced to route maxDuration for automatic failure detection"
+                "text": "Sentry Cron Monitors — all 15 cron jobs report heartbeat check-ins with maxRuntime synced to route maxDuration for automatic failure detection"
             },
             {
                 "type": "feature",
-                "text": "Atomic invoice numbering - centralized utility with self-healing retry (withInvoiceNumberRetry) across all 12 invoice creation paths, eliminating duplicate invoice numbers under concurrent load"
+                "text": "Atomic invoice numbering — centralized utility with self-healing retry (withInvoiceNumberRetry) across all 12 invoice creation paths, eliminating duplicate invoice numbers under concurrent load"
             },
             {
                 "type": "feature",
-                "text": "Multi-contact CSV import - import contacts in bulk with template download, validation preview, and contactsAdded tracking per organization"
+                "text": "Multi-contact CSV import — import contacts in bulk with template download, validation preview, and contactsAdded tracking per organization"
             },
             {
                 "type": "feature",
-                "text": "Unified time & billing modals - consolidated time entry and billing interfaces with compact date pickers and contextual InfoPopovers"
+                "text": "Unified time & billing modals — consolidated time entry and billing interfaces with compact date pickers and contextual InfoPopovers"
             },
             {
                 "type": "feature",
-                "text": "Interactive dashboard donut charts - clickable chart segments with shared Tooltip component for revenue, project, and cash flow breakdowns"
+                "text": "Interactive dashboard donut charts — clickable chart segments with shared Tooltip component for revenue, project, and cash flow breakdowns"
             },
             {
                 "type": "feature",
-                "text": "AI Connector update_proposal - create and update proposals with structured blocks via MCP, expanding tool catalog to 112 across 19 modules"
+                "text": "AI Connector update_proposal — create and update proposals with structured blocks via MCP, expanding tool catalog to 112 across 19 modules"
             },
             {
                 "type": "feature",
-                "text": "AI Connector role-aware consent - consent page now filters scopes by user role with padlock icons on inaccessible modules in the Module Reference"
+                "text": "AI Connector role-aware consent — consent page now filters scopes by user role with padlock icons on inaccessible modules in the Module Reference"
             },
             {
                 "type": "feature",
-                "text": "Resend Email action - resend previously sent invoices with one click from the invoice action bar"
+                "text": "Resend Email action — resend previously sent invoices with one click from the invoice action bar"
             },
             {
                 "type": "feature",
-                "text": "Unified time entries view - cross-project time entry list with role-based access control and CSV export in Reports"
+                "text": "Unified time entries view — cross-project time entry list with role-based access control and CSV export in Reports"
             },
             {
                 "type": "feature",
-                "text": "Premium invoice email template - standardized billing contact resolution across 9 invoice delivery paths with branded email layout"
+                "text": "Premium invoice email template — standardized billing contact resolution across 9 invoice delivery paths with branded email layout"
             },
             {
                 "type": "feature",
-                "text": "CI security guards - automated vulnerability scanning and security guard checks in the CI pipeline"
+                "text": "CI security guards — automated vulnerability scanning and security guard checks in the CI pipeline"
             },
             {
                 "type": "feature",
-                "text": "Ticket reply visual differentiation - Organization and Team replies now have distinct colors derived from branding variables, with labeled badges and a redesigned original description section"
+                "text": "Ticket reply visual differentiation — Organization and Team replies now have distinct colors derived from branding variables, with labeled badges and a redesigned original description section"
             },
             {
                 "type": "improvement",
-                "text": "InvoiceEditor consolidation - merged invoice create and edit flows into a single shared component, reducing code duplication"
+                "text": "InvoiceEditor consolidation — merged invoice create and edit flows into a single shared component, reducing code duplication"
             },
             {
                 "type": "improvement",
-                "text": "Dashboard cash flow - merged Outstanding into Upcoming segment for clearer financial forecasting"
+                "text": "Dashboard cash flow — merged Outstanding into Upcoming segment for clearer financial forecasting"
             },
             {
                 "type": "improvement",
-                "text": "Emailit rate limiter - added retry-on-429 with inter-email throttling to prevent API rate limit exhaustion during bulk operations"
+                "text": "Emailit rate limiter — added retry-on-429 with inter-email throttling to prevent API rate limit exhaustion during bulk operations"
             },
             {
                 "type": "improvement",
-                "text": "Bank details on invoices - bank/wire transfer details now render on invoice print view, PDF export, and HTML email surfaces"
+                "text": "Bank details on invoices — bank/wire transfer details now render on invoice print view, PDF export, and HTML email surfaces"
             },
             {
                 "type": "improvement",
-                "text": "MCP session display - sessions now show correct tool count (based on granted scope types) and session expiry date instead of access token expiry"
+                "text": "MCP session display — sessions now show correct tool count (based on granted scope types) and session expiry date instead of access token expiry"
             },
             {
                 "type": "improvement",
-                "text": "MCP revoke endpoint - now accepts form-urlencoded request bodies per RFC 7009 for broader client compatibility"
+                "text": "MCP revoke endpoint — now accepts form-urlencoded request bodies per RFC 7009 for broader client compatibility"
             },
             {
                 "type": "improvement",
-                "text": "Startup environment validation - degraded security variables (ENCRYPTION_KEY_V2, Upstash, Turnstile, VirusTotal) now log warnings instead of blocking startup"
+                "text": "Startup environment validation — degraded security variables (ENCRYPTION_KEY_V2, Upstash, Turnstile, VirusTotal) now log warnings instead of blocking startup"
             },
             {
                 "type": "improvement",
-                "text": "Ticket drawer expanded - wider drawer (680px), extracted CSS to dedicated stylesheet, fixed missing translation key"
+                "text": "Ticket drawer expanded — wider drawer (680px), extracted CSS to dedicated stylesheet, fixed missing translation key"
             },
             {
                 "type": "fix",
-                "text": "Cron timeout failures - added maxDuration export to all 15 cron routes and Sentry.flush() to cron monitor, resolving false-positive timeout check-in failures"
+                "text": "Cron timeout failures — added maxDuration export to all 15 cron routes and Sentry.flush() to cron monitor, resolving false-positive timeout check-in failures"
             },
             {
                 "type": "fix",
-                "text": "CSP nonce propagation - fixed blank page and hydration mismatch caused by missing nonce in Content-Security-Policy headers"
+                "text": "CSP nonce propagation — fixed blank page and hydration mismatch caused by missing nonce in Content-Security-Policy headers"
             },
             {
                 "type": "fix",
-                "text": "Invoice numbering collisions - wrapped all 4 proposal conversion mutations and convertMultiInvoice in withInvoiceNumberRetry to prevent duplicate numbers"
+                "text": "Invoice numbering collisions — wrapped all 4 proposal conversion mutations and convertMultiInvoice in withInvoiceNumberRetry to prevent duplicate numbers"
             },
             {
                 "type": "fix",
-                "text": "Ticket SLA cron - corrected stale field name (responseMinutes → firstResponseMinutes) that was silently skipping SLA deadline calculations"
+                "text": "Ticket SLA cron — corrected stale field name (responseMinutes → firstResponseMinutes) that was silently skipping SLA deadline calculations"
             },
             {
                 "type": "fix",
-                "text": "Service Worker stale data - removed API response cache from SW to ensure mutations immediately reflect in the UI without manual refresh"
+                "text": "Service Worker stale data — removed API response cache from SW to ensure mutations immediately reflect in the UI without manual refresh"
             },
             {
                 "type": "fix",
-                "text": "Turnstile on custom domains - bypassed Cloudflare Turnstile for custom domain workspaces (free tier hostname limit), updated security whitepaper to v2.2"
+                "text": "Turnstile on custom domains — bypassed Cloudflare Turnstile for custom domain workspaces (free tier hostname limit), updated security whitepaper to v2.2"
             },
             {
                 "type": "fix",
-                "text": "Proposals share page - exempted /proposals/share/* from middleware fast auth gate, fixing blank page for unauthenticated proposal recipients"
+                "text": "Proposals share page — exempted /proposals/share/* from middleware fast auth gate, fixing blank page for unauthenticated proposal recipients"
             },
             {
                 "type": "fix",
-                "text": "MCP scope alignment - fixed permission key mismatches between OAuth scopes and actual PERMISSIONS constants, preventing 403 errors on valid tools"
+                "text": "MCP scope alignment — fixed permission key mismatches between OAuth scopes and actual PERMISSIONS constants, preventing 403 errors on valid tools"
             },
             {
                 "type": "fix",
-                "text": "MCP update_proposal registration - registered update_proposal in tier-filter WRITE_TOOLS and MODULE_MAP for proper plan-gated access"
+                "text": "MCP update_proposal registration — registered update_proposal in tier-filter WRITE_TOOLS and MODULE_MAP for proper plan-gated access"
             },
             {
                 "type": "fix",
-                "text": "i18n Turbopack compatibility - switched message JSON imports to relative paths to resolve Turbopack module resolution failures"
+                "text": "i18n Turbopack compatibility — switched message JSON imports to relative paths to resolve Turbopack module resolution failures"
             },
             {
                 "type": "fix",
-                "text": "i18n TypeScript errors - synced package-lock, fixed type errors in localized modules, and updated stale test expectations"
+                "text": "i18n TypeScript errors — synced package-lock, fixed type errors in localized modules, and updated stale test expectations"
             },
             {
                 "type": "fix",
-                "text": "Reports type error - typed reduce accumulator as number in reports/page.tsx, resolving TS2365 build error"
+                "text": "Reports type error — typed reduce accumulator as number in reports/page.tsx, resolving TS2365 build error"
             },
             {
                 "type": "fix",
-                "text": "Invoice collision log level - downgraded invoice number collision logs from error to warn since they self-heal via retry"
+                "text": "Invoice collision log level — downgraded invoice number collision logs from error to warn since they self-heal via retry"
             },
             {
                 "type": "fix",
-                "text": "Database migrations - added missing migration files for MCP, inbound email, portal, and Sprint 2 tables with 6 remaining columns"
+                "text": "Database migrations — added missing migration files for MCP, inbound email, portal, and Sprint 2 tables with 6 remaining columns"
             }
         ]
     },
@@ -159,171 +1023,171 @@
         "changes": [
             {
                 "type": "feature",
-                "text": "Inbound email replies - reply to ticket notifications and task comments directly from your email client without logging in. Replies are automatically threaded back to the correct ticket or task"
+                "text": "Inbound email replies — reply to ticket notifications and task comments directly from your email client without logging in. Replies are automatically threaded back to the correct ticket or task"
             },
             {
                 "type": "feature",
-                "text": "Email threading - unique reply-to addresses per conversation with Message-ID/References headers for proper email thread grouping in all mail clients"
+                "text": "Email threading — unique reply-to addresses per conversation with Message-ID/References headers for proper email thread grouping in all mail clients"
             },
             {
                 "type": "feature",
-                "text": "Credit Notes - create, apply, and track credit notes on invoices with remaining balance, applied allocations, and contextual tooltips"
+                "text": "Credit Notes — create, apply, and track credit notes on invoices with remaining balance, applied allocations, and contextual tooltips"
             },
             {
                 "type": "feature",
-                "text": "AI Connector Phase 5–6 - expanded from 66 to 111 tools across 19 modules with admin-configurable write modules per plan"
+                "text": "AI Connector Phase 5–6 — expanded from 66 to 111 tools across 19 modules with admin-configurable write modules per plan"
             },
             {
                 "type": "feature",
-                "text": "Portal announcements - agency-wide or per-client announcements with dismissible banners, scheduling via DatePicker, and admin CRUD management"
+                "text": "Portal announcements — agency-wide or per-client announcements with dismissible banners, scheduling via DatePicker, and admin CRUD management"
             },
             {
                 "type": "feature",
-                "text": "Ticket @mentions - mention team members in ticket replies with autocomplete, triggering in-app and email notifications"
+                "text": "Ticket @mentions — mention team members in ticket replies with autocomplete, triggering in-app and email notifications"
             },
             {
                 "type": "feature",
-                "text": "Default ticket responders - configure automatic assignees for new tickets, plus assignee dropdown in TicketDrawer"
+                "text": "Default ticket responders — configure automatic assignees for new tickets, plus assignee dropdown in TicketDrawer"
             },
             {
                 "type": "feature",
-                "text": "TicketDrawer actions - delete tickets, change priority, update SLA, and edit descriptions with Rich Text Editor directly from the drawer"
+                "text": "TicketDrawer actions — delete tickets, change priority, update SLA, and edit descriptions with Rich Text Editor directly from the drawer"
             },
             {
                 "type": "feature",
-                "text": "Roles & Permissions editor - split into Agency Roles and Organization Roles sections, sorted by power level, with all 85 permissions visible across 15 groups and assigned member counts per role"
+                "text": "Roles & Permissions editor — split into Agency Roles and Organization Roles sections, sorted by power level, with all 85 permissions visible across 15 groups and assigned member counts per role"
             },
             {
                 "type": "feature",
-                "text": "Premium portal invite emails - redesigned welcome and account setup email templates with distinct visual layouts for new contacts vs. invited users"
+                "text": "Premium portal invite emails — redesigned welcome and account setup email templates with distinct visual layouts for new contacts vs. invited users"
             },
             {
                 "type": "feature",
-                "text": "Plan page - resource usage dashboard, cancel/reactivate subscription, billing history, and data export all on a single settings page"
+                "text": "Plan page — resource usage dashboard, cancel/reactivate subscription, billing history, and data export all on a single settings page"
             },
             {
                 "type": "feature",
-                "text": "Proposal bulk action bar - multi-select proposals with floating action bar for bulk status updates"
+                "text": "Proposal bulk action bar — multi-select proposals with floating action bar for bulk status updates"
             },
             {
                 "type": "feature",
-                "text": "Proposal extension banner - notification banner for proposals nearing expiry with quick-extend action"
+                "text": "Proposal extension banner — notification banner for proposals nearing expiry with quick-extend action"
             },
             {
                 "type": "feature",
-                "text": "Cloudflare Turnstile - bot protection on login, registration, and forgot-password forms"
+                "text": "Cloudflare Turnstile — bot protection on login, registration, and forgot-password forms"
             },
             {
                 "type": "feature",
-                "text": "Centralized HMAC utility - unified token signing and verification for password resets, impersonation, and email unsubscribe links"
+                "text": "Centralized HMAC utility — unified token signing and verification for password resets, impersonation, and email unsubscribe links"
             },
             {
                 "type": "feature",
-                "text": "Session enforcement on all API routes - consistent authentication checks across all 20+ REST endpoints"
+                "text": "Session enforcement on all API routes — consistent authentication checks across all 20+ REST endpoints"
             },
             {
                 "type": "feature",
-                "text": "Settings template tabs - Project Templates and Proposal Templates split into dedicated tab components for cleaner navigation"
+                "text": "Settings template tabs — Project Templates and Proposal Templates split into dedicated tab components for cleaner navigation"
             },
             {
                 "type": "improvement",
-                "text": "AI Connector module reference - replaced bulky accordion layout with compact searchable grid and slide-out drawer for detailed tool information"
+                "text": "AI Connector module reference — replaced bulky accordion layout with compact searchable grid and slide-out drawer for detailed tool information"
             },
             {
                 "type": "improvement",
-                "text": "Invoice action bar - all action buttons (edit, send, void, refund, record payment, delete) now permission-gated per role with proper visibility controls"
+                "text": "Invoice action bar — all action buttons (edit, send, void, refund, record payment, delete) now permission-gated per role with proper visibility controls"
             },
             {
                 "type": "improvement",
-                "text": "Service Worker v4 - improved real-time cache invalidation with Pusher task event listeners and cross-query invalidation for ticket and task data"
+                "text": "Service Worker v4 — improved real-time cache invalidation with Pusher task event listeners and cross-query invalidation for ticket and task data"
             },
             {
                 "type": "improvement",
-                "text": "Ticket settings typography - replaced hardcoded font sizes with design system variables for consistent branding"
+                "text": "Ticket settings typography — replaced hardcoded font sizes with design system variables for consistent branding"
             },
             {
                 "type": "improvement",
-                "text": "Session section descriptions - clearer wording on Security and AI Connector pages explaining active session management"
+                "text": "Session section descriptions — clearer wording on Security and AI Connector pages explaining active session management"
             },
             {
                 "type": "improvement",
-                "text": "Notification delivery - all delivery channels (in-app, email, push, Slack) now run in parallel via Promise.allSettled for faster, more reliable delivery"
+                "text": "Notification delivery — all delivery channels (in-app, email, push, Slack) now run in parallel via Promise.allSettled for faster, more reliable delivery"
             },
             {
                 "type": "improvement",
-                "text": "PWA push subscription auto-healing - automatically re-subscribes to push notifications when the subscription expires or is lost"
+                "text": "PWA push subscription auto-healing — automatically re-subscribes to push notifications when the subscription expires or is lost"
             },
             {
                 "type": "improvement",
-                "text": "Mobile bottom nav badges - unread notification and message count badges now appear on mobile tab bar items"
+                "text": "Mobile bottom nav badges — unread notification and message count badges now appear on mobile tab bar items"
             },
             {
                 "type": "improvement",
-                "text": "Dead code cleanup - removed 4 unused backend procedures (updateStripeKeys, getInvoicePrintSettings, updateInvoicePrintSettings, searchForMention) reducing codebase size"
+                "text": "Dead code cleanup — removed 4 unused backend procedures (updateStripeKeys, getInvoicePrintSettings, updateInvoicePrintSettings, searchForMention) reducing codebase size"
             },
             {
                 "type": "fix",
-                "text": "Case-insensitive login - email addresses are now normalized to lowercase on login, preventing 'user not found' errors for mixed-case emails"
+                "text": "Case-insensitive login — email addresses are now normalized to lowercase on login, preventing 'user not found' errors for mixed-case emails"
             },
             {
                 "type": "fix",
-                "text": "Double email on contact invite - prevented duplicate welcome + notification emails when adding a contact to an organization"
+                "text": "Double email on contact invite — prevented duplicate welcome + notification emails when adding a contact to an organization"
             },
             {
                 "type": "fix",
-                "text": "Inbound email sender detection - replies from client contacts now correctly identified as client replies using role-aware detection instead of treating all replies as staff"
+                "text": "Inbound email sender detection — replies from client contacts now correctly identified as client replies using role-aware detection instead of treating all replies as staff"
             },
             {
                 "type": "fix",
-                "text": "TicketDrawer cache flickering - fixed stale data flashing by using gcTime instead of placeholderData for cache hydration"
+                "text": "TicketDrawer cache flickering — fixed stale data flashing by using gcTime instead of placeholderData for cache hydration"
             },
             {
                 "type": "fix",
-                "text": "Ticket edit button visibility - edit button now shows label + border instead of icon-only, positioned closer to description text"
+                "text": "Ticket edit button visibility — edit button now shows label + border instead of icon-only, positioned closer to description text"
             },
             {
                 "type": "fix",
-                "text": "Ticket description editing - upgraded from plain textarea to Rich Text Editor for consistent formatting"
+                "text": "Ticket description editing — upgraded from plain textarea to Rich Text Editor for consistent formatting"
             },
             {
                 "type": "fix",
-                "text": "InfoPopover nested button error - resolved DOM nesting violation by rendering as span when inside button contexts"
+                "text": "InfoPopover nested button error — resolved DOM nesting violation by rendering as span when inside button contexts"
             },
             {
                 "type": "fix",
-                "text": "Pusher live updates on tickets - TicketDrawer now receives real-time updates via Pusher instead of requiring manual refresh"
+                "text": "Pusher live updates on tickets — TicketDrawer now receives real-time updates via Pusher instead of requiring manual refresh"
             },
             {
                 "type": "fix",
-                "text": "PWA auto re-fetch on focus - app data now refreshes when returning to a backgrounded PWA tab or waking from screen lock"
+                "text": "PWA auto re-fetch on focus — app data now refreshes when returning to a backgrounded PWA tab or waking from screen lock"
             },
             {
                 "type": "fix",
-                "text": "MobileBottomNav useEffect - removed unnecessary window guard that could cause hydration mismatches"
+                "text": "MobileBottomNav useEffect — removed unnecessary window guard that could cause hydration mismatches"
             },
             {
                 "type": "fix",
-                "text": "Email delivery reliability - Emailit HTTP API routing with correct per-agency API keys and 10-second timeout for custom SMTP"
+                "text": "Email delivery reliability — Emailit HTTP API routing with correct per-agency API keys and 10-second timeout for custom SMTP"
             },
             {
                 "type": "fix",
-                "text": "Webhook signature verification - corrected Svix-format HMAC verification for inbound email webhooks"
+                "text": "Webhook signature verification — corrected Svix-format HMAC verification for inbound email webhooks"
             },
             {
                 "type": "fix",
-                "text": "Connection pool stability - removed non-default pool option causing TypeScript errors, restored default non-pooled behavior"
+                "text": "Connection pool stability — removed non-default pool option causing TypeScript errors, restored default non-pooled behavior"
             },
             {
                 "type": "fix",
-                "text": "Roles page sort order - roles now display sorted by power level (most powerful first) in both Agency and Organization sections"
+                "text": "Roles page sort order — roles now display sorted by power level (most powerful first) in both Agency and Organization sections"
             },
             {
                 "type": "fix",
-                "text": "Hidden internal markers - org:* internal permission markers no longer visible in the Roles & Permissions editor"
+                "text": "Hidden internal markers — org:* internal permission markers no longer visible in the Roles & Permissions editor"
             },
             {
                 "type": "fix",
-                "text": "Resource usage counts - Plan page now counts resources directly instead of going through checkLimit, showing accurate current usage"
+                "text": "Resource usage counts — Plan page now counts resources directly instead of going through checkLimit, showing accurate current usage"
             }
         ]
     },
@@ -331,187 +1195,187 @@
         "version": "8.7.0",
         "date": "2026-04-15",
         "title": "AI Connector, Client Portal, PWA & Mobile Overhaul",
-        "summary": "Landmark release - AI Connector with 66 MCP tools and OAuth 2.1 for Claude/Cursor/Windsurf integration, Client Portal Sprints 1-3 (action-first dashboard, approval workflows, file requests, milestone celebrations), PWA with Web Push notifications and offline support, Ticketing Phase 4 (intake forms, message-to-ticket, merge, convert to proposal), Client Reports with branded PDF delivery, CRM Tiers 1-5 with Docs & Files tab, comprehensive mobile responsiveness sweep, Settings restructured into 5 role-based sections, edge middleware for instant auth, and 30+ critical bug fixes including Stripe webhook reliability, timer race conditions, and connection pool exhaustion.",
+        "summary": "Landmark release — AI Connector with 66 MCP tools and OAuth 2.1 for Claude/Cursor/Windsurf integration, Client Portal Sprints 1-3 (action-first dashboard, approval workflows, file requests, milestone celebrations), PWA with Web Push notifications and offline support, Ticketing Phase 4 (intake forms, message-to-ticket, merge, convert to proposal), Client Reports with branded PDF delivery, CRM Tiers 1-5 with Docs & Files tab, comprehensive mobile responsiveness sweep, Settings restructured into 5 role-based sections, edge middleware for instant auth, and 30+ critical bug fixes including Stripe webhook reliability, timer race conditions, and connection pool exhaustion.",
         "changes": [
             {
                 "type": "feature",
-                "text": "AI Connector (MCP) - connect Claude, Cursor, Windsurf, and any MCP client to your workspace via OAuth 2.1. 66 tools across 15 modules: tasks, projects, invoices, proposals, clients, tickets, reports, messaging, services, files, search, dashboard, team, automations, and client reports"
+                "text": "AI Connector (MCP) — connect Claude, Cursor, Windsurf, and any MCP client to your workspace via OAuth 2.1. 66 tools across 15 modules: tasks, projects, invoices, proposals, clients, tickets, reports, messaging, services, files, search, dashboard, team, automations, and client reports"
             },
             {
                 "type": "feature",
-                "text": "MCP OAuth 2.1 - industry-standard authentication with PKCE, dynamic client registration, RFC 9728/8414 discovery endpoints, single-use refresh token rotation with reuse detection, and branded consent screen"
+                "text": "MCP OAuth 2.1 — industry-standard authentication with PKCE, dynamic client registration, RFC 9728/8414 discovery endpoints, single-use refresh token rotation with reuse detection, and branded consent screen"
             },
             {
                 "type": "feature",
-                "text": "AI Connector settings - master toggle, exposed modules control, eligible roles, configurable rate limits (10/25/60 per min), workspace-level AI instructions, active session management, audit trail, and Module Reference with example prompts"
+                "text": "AI Connector settings — master toggle, exposed modules control, eligible roles, configurable rate limits (10/25/60 per min), workspace-level AI instructions, active session management, audit trail, and Module Reference with example prompts"
             },
             {
                 "type": "feature",
-                "text": "Client Portal Sprint 1 - action-first dashboard transformation with task-centric widgets and streamlined client experience"
+                "text": "Client Portal Sprint 1 — action-first dashboard transformation with task-centric widgets and streamlined client experience"
             },
             {
                 "type": "feature",
-                "text": "Client Portal Sprint 2 - approval workflows with Approve/Request Changes email buttons, file requests, project timeline, and work requests"
+                "text": "Client Portal Sprint 2 — approval workflows with Approve/Request Changes email buttons, file requests, project timeline, and work requests"
             },
             {
                 "type": "feature",
-                "text": "Client Portal Sprint 3 - per-client welcome messages, quiet hours with timezone support, and milestone celebration animations"
+                "text": "Client Portal Sprint 3 — per-client welcome messages, quiet hours with timezone support, and milestone celebration animations"
             },
             {
                 "type": "feature",
-                "text": "PWA foundation - installable Progressive Web App with app shell caching, background sync, Web Push notifications via VAPID, share target, and badging API"
+                "text": "PWA foundation — installable Progressive Web App with app shell caching, background sync, Web Push notifications via VAPID, share target, and badging API"
             },
             {
                 "type": "feature",
-                "text": "Service Worker v3 - navigation preload for instant page loads, cache-first statics, LRU image cache, stale-while-revalidate API responses, and offline fallback"
+                "text": "Service Worker v3 — navigation preload for instant page loads, cache-first statics, LRU image cache, stale-while-revalidate API responses, and offline fallback"
             },
             {
                 "type": "feature",
-                "text": "PWA install banner - mobile install prompt encouraging users to add the app to their home screen"
+                "text": "PWA install banner — mobile install prompt encouraging users to add the app to their home screen"
             },
             {
                 "type": "feature",
-                "text": "Ticketing Phase 4 - settings page with status pipeline management, canned response template picker, ticket merge modal, and convert ticket to proposal"
+                "text": "Ticketing Phase 4 — settings page with status pipeline management, canned response template picker, ticket merge modal, and convert ticket to proposal"
             },
             {
                 "type": "feature",
-                "text": "Intake forms on tickets - dynamic form mapping to ticket types with field configuration"
+                "text": "Intake forms on tickets — dynamic form mapping to ticket types with field configuration"
             },
             {
                 "type": "feature",
-                "text": "Create ticket from message - convert chat messages into support tickets directly from the messaging interface"
+                "text": "Create ticket from message — convert chat messages into support tickets directly from the messaging interface"
             },
             {
                 "type": "feature",
-                "text": "Client Reports - generate, send, and track branded client reports with milestone queries, PDF delivery, and CLIENT_REPORT_SENT notifications"
+                "text": "Client Reports — generate, send, and track branded client reports with milestone queries, PDF delivery, and CLIENT_REPORT_SENT notifications"
             },
             {
                 "type": "feature",
-                "text": "CRM Tiers 1-5 - Docs & Files tab with file upload, link creation, rich text documents, type-specific icons, image thumbnails, lightbox preview, file pinning, and PDF inline preview"
+                "text": "CRM Tiers 1-5 — Docs & Files tab with file upload, link creation, rich text documents, type-specific icons, image thumbnails, lightbox preview, file pinning, and PDF inline preview"
             },
             {
                 "type": "feature",
-                "text": "Organization Member role expansion - project-work permissions added for Org Members to participate in assigned projects"
+                "text": "Organization Member role expansion — project-work permissions added for Org Members to participate in assigned projects"
             },
             {
                 "type": "feature",
-                "text": "Last Worked By column - see who last worked on each task in list views"
+                "text": "Last Worked By column — see who last worked on each task in list views"
             },
             {
                 "type": "feature",
-                "text": "Last month & custom date range filters - new time period options for dashboard and reports"
+                "text": "Last month & custom date range filters — new time period options for dashboard and reports"
             },
             {
                 "type": "feature",
-                "text": "Health endpoint - /api/health keep-alive to prevent Vercel cold starts"
+                "text": "Health endpoint — /api/health keep-alive to prevent Vercel cold starts"
             },
             {
                 "type": "feature",
-                "text": "InfoPopover shared component - platform-wide contextual help tooltips with portal rendering"
+                "text": "InfoPopover shared component — platform-wide contextual help tooltips with portal rendering"
             },
             {
                 "type": "feature",
-                "text": "Refundable badge - info popover on tasks showing refund eligibility, gated behind TASKS_DELETE permission"
+                "text": "Refundable badge — info popover on tasks showing refund eligibility, gated behind TASKS_DELETE permission"
             },
             {
                 "type": "feature",
-                "text": "Unviewed report badge - sidebar notification badge for org users when new client reports arrive"
+                "text": "Unviewed report badge — sidebar notification badge for org users when new client reports arrive"
             },
             {
                 "type": "feature",
-                "text": "Project file request badges - visual indicators in sidebar, project sidebar, and list page for pending file requests"
+                "text": "Project file request badges — visual indicators in sidebar, project sidebar, and list page for pending file requests"
             },
             {
                 "type": "improvement",
-                "text": "Settings restructured into 5 role-based sections - Account, Agency Settings, Workspace, Billing, and About with per-item permission filtering"
+                "text": "Settings restructured into 5 role-based sections — Account, Agency Settings, Workspace, Billing, and About with per-item permission filtering"
             },
             {
                 "type": "improvement",
-                "text": "AI Connector read-only mode - non-admin users see Module Reference, Connection Details, Compatible Tools, and Security sections without admin controls"
+                "text": "AI Connector read-only mode — non-admin users see Module Reference, Connection Details, Compatible Tools, and Security sections without admin controls"
             },
             {
                 "type": "improvement",
-                "text": "Reports sidebar navigation - collapsible sidebar replacing tab bar for better navigation across report types"
+                "text": "Reports sidebar navigation — collapsible sidebar replacing tab bar for better navigation across report types"
             },
             {
                 "type": "improvement",
-                "text": "Comprehensive mobile responsiveness - platform-wide sweep across all pages with proper KPI cards, filter dropdowns, action buttons, and table layouts on small screens"
+                "text": "Comprehensive mobile responsiveness — platform-wide sweep across all pages with proper KPI cards, filter dropdowns, action buttons, and table layouts on small screens"
             },
             {
                 "type": "improvement",
-                "text": "Edge middleware fast auth - skip cold start for unauthenticated users, root redirect moved to edge layer"
+                "text": "Edge middleware fast auth — skip cold start for unauthenticated users, root redirect moved to edge layer"
             },
             {
                 "type": "improvement",
-                "text": "Login page renders immediately - no longer blocks on branding API call"
+                "text": "Login page renders immediately — no longer blocks on branding API call"
             },
             {
                 "type": "improvement",
-                "text": "Page layout standardization - Automations, Intake Forms, and Bug Reports modernized to consistent layout pattern"
+                "text": "Page layout standardization — Automations, Intake Forms, and Bug Reports modernized to consistent layout pattern"
             },
             {
                 "type": "improvement",
-                "text": "ProjectSidebar nav grouping - organized into TASKS, PROJECT, and ADMIN sections with visual dividers"
+                "text": "ProjectSidebar nav grouping — organized into TASKS, PROJECT, and ADMIN sections with visual dividers"
             },
             {
                 "type": "improvement",
-                "text": "SVG icon migration - replaced all remaining emoji icons (CRM, locks, badges) with consistent SVG icons"
+                "text": "SVG icon migration — replaced all remaining emoji icons (CRM, locks, badges) with consistent SVG icons"
             },
             {
                 "type": "improvement",
-                "text": "Collapsed OrgSidebar dividers - visual separators between icon groups when sidebar is collapsed"
+                "text": "Collapsed OrgSidebar dividers — visual separators between icon groups when sidebar is collapsed"
             },
             {
                 "type": "improvement",
-                "text": "Ticket UI branding compliance - branded fonts, display preference support, and SLA audit fixes"
+                "text": "Ticket UI branding compliance — branded fonts, display preference support, and SLA audit fixes"
             },
             {
                 "type": "improvement",
-                "text": "Dark logo on auth pages - better contrast on dark backgrounds for login and signup"
+                "text": "Dark logo on auth pages — better contrast on dark backgrounds for login and signup"
             },
             {
                 "type": "improvement",
-                "text": "PWA skyline logo - new icon design with maskable variants to remove Chrome badge overlay on Android"
+                "text": "PWA skyline logo — new icon design with maskable variants to remove Chrome badge overlay on Android"
             },
             {
                 "type": "fix",
-                "text": "Stripe webhook notifications never fired - critical FK crash on audit log prevented all webhook-triggered notifications"
+                "text": "Stripe webhook notifications never fired — critical FK crash on audit log prevented all webhook-triggered notifications"
             },
             {
                 "type": "fix",
-                "text": "Connection pool exhaustion - lastActiveAt fire-and-forget updates causing deadlocks, fixed with 5s timeout and pool increase (2 → 5)"
+                "text": "Connection pool exhaustion — lastActiveAt fire-and-forget updates causing deadlocks, fixed with 5s timeout and pool increase (2 → 5)"
             },
             {
                 "type": "fix",
-                "text": "Login timeout - idle_in_transaction_session_timeout added to prevent abandoned transaction locks"
+                "text": "Login timeout — idle_in_transaction_session_timeout added to prevent abandoned transaction locks"
             },
             {
                 "type": "fix",
-                "text": "Timer vanishing on start - use mutation response instead of refetch to eliminate race conditions"
+                "text": "Timer vanishing on start — use mutation response instead of refetch to eliminate race conditions"
             },
             {
                 "type": "fix",
-                "text": "Timer widget positioning - now renders above chat bubble to prevent overlap"
+                "text": "Timer widget positioning — now renders above chat bubble to prevent overlap"
             },
             {
                 "type": "fix",
-                "text": "PWA navigation preload - cancelled preload causing false offline page on resume from screen lock"
+                "text": "PWA navigation preload — cancelled preload causing false offline page on resume from screen lock"
             },
             {
                 "type": "fix",
-                "text": "PWA HTML page caching reverted - was causing auth/session failures after login"
+                "text": "PWA HTML page caching reverted — was causing auth/session failures after login"
             },
             {
                 "type": "fix",
-                "text": "Financial data gating - Total Spent/Outstanding stripped from client insights for PM role, Activity Timeline invoice data gated behind canViewFinancials"
+                "text": "Financial data gating — Total Spent/Outstanding stripped from client insights for PM role, Activity Timeline invoice data gated behind canViewFinancials"
             },
             {
                 "type": "fix",
-                "text": "Tenant scoping - agencyId added to all Sprint 2 queries to prevent cross-tenant data access"
+                "text": "Tenant scoping — agencyId added to all Sprint 2 queries to prevent cross-tenant data access"
             },
             {
                 "type": "fix",
-                "text": "React hydration mismatches - fixed #418, #310 (Decimal object), viewMode localStorage read, and dashboard quote"
+                "text": "React hydration mismatches — fixed #418, #310 (Decimal object), viewMode localStorage read, and dashboard quote"
             },
             {
                 "type": "fix",
@@ -523,19 +1387,19 @@
             },
             {
                 "type": "fix",
-                "text": "Chat line breaks preserved - white-space: pre-wrap applied to message content"
+                "text": "Chat line breaks preserved — white-space: pre-wrap applied to message content"
             },
             {
                 "type": "fix",
-                "text": "System user ID lookups - replaced all userId: 'system' with real user lookups to prevent FK constraint violations"
+                "text": "System user ID lookups — replaced all userId: 'system' with real user lookups to prevent FK constraint violations"
             },
             {
                 "type": "fix",
-                "text": "Client Report milestone query - use COMPLETED status instead of nonexistent completedAt, correct field names"
+                "text": "Client Report milestone query — use COMPLETED status instead of nonexistent completedAt, correct field names"
             },
             {
                 "type": "fix",
-                "text": "MobileBottomNav clearance - fixed across 4 pages where fixed elements were overlapping the bottom navigation"
+                "text": "MobileBottomNav clearance — fixed across 4 pages where fixed elements were overlapping the bottom navigation"
             }
         ]
     },
@@ -543,115 +1407,115 @@
         "version": "8.6.0",
         "date": "2026-04-03",
         "title": "Project Sidebar, Task Lists, Messaging Upgrades & Column Resizing",
-        "summary": "Major update - project sidebar with collapsible task hierarchy tree, sections and lists with drag-and-drop reordering, 12+ messaging upgrades (floating chat widget, pinned messages, message search, forwarding, slash commands, personal notes), task column resizing with sticky frozen columns, project templates, URL unfurling, task bulk actions, and proposal auto-checkout with PDF export.",
+        "summary": "Major update — project sidebar with collapsible task hierarchy tree, sections and lists with drag-and-drop reordering, 12+ messaging upgrades (floating chat widget, pinned messages, message search, forwarding, slash commands, personal notes), task column resizing with sticky frozen columns, project templates, URL unfurling, task bulk actions, and proposal auto-checkout with PDF export.",
         "changes": [
             {
                 "type": "feature",
-                "text": "Project sidebar - collapsible sidebar with task hierarchy tree, section views, list navigation, project switcher, and URL state management"
+                "text": "Project sidebar — collapsible sidebar with task hierarchy tree, section views, list navigation, project switcher, and URL state management"
             },
             {
                 "type": "feature",
-                "text": "Task lists & sections - organize tasks into lists within sections, drag-and-drop reorder, cross-container drag from kanban/list view to sidebar lists"
+                "text": "Task lists & sections — organize tasks into lists within sections, drag-and-drop reorder, cross-container drag from kanban/list view to sidebar lists"
             },
             {
                 "type": "feature",
-                "text": "Floating chat widget - Messenger-style floating chat bubble with channel search, message actions, optimistic sending, and display preferences compliance"
+                "text": "Floating chat widget — Messenger-style floating chat bubble with channel search, message actions, optimistic sending, and display preferences compliance"
             },
             {
                 "type": "feature",
-                "text": "Message search - server-side full-text search across all channels with results list and jump-to-message"
+                "text": "Message search — server-side full-text search across all channels with results list and jump-to-message"
             },
             {
                 "type": "feature",
-                "text": "Pinned messages - pin important messages to channels for quick reference"
+                "text": "Pinned messages — pin important messages to channels for quick reference"
             },
             {
                 "type": "feature",
-                "text": "Message forwarding - forward messages to other channels via picker modal"
+                "text": "Message forwarding — forward messages to other channels via picker modal"
             },
             {
                 "type": "feature",
-                "text": "Slash command entity mentions - /task, /project, /org, /proposal commands to link entities in chat"
+                "text": "Slash command entity mentions — /task, /project, /org, /proposal commands to link entities in chat"
             },
             {
                 "type": "feature",
-                "text": "Personal notes per channel - private notes with RichTextEditor, per-channel storage, and confirm-before-clear"
+                "text": "Personal notes per channel — private notes with RichTextEditor, per-channel storage, and confirm-before-clear"
             },
             {
                 "type": "feature",
-                "text": "Notification sound & mute toggle - audio alerts for new messages with per-channel mute control"
+                "text": "Notification sound & mute toggle — audio alerts for new messages with per-channel mute control"
             },
             {
                 "type": "feature",
-                "text": "Channel info side-drawer - unified channel info panel with member list, accessible via ⓘ button"
+                "text": "Channel info side-drawer — unified channel info panel with member list, accessible via ⓘ button"
             },
             {
                 "type": "feature",
-                "text": "Task column resizing - drag column headers to resize widths with per-group independent sizing and localStorage persistence"
+                "text": "Task column resizing — drag column headers to resize widths with per-group independent sizing and localStorage persistence"
             },
             {
                 "type": "feature",
-                "text": "Sticky frozen columns - drag handle, checkbox, and title columns stay fixed during horizontal scroll with shadow indicator"
+                "text": "Sticky frozen columns — drag handle, checkbox, and title columns stay fixed during horizontal scroll with shadow indicator"
             },
             {
                 "type": "feature",
-                "text": "Task bulk action bar - multi-select tasks with floating action bar for bulk status change, assignment, priority, and deletion"
+                "text": "Task bulk action bar — multi-select tasks with floating action bar for bulk status change, assignment, priority, and deletion"
             },
             {
                 "type": "feature",
-                "text": "Project templates - save and reuse project structures with task lists, sections, and custom statuses for consistent project setup"
+                "text": "Project templates — save and reuse project structures with task lists, sections, and custom statuses for consistent project setup"
             },
             {
                 "type": "feature",
-                "text": "URL unfurling - link preview cards with title, description, and thumbnail for URLs shared in chat and rich text editors"
+                "text": "URL unfurling — link preview cards with title, description, and thumbnail for URLs shared in chat and rich text editors"
             },
             {
                 "type": "feature",
-                "text": "Proposal auto-checkout - automatic Stripe checkout on proposal acceptance with deferred service provisioning"
+                "text": "Proposal auto-checkout — automatic Stripe checkout on proposal acceptance with deferred service provisioning"
             },
             {
                 "type": "feature",
-                "text": "Proposal PDF - download, print, and email proposals as PDF with smart date labels, recurring badges, and cursive signature font"
+                "text": "Proposal PDF — download, print, and email proposals as PDF with smart date labels, recurring badges, and cursive signature font"
             },
             {
                 "type": "feature",
-                "text": "Proposal auto-save - optimistic debounced auto-save in proposal builder with visual save indicator"
+                "text": "Proposal auto-save — optimistic debounced auto-save in proposal builder with visual save indicator"
             },
             {
                 "type": "feature",
-                "text": "11 proposal transactional emails - dedicated email templates for sent, viewed, accepted, declined, expired, counter-proposal, review, and reminder events"
+                "text": "11 proposal transactional emails — dedicated email templates for sent, viewed, accepted, declined, expired, counter-proposal, review, and reminder events"
             },
             {
                 "type": "feature",
-                "text": "HIDDEN service visibility - mark service templates as internal-only, invisible on the public catalog"
+                "text": "HIDDEN service visibility — mark service templates as internal-only, invisible on the public catalog"
             },
             {
                 "type": "feature",
-                "text": "Dashboard lifetime filter - view all-time KPI stats with new Lifetime period option"
+                "text": "Dashboard lifetime filter — view all-time KPI stats with new Lifetime period option"
             },
             {
                 "type": "feature",
-                "text": "Auto-linkify URLs - URLs in chat messages are automatically converted to clickable links"
+                "text": "Auto-linkify URLs — URLs in chat messages are automatically converted to clickable links"
             },
             {
                 "type": "improvement",
-                "text": "Project name initials - replaced project lead avatar with project name initials and hashed accent colors for consistent project identification"
+                "text": "Project name initials — replaced project lead avatar with project name initials and hashed accent colors for consistent project identification"
             },
             {
                 "type": "improvement",
-                "text": "Sidebar collapse/expand - single chevron toggle in header, hidden back-to-projects link when collapsed, standardized 56px rail width"
+                "text": "Sidebar collapse/expand — single chevron toggle in header, hidden back-to-projects link when collapsed, standardized 56px rail width"
             },
             {
                 "type": "improvement",
-                "text": "Configurable invoice defaults - set default payment terms, notes, and footer text in branding settings for all new invoices"
+                "text": "Configurable invoice defaults — set default payment terms, notes, and footer text in branding settings for all new invoices"
             },
             {
                 "type": "improvement",
-                "text": "Cross-section list dragging - drag lists between sections in the project sidebar"
+                "text": "Cross-section list dragging — drag lists between sections in the project sidebar"
             },
             {
                 "type": "fix",
-                "text": "Org-role users seeing 0 projects - fixed project query scoping for Organization Owner/Admin/Member roles"
+                "text": "Org-role users seeing 0 projects — fixed project query scoping for Organization Owner/Admin/Member roles"
             },
             {
                 "type": "fix",
@@ -663,7 +1527,7 @@
             },
             {
                 "type": "fix",
-                "text": "YouTube/Vimeo embeds - added to CSP frame-src for video embed support"
+                "text": "YouTube/Vimeo embeds — added to CSP frame-src for video embed support"
             },
             {
                 "type": "fix",
@@ -671,7 +1535,7 @@
             },
             {
                 "type": "fix",
-                "text": "DnD conflict resolution - fixed dnd-kit vs native drag conflicts for task and list dragging"
+                "text": "DnD conflict resolution — fixed dnd-kit vs native drag conflicts for task and list dragging"
             }
         ]
     },
@@ -683,43 +1547,43 @@
         "changes": [
             {
                 "type": "feature",
-                "text": "Keyboard shortcuts expanded - added shortcuts to Projects, Invoices, and Organizations pages with G→O quick navigation"
+                "text": "Keyboard shortcuts expanded — added shortcuts to Projects, Invoices, and Organizations pages with G→O quick navigation"
             },
             {
                 "type": "feature",
-                "text": "File details panel - view file metadata, download history, and tracking in the file manager"
+                "text": "File details panel — view file metadata, download history, and tracking in the file manager"
             },
             {
                 "type": "feature",
-                "text": "File Browser Picker - browse and select from existing uploaded files (owner-only)"
+                "text": "File Browser Picker — browse and select from existing uploaded files (owner-only)"
             },
             {
                 "type": "feature",
-                "text": "File manager bulk actions - floating action bar for multi-select file operations"
+                "text": "File manager bulk actions — floating action bar for multi-select file operations"
             },
             {
                 "type": "improvement",
-                "text": "PM financial data gating - hide financial KPIs, revenue columns, invoices tab, time tracking data, and Generate Invoice button from PM/Team Member roles across dashboard, reports, projects, and organizations pages"
+                "text": "PM financial data gating — hide financial KPIs, revenue columns, invoices tab, time tracking data, and Generate Invoice button from PM/Team Member roles across dashboard, reports, projects, and organizations pages"
             },
             {
                 "type": "improvement",
-                "text": "Backend time entry filtering - enforce server-side filtering for non-financial roles to prevent data leaks"
+                "text": "Backend time entry filtering — enforce server-side filtering for non-financial roles to prevent data leaks"
             },
             {
                 "type": "improvement",
-                "text": "PM team management restricted - removed MANAGE_TEAM_MEMBERS from PM role defaults"
+                "text": "PM team management restricted — removed MANAGE_TEAM_MEMBERS from PM role defaults"
             },
             {
                 "type": "improvement",
-                "text": "PM/Team Member own-invoice access - PMs and Team Members can only view invoices they personally created"
+                "text": "PM/Team Member own-invoice access — PMs and Team Members can only view invoices they personally created"
             },
             {
                 "type": "improvement",
-                "text": "Role rename - Owner → Agency Owner, Team Member → Agency Member for clarity"
+                "text": "Role rename — Owner → Agency Owner, Team Member → Agency Member for clarity"
             },
             {
                 "type": "improvement",
-                "text": "CSS architecture - split features.css (5,951 lines) into 7 focused domain-specific stylesheets"
+                "text": "CSS architecture — split features.css (5,951 lines) into 7 focused domain-specific stylesheets"
             },
             {
                 "type": "improvement",
@@ -727,15 +1591,15 @@
             },
             {
                 "type": "improvement",
-                "text": "Email branding - role-aware wording, enriched digests, and consistent proposal email formatting"
+                "text": "Email branding — role-aware wording, enriched digests, and consistent proposal email formatting"
             },
             {
                 "type": "fix",
-                "text": "Signed URL expiry breaking avatars and branding images - switched to permanent public URLs"
+                "text": "Signed URL expiry breaking avatars and branding images — switched to permanent public URLs"
             },
             {
                 "type": "fix",
-                "text": "Renewals cron now supports all Stripe payment method types (card, link, etc.) - not just card"
+                "text": "Renewals cron now supports all Stripe payment method types (card, link, etc.) — not just card"
             },
             {
                 "type": "fix",
@@ -743,11 +1607,11 @@
             },
             {
                 "type": "fix",
-                "text": "Chat digest emails - only notify about NEW messages since last digest, fixed dedup and subject count"
+                "text": "Chat digest emails — only notify about NEW messages since last digest, fixed dedup and subject count"
             },
             {
                 "type": "fix",
-                "text": "Task assignment email refactor - moved to server-side fire-at-assignment, prevents duplicate emails, respects user email preferences"
+                "text": "Task assignment email refactor — moved to server-side fire-at-assignment, prevents duplicate emails, respects user email preferences"
             },
             {
                 "type": "fix",
@@ -755,7 +1619,7 @@
             },
             {
                 "type": "fix",
-                "text": "Org owner can now view invoices correctly - fixed requireAnyPermission OR logic"
+                "text": "Org owner can now view invoices correctly — fixed requireAnyPermission OR logic"
             },
             {
                 "type": "fix",
@@ -763,7 +1627,7 @@
             },
             {
                 "type": "fix",
-                "text": "Workload view filtered to agency staff only - org-role members excluded"
+                "text": "Workload view filtered to agency staff only — org-role members excluded"
             },
             {
                 "type": "fix",
@@ -771,11 +1635,11 @@
             },
             {
                 "type": "fix",
-                "text": "OverviewTab audit - pinned notes priority, field dropdowns, and other corrections"
+                "text": "OverviewTab audit — pinned notes priority, field dropdowns, and other corrections"
             },
             {
                 "type": "fix",
-                "text": "Chat digest cron SQL error - ungrouped column in subquery"
+                "text": "Chat digest cron SQL error — ungrouped column in subquery"
             },
             {
                 "type": "fix",
@@ -806,52 +1670,52 @@
     {
         "version": "8.5.0",
         "date": "2026-03-23",
-        "title": "Proposals - Block-Based Proposal Builder & Client Delivery",
-        "summary": "Complete proposal management system - create professional proposals with an 18-block visual builder, send to clients for review, track views and engagement, accept signatures, and convert accepted proposals to projects or invoices.",
+        "title": "Proposals — Block-Based Proposal Builder & Client Delivery",
+        "summary": "Complete proposal management system — create professional proposals with an 18-block visual builder, send to clients for review, track views and engagement, accept signatures, and convert accepted proposals to projects or invoices.",
         "changes": [
             {
                 "type": "feature",
-                "text": "Proposal builder - drag-and-drop block editor with 18 content types: headings, rich text, images, pricing tables, deliverables, timeline, terms, signature, testimonials, case studies, attachments, video embeds, team bios, and interactive pricing configurator"
+                "text": "Proposal builder — drag-and-drop block editor with 18 content types: headings, rich text, images, pricing tables, deliverables, timeline, terms, signature, testimonials, case studies, attachments, video embeds, team bios, and interactive pricing configurator"
             },
             {
                 "type": "feature",
-                "text": "Proposal lifecycle - full status workflow from Draft → Pending Review → Sent → Viewed → Accepted/Declined/Expired with withdraw, revise, and counter-proposal support"
+                "text": "Proposal lifecycle — full status workflow from Draft → Pending Review → Sent → Viewed → Accepted/Declined/Expired with withdraw, revise, and counter-proposal support"
             },
             {
                 "type": "feature",
-                "text": "Client acceptance - clients can review proposals via a branded public share link, accept with e-signature, decline with reason, or submit counter-proposals"
+                "text": "Client acceptance — clients can review proposals via a branded public share link, accept with e-signature, decline with reason, or submit counter-proposals"
             },
             {
                 "type": "feature",
-                "text": "Proposal-to-project/invoice conversion - convert accepted proposals to projects, invoices, or both with a single click"
+                "text": "Proposal-to-project/invoice conversion — convert accepted proposals to projects, invoices, or both with a single click"
             },
             {
                 "type": "feature",
-                "text": "Proposal analytics - track view counts, unique viewers, average view duration, completion rate, device breakdown, and time-to-decision"
+                "text": "Proposal analytics — track view counts, unique viewers, average view duration, completion rate, device breakdown, and time-to-decision"
             },
             {
                 "type": "feature",
-                "text": "Internal review workflow - submit proposals for team review before sending, with approve/reject feedback loop"
+                "text": "Internal review workflow — submit proposals for team review before sending, with approve/reject feedback loop"
             },
             {
                 "type": "feature",
-                "text": "Version history - track changes across proposal revisions with total difference comparison"
+                "text": "Version history — track changes across proposal revisions with total difference comparison"
             },
             {
                 "type": "feature",
-                "text": "Proposal templates - save and reuse proposal structures for consistent client communications"
+                "text": "Proposal templates — save and reuse proposal structures for consistent client communications"
             },
             {
                 "type": "improvement",
-                "text": "Proposals tab on organization detail page - view all proposals for a client with status, amount, and quick-create button"
+                "text": "Proposals tab on organization detail page — view all proposals for a client with status, amount, and quick-create button"
             },
             {
                 "type": "improvement",
-                "text": "Proposal notifications - new 'Proposal activity' category in notification settings for sent, viewed, accepted, declined, and expired events"
+                "text": "Proposal notifications — new 'Proposal activity' category in notification settings for sent, viewed, accepted, declined, and expired events"
             },
             {
                 "type": "fix",
-                "text": "Fixed organization list not loading in create proposal modal - limit parameter exceeded backend maximum"
+                "text": "Fixed organization list not loading in create proposal modal — limit parameter exceeded backend maximum"
             }
         ]
     },
@@ -863,75 +1727,75 @@
         "changes": [
             {
                 "type": "feature",
-                "text": "⌘K Command Palette - universal search across pages, tasks, projects, invoices, and settings with instant navigation"
+                "text": "⌘K Command Palette — universal search across pages, tasks, projects, invoices, and settings with instant navigation"
             },
             {
                 "type": "feature",
-                "text": "Keyboard shortcuts - J/K to navigate lists, X to complete tasks, E to edit, G→ for quick navigation, ⌘⇧N new task, ⌘D duplicate, ⌘\\\\ toggle sidebar"
+                "text": "Keyboard shortcuts — J/K to navigate lists, X to complete tasks, E to edit, G→ for quick navigation, ⌘⇧N new task, ⌘D duplicate, ⌘\\\\ toggle sidebar"
             },
             {
                 "type": "feature",
-                "text": "Shortcuts help overlay - press ? to see all available shortcuts for your role, with OS-aware modifier keys (⌘ on Mac, Ctrl+ on Windows)"
+                "text": "Shortcuts help overlay — press ? to see all available shortcuts for your role, with OS-aware modifier keys (⌘ on Mac, Ctrl+ on Windows)"
             },
             {
                 "type": "feature",
-                "text": "Partial payments - accept and track multiple partial payments per invoice with running balance"
+                "text": "Partial payments — accept and track multiple partial payments per invoice with running balance"
             },
             {
                 "type": "feature",
-                "text": "Generate invoice from time entries - convert tracked project time into invoice line items"
+                "text": "Generate invoice from time entries — convert tracked project time into invoice line items"
             },
             {
                 "type": "feature",
-                "text": "PM & Team Member invoice access - can create invoices and view only the ones they personally created"
+                "text": "PM & Team Member invoice access — can create invoices and view only the ones they personally created"
             },
             {
                 "type": "feature",
-                "text": "Timer controls in project header - Start, Pause, and Stop buttons directly on project pages with budget integration"
+                "text": "Timer controls in project header — Start, Pause, and Stop buttons directly on project pages with budget integration"
             },
             {
                 "type": "feature",
-                "text": "Email-first guest checkout - enter email, get matched to existing account or continue as guest"
+                "text": "Email-first guest checkout — enter email, get matched to existing account or continue as guest"
             },
             {
                 "type": "feature",
-                "text": "Inline login on checkout - existing members can log in without leaving the checkout page, with seamless cart transfer"
+                "text": "Inline login on checkout — existing members can log in without leaving the checkout page, with seamless cart transfer"
             },
             {
                 "type": "feature",
-                "text": "Intake form reminders - progressive nudges for pending submissions with in-page popup and dashboard alerts"
+                "text": "Intake form reminders — progressive nudges for pending submissions with in-page popup and dashboard alerts"
             },
             {
                 "type": "feature",
-                "text": "Intake form submission tracking - see which buyers have completed their forms in the sales tracker"
+                "text": "Intake form submission tracking — see which buyers have completed their forms in the sales tracker"
             },
             {
                 "type": "feature",
-                "text": "Slack integration - receive notifications in Slack channels with rich formatting"
+                "text": "Slack integration — receive notifications in Slack channels with rich formatting"
             },
             {
                 "type": "feature",
-                "text": "Auto-create messaging channel - optionally create a conversation channel when a service is purchased"
+                "text": "Auto-create messaging channel — optionally create a conversation channel when a service is purchased"
             },
             {
                 "type": "feature",
-                "text": "Deferred task creation - enter a title before the task is saved (no more blank tasks)"
+                "text": "Deferred task creation — enter a title before the task is saved (no more blank tasks)"
             },
             {
                 "type": "feature",
-                "text": "Custom task status colors - pick colors for task statuses in the status manager"
+                "text": "Custom task status colors — pick colors for task statuses in the status manager"
             },
             {
                 "type": "feature",
-                "text": "Configurable task list columns - choose which columns appear in task list view"
+                "text": "Configurable task list columns — choose which columns appear in task list view"
             },
             {
                 "type": "feature",
-                "text": "Font size & UI density preferences - customize text size and interface spacing in Settings"
+                "text": "Font size & UI density preferences — customize text size and interface spacing in Settings"
             },
             {
                 "type": "feature",
-                "text": "Delete comments - agency owners and admins can delete task comments"
+                "text": "Delete comments — agency owners and admins can delete task comments"
             },
             {
                 "type": "improvement",
@@ -951,7 +1815,7 @@
             },
             {
                 "type": "improvement",
-                "text": "Agency user sidebar menu - Documentation, Help, and Logout grouped in a popover"
+                "text": "Agency user sidebar menu — Documentation, Help, and Logout grouped in a popover"
             },
             {
                 "type": "fix",
@@ -1011,31 +1875,31 @@
         "changes": [
             {
                 "type": "feature",
-                "text": "Server-side branding cache - branding data cached with 5-min TTL and tag-based invalidation, eliminating redundant DB lookups on every page load"
+                "text": "Server-side branding cache — branding data cached with 5-min TTL and tag-based invalidation, eliminating redundant DB lookups on every page load"
             },
             {
                 "type": "improvement",
-                "text": "Organization page modularized - split into 6 focused tab components (Overview, Notes, Communications, Documents, Settings, Contacts) for faster rendering"
+                "text": "Organization page modularized — split into 6 focused tab components (Overview, Notes, Communications, Documents, Settings, Contacts) for faster rendering"
             },
             {
                 "type": "improvement",
-                "text": "Component architecture overhaul - icons, project tabs, service builder, and intake form builder split into focused modules for better code organization"
+                "text": "Component architecture overhaul — icons, project tabs, service builder, and intake form builder split into focused modules for better code organization"
             },
             {
                 "type": "improvement",
-                "text": "Service list pagination - service queries now bounded to prevent slow unbounded fetches on large catalogs"
+                "text": "Service list pagination — service queries now bounded to prevent slow unbounded fetches on large catalogs"
             },
             {
                 "type": "improvement",
-                "text": "~300KB bundle reduction - jsPDF dynamically imported only when generating invoice PDFs instead of loaded on every page"
+                "text": "~300KB bundle reduction — jsPDF dynamically imported only when generating invoice PDFs instead of loaded on every page"
             },
             {
                 "type": "improvement",
-                "text": "3 composite database indexes - Task (assignee + status), Notification (user + read state), OrgService (org + status) for faster filtered queries"
+                "text": "3 composite database indexes — Task (assignee + status), Notification (user + read state), OrgService (org + status) for faster filtered queries"
             },
             {
                 "type": "improvement",
-                "text": "Task status config caching - lookups now use server-side cache with tag-based invalidation instead of per-request DB queries"
+                "text": "Task status config caching — lookups now use server-side cache with tag-based invalidation instead of per-request DB queries"
             }
         ]
     },
@@ -1047,31 +1911,31 @@
         "changes": [
             {
                 "type": "feature",
-                "text": "Digital Products Sales Tracker - dedicated page with MRR, revenue, active sales, and churn stats cards, status filter pills, search, and sortable table (A-Z/Z-A on all 7 columns)"
+                "text": "Digital Products Sales Tracker — dedicated page with MRR, revenue, active sales, and churn stats cards, status filter pills, search, and sortable table (A-Z/Z-A on all 7 columns)"
             },
             {
                 "type": "feature",
-                "text": "Sale Detail Panel - slide-out drawer for managing digital product sales: change status, fulfillment, dates (styled DatePicker), auto-renew toggle, internal notes, intake form display, and sale timeline"
+                "text": "Sale Detail Panel — slide-out drawer for managing digital product sales: change status, fulfillment, dates (styled DatePicker), auto-renew toggle, internal notes, intake form display, and sale timeline"
             },
             {
                 "type": "feature",
-                "text": "Invoice PDF attachment - emails now include a proper PDF invoice instead of an HTML file, generated via jsPDF with accurate layout matching the print template"
+                "text": "Invoice PDF attachment — emails now include a proper PDF invoice instead of an HTML file, generated via jsPDF with accurate layout matching the print template"
             },
             {
                 "type": "feature",
-                "text": "Styled confirmation dialogs - replaced all native browser confirm() prompts with a polished modal component across the entire app"
+                "text": "Styled confirmation dialogs — replaced all native browser confirm() prompts with a polished modal component across the entire app"
             },
             {
                 "type": "feature",
-                "text": "Organization self-service member management - org owners can now invite, edit roles, and remove their own team members"
+                "text": "Organization self-service member management — org owners can now invite, edit roles, and remove their own team members"
             },
             {
                 "type": "feature",
-                "text": "Chat member panel - view channel members in messaging, with org contacts auto-joined to project channels on link"
+                "text": "Chat member panel — view channel members in messaging, with org contacts auto-joined to project channels on link"
             },
             {
                 "type": "feature",
-                "text": "Multi-page invoice preview - InvoicePreview now shows page break indicators for long invoices and scales to 1:1 match with the print version"
+                "text": "Multi-page invoice preview — InvoicePreview now shows page break indicators for long invoices and scales to 1:1 match with the print version"
             },
             {
                 "type": "feature",
@@ -1079,7 +1943,7 @@
             },
             {
                 "type": "improvement",
-                "text": "Internal note toggle hidden from organization users - only agency staff can see the internal note option in messaging"
+                "text": "Internal note toggle hidden from organization users — only agency staff can see the internal note option in messaging"
             },
             {
                 "type": "improvement",
@@ -1087,11 +1951,11 @@
             },
             {
                 "type": "improvement",
-                "text": "Invoice signature field and logo positioning - logo moved to billed-from position, signature line added to preview and print"
+                "text": "Invoice signature field and logo positioning — logo moved to billed-from position, signature line added to preview and print"
             },
             {
                 "type": "fix",
-                "text": "Organization page tabs no longer invisible - fixed min-height and CSS scoping issues"
+                "text": "Organization page tabs no longer invisible — fixed min-height and CSS scoping issues"
             },
             {
                 "type": "fix",
@@ -1107,7 +1971,7 @@
             },
             {
                 "type": "fix",
-                "text": "PDF logo format - WebP and SVG logos automatically converted to PNG for PDF compatibility"
+                "text": "PDF logo format — WebP and SVG logos automatically converted to PNG for PDF compatibility"
             },
             {
                 "type": "fix",
@@ -1119,67 +1983,67 @@
         "version": "8.1.0",
         "date": "2026-03-10",
         "title": "Live Messaging, Reactions, Read Receipts & Real-Time UX",
-        "summary": "Complete real-time messaging system - live chat via Pusher Channels, message reactions & thread replies, Facebook-style read receipts, typing indicators, optimistic message sending, unread badges (sidebar + favicon dot), inline DM search, notification grouping, settings search, reports UX upgrade, and mobile responsive layouts.",
+        "summary": "Complete real-time messaging system — live chat via Pusher Channels, message reactions & thread replies, Facebook-style read receipts, typing indicators, optimistic message sending, unread badges (sidebar + favicon dot), inline DM search, notification grouping, settings search, reports UX upgrade, and mobile responsive layouts.",
         "changes": [
             {
                 "type": "feature",
-                "text": "Live Messaging (Phases 1–8) - real-time chat via Pusher Channels with private/presence channels, channel sync, DM finder, message retention cron, chat digest emails, plan gating, and 90-day retention"
+                "text": "Live Messaging (Phases 1–8) — real-time chat via Pusher Channels with private/presence channels, channel sync, DM finder, message retention cron, chat digest emails, plan gating, and 90-day retention"
             },
             {
                 "type": "feature",
-                "text": "Message reactions - emoji reaction bar with one-per-user swap logic, hover action bar (😊 react, ↩️ reply, ⋮ more), and click-to-open emoji picker"
+                "text": "Message reactions — emoji reaction bar with one-per-user swap logic, hover action bar (😊 react, ↩️ reply, ⋮ more), and click-to-open emoji picker"
             },
             {
                 "type": "feature",
-                "text": "Thread replies - reply-to with swipe gesture, reply preview in chat, and CHAT_REPLY notifications"
+                "text": "Thread replies — reply-to with swipe gesture, reply preview in chat, and CHAT_REPLY notifications"
             },
             {
                 "type": "feature",
-                "text": "Facebook-style read receipts - tiny avatar circles at bottom-right of your sent messages showing who's seen them, readReceipts tRPC query with 10s polling"
+                "text": "Facebook-style read receipts — tiny avatar circles at bottom-right of your sent messages showing who's seen them, readReceipts tRPC query with 10s polling"
             },
             {
                 "type": "feature",
-                "text": "Typing indicator - 'Name is typing...' with animated dots, client-typing Pusher events with 2s throttle, auto-clear after 3s"
+                "text": "Typing indicator — 'Name is typing...' with animated dots, client-typing Pusher events with 2s throttle, auto-clear after 3s"
             },
             {
                 "type": "feature",
-                "text": "Optimistic message sending - messages appear instantly (opacity 0.6), matched by clientId on server confirmation, ~200ms perceived send time"
+                "text": "Optimistic message sending — messages appear instantly (opacity 0.6), matched by clientId on server confirmation, ~200ms perceived send time"
             },
             {
                 "type": "feature",
-                "text": "Favicon unread dot - branded primary-color dot overlay on tab favicon using 32×32 canvas, polls in background even when tab is inactive"
+                "text": "Favicon unread dot — branded primary-color dot overlay on tab favicon using 32×32 canvas, polls in background even when tab is inactive"
             },
             {
                 "type": "feature",
-                "text": "Sidebar unread badge - count pill next to Messages nav item (expanded: number badge, collapsed: dot), globalUnreadCount query with background polling"
+                "text": "Sidebar unread badge — count pill next to Messages nav item (expanded: number badge, collapsed: dot), globalUnreadCount query with background polling"
             },
             {
                 "type": "feature",
-                "text": "Inline DM search - replaced '+New DM' button with search box that filters existing channels and shows DM candidates"
+                "text": "Inline DM search — replaced '+New DM' button with search box that filters existing channels and shows DM candidates"
             },
             {
                 "type": "feature",
-                "text": "@mention autocomplete - type @ in chat to see org member suggestions with avatar and name"
+                "text": "@mention autocomplete — type @ in chat to see org member suggestions with avatar and name"
             },
             {
                 "type": "feature",
-                "text": "Drag-and-drop file uploads - drop files anywhere in the chat area to attach"
+                "text": "Drag-and-drop file uploads — drop files anywhere in the chat area to attach"
             },
             {
                 "type": "feature",
-                "text": "Settings search - deep keyword search across 13 settings pages with 200+ terms, flash-highlight on navigate, collapsible plan table"
+                "text": "Settings search — deep keyword search across 13 settings pages with 200+ terms, flash-highlight on navigate, collapsible plan table"
             },
             {
                 "type": "feature",
-                "text": "Reports page UX upgrade - tooltips, data caching, CSV export, KPI trends"
+                "text": "Reports page UX upgrade — tooltips, data caching, CSV export, KPI trends"
             },
             {
                 "type": "feature",
-                "text": "Mobile responsive CSS - kanban board, filter bar, and table layouts adapt to small screens"
+                "text": "Mobile responsive CSS — kanban board, filter bar, and table layouts adapt to small screens"
             },
             {
                 "type": "feature",
-                "text": "Integrations hub - refactored sub-pages pattern for Stripe and Slack integrations with search routing"
+                "text": "Integrations hub — refactored sub-pages pattern for Stripe and Slack integrations with search routing"
             },
             {
                 "type": "feature",
@@ -1187,35 +2051,35 @@
             },
             {
                 "type": "improvement",
-                "text": "Fire-and-forget message send - notifications, Pusher broadcast, and unread updates run in background for instant response"
+                "text": "Fire-and-forget message send — notifications, Pusher broadcast, and unread updates run in background for instant response"
             },
             {
                 "type": "improvement",
-                "text": "Notification grouping - CHAT_REPLY and CHAT_REACTION now grouped by type + same day (batch threshold ≥2)"
+                "text": "Notification grouping — CHAT_REPLY and CHAT_REACTION now grouped by type + same day (batch threshold ≥2)"
             },
             {
                 "type": "improvement",
-                "text": "Auto-focus message input - editor focuses on channel load and reply click for instant typing"
+                "text": "Auto-focus message input — editor focuses on channel load and reply click for instant typing"
             },
             {
                 "type": "improvement",
-                "text": "Bell notification deep links - clicking a chat mention notification navigates directly to the mentioned channel"
+                "text": "Bell notification deep links — clicking a chat mention notification navigates directly to the mentioned channel"
             },
             {
                 "type": "fix",
-                "text": "Fix React hooks violation - globalUnreadCount query moved before early return in Sidebar (rules of hooks)"
+                "text": "Fix React hooks violation — globalUnreadCount query moved before early return in Sidebar (rules of hooks)"
             },
             {
                 "type": "fix",
-                "text": "Fix favicon distortion - use fixed 32×32 canvas to prevent SVG natural dimension stretch"
+                "text": "Fix favicon distortion — use fixed 32×32 canvas to prevent SVG natural dimension stretch"
             },
             {
                 "type": "fix",
-                "text": "Fix message order - newest messages now correctly at bottom, oldest at top"
+                "text": "Fix message order — newest messages now correctly at bottom, oldest at top"
             },
             {
                 "type": "fix",
-                "text": "Fix full page scroll on messages - constrain chat panel height"
+                "text": "Fix full page scroll on messages — constrain chat panel height"
             },
             {
                 "type": "fix",
@@ -1231,7 +2095,7 @@
             },
             {
                 "type": "fix",
-                "text": "Fix bubble squeeze - 65% max-width with proper action bar positioning"
+                "text": "Fix bubble squeeze — 65% max-width with proper action bar positioning"
             },
             {
                 "type": "fix",
@@ -1239,7 +2103,7 @@
             },
             {
                 "type": "fix",
-                "text": "Scope settings audit log by role - team members see only their own changes"
+                "text": "Scope settings audit log by role — team members see only their own changes"
             }
         ]
     },
