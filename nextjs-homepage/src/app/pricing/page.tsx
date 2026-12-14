@@ -374,6 +374,34 @@ export default function PricingPage() {
                 </table>
               </div>
             </div>
+
+            <div className="mt-8 bg-[#F8FAFC] border border-[#E2E8F0] rounded-2xl p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+              <div>
+                <h3 className="text-base font-bold text-[#0F172A]">
+                  Compare Flat Pricing vs. Per-Seat Platforms
+                </h3>
+                <p className="text-xs text-[#64748B] mt-1">
+                  See how Eidoncore&apos;s $0 / $29 / $79 flat tiers stack up against per-user agency tools.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2.5 text-xs font-semibold">
+                <Link href="/compare/productive/" className="px-3 py-1.5 rounded-lg bg-white border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors">
+                  vs Productive
+                </Link>
+                <Link href="/compare/scoro/" className="px-3 py-1.5 rounded-lg bg-white border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors">
+                  vs Scoro
+                </Link>
+                <Link href="/compare/teamwork/" className="px-3 py-1.5 rounded-lg bg-white border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors">
+                  vs Teamwork
+                </Link>
+                <Link href="/compare/clickup/" className="px-3 py-1.5 rounded-lg bg-white border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors">
+                  vs ClickUp
+                </Link>
+                <Link href="/compare/" className="px-3 py-1.5 rounded-lg bg-[#3F72AF]/10 border border-[#3F72AF]/20 text-[#3F72AF] hover:bg-[#3F72AF]/15 transition-colors inline-flex items-center gap-1">
+                  All Comparisons <ArrowRight size={12} />
+                </Link>
+              </div>
+            </div>
           </div>
         </section>
 

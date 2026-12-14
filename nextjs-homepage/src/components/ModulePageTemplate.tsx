@@ -21,6 +21,135 @@ import FAQSection from "@/components/FAQSection";
 import { getServiceSchema, getFAQSchema } from "@/lib/schema";
 import { Check, ArrowRight, Sparkles } from "lucide-react";
 
+const MODULE_CROSS_LINKS: Record<string, Array<{ label: string; href: string }>> = {
+  "ai workspace": [
+    { label: "Automations", href: "/automations/" },
+    { label: "Projects", href: "/projects/" },
+    { label: "MCP AI Workflows Guide", href: "/blog/mcp-ai-workflows-for-digital-agencies/" },
+    { label: "Integrations", href: "/integrations/" },
+  ],
+  "projects": [
+    { label: "Tasks & Kanban", href: "/tasks/" },
+    { label: "Client Portal", href: "/portal/" },
+    { label: "Invoicing", href: "/invoicing/" },
+    { label: "Scale Without Tool Sprawl", href: "/blog/how-to-scale-a-digital-agency-without-tool-sprawl/" },
+  ],
+  "tasks": [
+    { label: "Projects", href: "/projects/" },
+    { label: "Team Capacity", href: "/team/" },
+    { label: "Notifications", href: "/notifications/" },
+    { label: "Messaging", href: "/messaging/" },
+  ],
+  "crm": [
+    { label: "Proposals", href: "/proposals/" },
+    { label: "Intake Forms", href: "/intake-forms/" },
+    { label: "Client Portal", href: "/portal/" },
+    { label: "Automated Onboarding Guide", href: "/blog/automated-agency-onboarding-workflows/" },
+  ],
+  "invoicing": [
+    { label: "Proposals", href: "/proposals/" },
+    { label: "Reports & Intelligence", href: "/reports/" },
+    { label: "Digital Products", href: "/digital-products/" },
+    { label: "Flat Pricing", href: "/pricing/" },
+  ],
+  "services": [
+    { label: "Digital Products", href: "/digital-products/" },
+    { label: "Intake Forms", href: "/intake-forms/" },
+    { label: "Client Portal", href: "/portal/" },
+    { label: "Automated Onboarding Guide", href: "/blog/automated-agency-onboarding-workflows/" },
+  ],
+  "proposals": [
+    { label: "CRM", href: "/crm/" },
+    { label: "Invoicing", href: "/invoicing/" },
+    { label: "Intake Forms", href: "/intake-forms/" },
+    { label: "Automated Onboarding Guide", href: "/blog/automated-agency-onboarding-workflows/" },
+  ],
+  "client portal": [
+    { label: "White-Label & Domains", href: "/white-label/" },
+    { label: "Support Tickets", href: "/tickets/" },
+    { label: "Messaging", href: "/messaging/" },
+    { label: "White-Label Client Portal Guide", href: "/blog/white-label-client-portal-for-agencies/" },
+  ],
+  "automations": [
+    { label: "Intake Forms", href: "/intake-forms/" },
+    { label: "Notifications", href: "/notifications/" },
+    { label: "AI Workspace", href: "/ai-workspace/" },
+    { label: "Automated Onboarding Guide", href: "/blog/automated-agency-onboarding-workflows/" },
+  ],
+  "messaging": [
+    { label: "Client Portal", href: "/portal/" },
+    { label: "Notifications", href: "/notifications/" },
+    { label: "Files", href: "/files/" },
+    { label: "Support Tickets", href: "/tickets/" },
+  ],
+  "reports & intelligence": [
+    { label: "Executive Dashboard", href: "/dashboard/" },
+    { label: "Invoicing", href: "/invoicing/" },
+    { label: "Team Capacity", href: "/team/" },
+    { label: "Agency KPIs Guide", href: "/blog/important-agency-kpis-utilization-margin/" },
+  ],
+  "notifications": [
+    { label: "Messaging", href: "/messaging/" },
+    { label: "Automations", href: "/automations/" },
+    { label: "Support Tickets", href: "/tickets/" },
+    { label: "Client Portal", href: "/portal/" },
+  ],
+  "security": [
+    { label: "White-Label & Domains", href: "/white-label/" },
+    { label: "Client Portal", href: "/portal/" },
+    { label: "Files", href: "/files/" },
+    { label: "AI Workspace", href: "/ai-workspace/" },
+  ],
+  "team": [
+    { label: "Tasks & Kanban", href: "/tasks/" },
+    { label: "Reports & Intelligence", href: "/reports/" },
+    { label: "Projects", href: "/projects/" },
+    { label: "Agency KPIs Guide", href: "/blog/important-agency-kpis-utilization-margin/" },
+  ],
+  "files": [
+    { label: "Client Portal", href: "/portal/" },
+    { label: "Digital Products", href: "/digital-products/" },
+    { label: "Messaging", href: "/messaging/" },
+    { label: "Security", href: "/security/" },
+  ],
+  "intake forms": [
+    { label: "Automations", href: "/automations/" },
+    { label: "CRM", href: "/crm/" },
+    { label: "Offerings & Services", href: "/services/" },
+    { label: "Automated Onboarding Guide", href: "/blog/automated-agency-onboarding-workflows/" },
+  ],
+  "white-label": [
+    { label: "Client Portal", href: "/portal/" },
+    { label: "Offerings & Services", href: "/services/" },
+    { label: "Digital Products", href: "/digital-products/" },
+    { label: "White-Label Client Portal Guide", href: "/blog/white-label-client-portal-for-agencies/" },
+  ],
+  "digital products": [
+    { label: "Offerings & Services", href: "/services/" },
+    { label: "Files", href: "/files/" },
+    { label: "Invoicing", href: "/invoicing/" },
+    { label: "White-Label & Domains", href: "/white-label/" },
+  ],
+  "dashboard": [
+    { label: "Reports & Intelligence", href: "/reports/" },
+    { label: "Projects", href: "/projects/" },
+    { label: "Tasks & Kanban", href: "/tasks/" },
+    { label: "Agency KPIs Guide", href: "/blog/important-agency-kpis-utilization-margin/" },
+  ],
+  "integrations": [
+    { label: "Automations", href: "/automations/" },
+    { label: "AI Workspace", href: "/ai-workspace/" },
+    { label: "Invoicing", href: "/invoicing/" },
+    { label: "MCP AI Workflows Guide", href: "/blog/mcp-ai-workflows-for-digital-agencies/" },
+  ],
+  "support tickets": [
+    { label: "Client Portal", href: "/portal/" },
+    { label: "Messaging", href: "/messaging/" },
+    { label: "Notifications", href: "/notifications/" },
+    { label: "White-Label Client Portal Guide", href: "/blog/white-label-client-portal-for-agencies/" },
+  ],
+};
+
 export interface ModuleFeature {
   idx: string;
   eyebrow: string;
@@ -315,6 +444,42 @@ export default function ModulePageTemplate({
             </div>
           </section>
         )}
+
+        {/* Related Modules & Agency Guides */}
+        {(() => {
+          const related = MODULE_CROSS_LINKS[name.toLowerCase()] || [
+            { label: "All Features", href: "/features/" },
+            { label: "Flat Pricing", href: "/pricing/" },
+            { label: "Compare Platforms", href: "/compare/" },
+            { label: "Agency Playbook Blog", href: "/blog/" },
+          ];
+          return (
+            <section className="py-10 bg-[#F8FAFC] border-b border-[#E7E7EA]">
+              <div className="max-w-[1200px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <p className="text-xs font-mono uppercase tracking-wider text-[#64748B] font-semibold">
+                    Connected Workflows
+                  </p>
+                  <p className="text-sm font-bold text-[#0F172A] mt-0.5">
+                    Explore related modules &amp; agency guides
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-2.5">
+                  {related.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-[#E2E8F0] text-xs font-medium text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors"
+                    >
+                      <span>{item.label}</span>
+                      <ArrowRight size={12} />
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </section>
+          );
+        })()}
 
         {/* Testimonials */}
         <Testimonials />

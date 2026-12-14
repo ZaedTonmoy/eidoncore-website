@@ -243,6 +243,8 @@ export const siteContent = {
           { label: "Proposals", href: "/proposals/" },
           { label: "Automations", href: "/automations/" },
           { label: "Integrations", href: "/integrations/" },
+          { label: "White-Label", href: "/white-label/" },
+          { label: "Tickets", href: "/tickets/" },
         ],
       },
       {
