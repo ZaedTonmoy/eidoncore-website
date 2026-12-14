@@ -286,5 +286,9 @@
   "use-cases/video-production-studios": {
     "title": "EidonCore for Video Production Studios - Cut Reviews & Budgets",
     "description": "Coordinate pre-production, shoot budgets, contractor editors, cut approvals, and milestone invoicing in one studio OS."
+  },
+  "agency-cost-calculator": {
+    "title": "Agency Per-Seat vs Flat Pricing Calculator | EidonCore",
+    "description": "Calculate how much your digital agency saves with Eidoncore's flat pricing ($0, $29, $79) compared to per-seat tools like Productive, Scoro, and Teamwork."
   }
 }

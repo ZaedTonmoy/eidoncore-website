@@ -15,6 +15,7 @@ import AnimatedText from "@/components/AnimatedText";
 import AnimatedButton from "@/components/AnimatedButton";
 import SectionBadge from "@/components/SectionBadge";
 import JsonLd from "@/components/JsonLd";
+import AgencyCostCalculator from "@/components/AgencyCostCalculator";
 import { getPricingProductSchema } from "@/lib/schema";
 import { Check, X, Shield, Lock, Users, Zap, HelpCircle, ChevronDown, ArrowRight } from "lucide-react";
 
@@ -402,6 +403,13 @@ export default function PricingPage() {
                 </Link>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* Interactive Agency Seat-Cost Calculator */}
+        <section className="py-16 md:py-20 bg-[#F8FAFC] border-b border-[#E7E7EA]">
+          <div className="max-w-[1000px] mx-auto px-4 sm:px-6">
+            <AgencyCostCalculator compact />
           </div>
         </section>
 

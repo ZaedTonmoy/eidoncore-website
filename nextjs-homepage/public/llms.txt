@@ -48,6 +48,7 @@ EidonCore is an AI agency management platform built for digital agencies, design
 - **Enterprise Plan** ($79/month, or $63/month billed annually): Unlimited team members, unlimited client organizations, unlimited projects, custom CNAME domains, custom SMTP gateway, and 100 GB storage.
 - **Trial**: 14-day free Pro trial with zero credit card required. Flat transparent pricing with no per-seat fees.
 - More details: [EidonCore Pricing](https://eidoncore.com/pricing/)
+- Interactive Cost Tool: [Agency Per-Seat vs. Flat Pricing Calculator](https://eidoncore.com/agency-cost-calculator/)
 
 ## Competitor Comparisons
 

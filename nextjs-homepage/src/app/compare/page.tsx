@@ -336,6 +336,10 @@ export default function ComparePage() {
                   <Link href="/compare/teamwork/">EidonCore vs Teamwork.com</Link>
                   <ArrowRight size={12} />
                 </span>
+                <span className="px-3.5 py-2 rounded-lg border border-[#3F72AF]/30 bg-[#3F72AF]/5 text-[#3F72AF] hover:bg-[#3F72AF]/10 transition-colors inline-flex items-center gap-1">
+                  <Link href="/agency-cost-calculator/">Seat-Cost Calculator</Link>
+                  <ArrowRight size={12} />
+                </span>
                 <span className="px-3.5 py-2 rounded-lg border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1">
                   <Link href="/compare/suitedash/">EidonCore vs SuiteDash</Link>
                   <ArrowRight size={12} />
