@@ -35,6 +35,11 @@ EidonCore is an AI agency management platform built for digital agencies, design
 - [Marketing Agencies](https://eidoncore.com/use-cases/marketing-agencies/): Retainer budget burndown tracking, campaign deliverable schedules, and transparent client reporting.
 - [Consulting Firms](https://eidoncore.com/use-cases/consulting-firms/): Scope of work (SOW) proposals, multi-stakeholder billing, and executive client portals.
 - [Freelancers](https://eidoncore.com/use-cases/freelancers/): All-in-one business management replacing 5 separate apps with professional client-facing branding.
+- [SEO Agencies](https://eidoncore.com/use-cases/seo-agencies/): Monthly SEO retainers, automated reporting, and client deliverables in one portal.
+- [Social Media Agencies](https://eidoncore.com/use-cases/social-media-agencies/): Content approval workflows, retainer billing, and client messaging.
+- [Web Design Agencies](https://eidoncore.com/use-cases/web-design-agencies/): Milestone approvals, staging handoffs, and productized web design packages.
+- [Branding Agencies](https://eidoncore.com/use-cases/branding-agencies/): Brand guideline delivery, interactive proposals, and revision tracking.
+- [Video Production Studios](https://eidoncore.com/use-cases/video-production-studios/): Cut review approvals, milestone budgets, and large asset delivery.
 
 ## Plans & Pricing
 
@@ -54,9 +59,23 @@ EidonCore is an AI agency management platform built for digital agencies, design
 - [EidonCore vs Productive](https://eidoncore.com/compare/productive/): EidonCore offers flat pricing ($0/$29/$79) without per-seat fees, native white-label client portals, and 111+ MCP AI tools.
 - [EidonCore vs Scoro](https://eidoncore.com/compare/scoro/): EidonCore removes Scoro's 5-seat minimum and adds a custom-domain client portal and MCP AI Workspace.
 - [EidonCore vs Teamwork.com](https://eidoncore.com/compare/teamwork/): EidonCore pairs project delivery with native CRM, e-signature proposals, and flat team pricing.
+- [EidonCore vs ClickUp](https://eidoncore.com/compare/clickup/): Turnkey white-label client portals, proposals, and Stripe invoicing without per-seat fees.
+- [EidonCore vs Monday.com](https://eidoncore.com/compare/monday/): Eliminate per-seat bloat with native client portals, proposals, and recurring billing.
+- [EidonCore vs SuiteDash](https://eidoncore.com/compare/suitedash/): Modern client portal UI, 111+ MCP AI tools, and fast onboarding on flat pricing.
+- [EidonCore vs Plutio](https://eidoncore.com/compare/plutio/): 15 team members on $29/mo Pro, white-label CNAME portals, SLA ticketing, and MCP AI.
+- [EidonCore vs Agiled](https://eidoncore.com/compare/agiled/): Streamlined client portals, real-time messaging, productized storefronts, and MCP AI tools.
+- [EidonCore vs Nifty](https://eidoncore.com/compare/nifty/): Flat team pricing with white-label client portals, proposals, recurring Stripe billing, and CRM.
+- [Best AgencyHandy Alternatives](https://eidoncore.com/alternatives/agencyhandy/): Side-by-side roundup of top AgencyHandy alternatives for agencies.
+- [Best SuiteDash Alternatives](https://eidoncore.com/alternatives/suitedash/): Side-by-side roundup of modern SuiteDash alternatives for agencies.
+- [Best HoneyBook Alternatives](https://eidoncore.com/alternatives/honeybook/): Side-by-side roundup of agency-ready HoneyBook alternatives.
 
-## Documentation & Developer Resources
+## Documentation & Company Resources
 
+- [All Platform Features](https://eidoncore.com/features/): Complete overview of Eidoncore's 21 integrated agency modules.
+- [Interactive Product Demo](https://eidoncore.com/demo/): Hands-on walkthrough of client portals, projects, billing, and AI workflows.
+- [Frequently Asked Questions](https://eidoncore.com/faq/): Answers on plans, white-label portals, Stripe billing, security, and onboarding.
+- [Contact & Sales](https://eidoncore.com/contact/): Sales inquiries, enterprise demos, and customer support.
+- [Agency Partner Program](https://eidoncore.com/partners/): Refer agencies and earn recurring affiliate commissions.
 - [Documentation Hub](https://eidoncore.com/docs/): Complete feature setup guides, workspace configuration, and best practice playbooks.
 - [Developer API & Webhooks](https://eidoncore.com/developers/): REST API endpoints, webhook subscriptions, and MCP server schemas.
 - [Product Changelog](https://eidoncore.com/changelog/): Release notes, continuous feature additions, and platform updates.
