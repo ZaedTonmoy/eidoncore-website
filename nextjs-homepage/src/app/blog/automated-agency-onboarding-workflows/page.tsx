@@ -58,6 +58,21 @@ export default function AutomatedOnboardingWorkflowsPage() {
           href: "/blog/white-label-client-portal-for-agencies/",
           description: "Learn how to deliver a branded portal experience from day one.",
         },
+        {
+          label: "HoneyBook Alternatives",
+          href: "/alternatives/honeybook/",
+          description: "See how EidonCore scales beyond solo CRM and onboarding tools.",
+        },
+        {
+          label: "For Freelancers",
+          href: "/use-cases/freelancers/",
+          description: "Automate proposals, client onboarding, and invoicing on the Free plan.",
+        },
+        {
+          label: "For Branding Agencies",
+          href: "/use-cases/branding-agencies/",
+          description: "Run structured brand discovery, asset handoffs, and client sign-offs.",
+        },
       ]}
       faqs={[
         {

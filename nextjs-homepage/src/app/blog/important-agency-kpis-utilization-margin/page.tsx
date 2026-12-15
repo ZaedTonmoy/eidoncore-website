@@ -59,6 +59,16 @@ export default function ImportantAgencyKpisPage() {
           href: "/blog/how-to-scale-a-digital-agency-without-tool-sprawl/",
           description: "See how unifying your stack protects agency margins.",
         },
+        {
+          label: "For Social Media Agencies",
+          href: "/use-cases/social-media-agencies/",
+          description: "Track retainer profitability, content calendars, and team utilization.",
+        },
+        {
+          label: "For Video Production Studios",
+          href: "/use-cases/video-production-studios/",
+          description: "Monitor production milestones, budgets, and client review cycles.",
+        },
       ]}
       faqs={[
         {

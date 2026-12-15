@@ -60,6 +60,21 @@ export default function WhiteLabelClientPortalPage() {
           href: "/services/",
           description: "Let clients browse and order standardized service packages online.",
         },
+        {
+          label: "SuiteDash Alternatives",
+          href: "/alternatives/suitedash/",
+          description: "Compare modern white-label client portal alternatives to SuiteDash.",
+        },
+        {
+          label: "For Design Studios",
+          href: "/use-cases/design-studios/",
+          description: "Manage creative proofs, client feedback, and project delivery in one hub.",
+        },
+        {
+          label: "For Web Design Agencies",
+          href: "/use-cases/web-design-agencies/",
+          description: "Keep website launches, client approvals, and retainer tickets organized.",
+        },
       ]}
       faqs={[
         {

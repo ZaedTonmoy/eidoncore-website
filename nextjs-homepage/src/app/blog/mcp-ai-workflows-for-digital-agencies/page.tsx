@@ -60,6 +60,11 @@ export default function McpAiWorkflowsPage() {
           href: "/security/",
           description: "Learn how AES-256 encryption and row-level isolation protect agency data.",
         },
+        {
+          label: "For Development Agencies",
+          href: "/use-cases/development-agencies/",
+          description: "Connect engineering workflows, tickets, and MCP AI assistants in one workspace.",
+        },
       ]}
       faqs={[
         {

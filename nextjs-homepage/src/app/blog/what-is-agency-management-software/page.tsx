@@ -61,6 +61,21 @@ export default function WhatIsAgencyManagementSoftwarePage() {
           href: "/pricing/",
           description: "Start free or scale on Pro ($29/mo) and Enterprise ($79/mo) without per-seat fees.",
         },
+        {
+          label: "EidonCore vs Monday.com",
+          href: "/compare/monday/",
+          description: "Compare agency-native workflows and flat pricing against Monday.com.",
+        },
+        {
+          label: "EidonCore vs Nifty",
+          href: "/compare/nifty/",
+          description: "See how EidonCore's client portals and billing compare with Nifty.",
+        },
+        {
+          label: "For Consulting Firms",
+          href: "/use-cases/consulting-firms/",
+          description: "Streamline client engagements, retainers, and deliverables for consulting teams.",
+        },
       ]}
       faqs={[
         {

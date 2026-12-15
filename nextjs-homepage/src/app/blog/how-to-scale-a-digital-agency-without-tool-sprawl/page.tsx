@@ -60,6 +60,21 @@ export default function ScaleAgencyWithoutToolSprawlPage() {
           href: "/compare/productive/",
           description: "See how flat agency pricing compares against per-seat PSA tools.",
         },
+        {
+          label: "AgencyHandy Alternatives",
+          href: "/alternatives/agencyhandy/",
+          description: "Compare unified agency operations and flat pricing against AgencyHandy.",
+        },
+        {
+          label: "For Marketing Agencies",
+          href: "/use-cases/marketing-agencies/",
+          description: "Coordinate multi-channel campaigns, client approvals, and retainer billing.",
+        },
+        {
+          label: "For SEO Agencies",
+          href: "/use-cases/seo-agencies/",
+          description: "Standardize recurring SEO deliverables, client reporting, and capacity.",
+        },
       ]}
       faqs={[
         {

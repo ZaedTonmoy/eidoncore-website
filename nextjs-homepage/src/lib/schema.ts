@@ -45,6 +45,7 @@ export function getOrganizationSchema() {
     sameAs: [
       "https://www.crunchbase.com/organization/eidoncore",
       "https://wellfound.com/company/eidoncore",
+      "https://www.indiehackers.com/product/eidoncore",
       // Add official social handles once created:
       // "https://twitter.com/eidoncore",
       // "https://github.com/eidoncore",
