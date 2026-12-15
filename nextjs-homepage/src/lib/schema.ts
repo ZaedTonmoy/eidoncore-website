@@ -42,12 +42,14 @@ export function getOrganizationSchema() {
       "Model Context Protocol (MCP)",
       "AI Agency Workflows",
     ],
-    // Hidden until official social accounts are created:
-    // sameAs: [
-    //   "https://twitter.com/eidoncore",
-    //   "https://github.com/eidoncore",
-    //   "https://linkedin.com/company/eidoncore",
-    // ],
+    sameAs: [
+      "https://www.crunchbase.com/organization/eidoncore",
+      "https://wellfound.com/company/eidoncore",
+      // Add official social handles once created:
+      // "https://twitter.com/eidoncore",
+      // "https://github.com/eidoncore",
+      // "https://linkedin.com/company/eidoncore",
+    ],
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer support",
