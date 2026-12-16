@@ -109,7 +109,7 @@ export function getSoftwareApplicationSchema() {
       "@type": "AggregateOffer",
       priceCurrency: "USD",
       lowPrice: "0",
-      highPrice: "79",
+      highPrice: "199",
       offerCount: "3",
       offers: [
         {
@@ -125,7 +125,7 @@ export function getSoftwareApplicationSchema() {
         {
           "@type": "Offer",
           name: "Pro",
-          price: "29",
+          price: "79",
           priceCurrency: "USD",
           priceValidUntil: "2027-12-31",
           availability: "https://schema.org/InStock",
@@ -135,7 +135,7 @@ export function getSoftwareApplicationSchema() {
         {
           "@type": "Offer",
           name: "Enterprise",
-          price: "79",
+          price: "199",
           priceCurrency: "USD",
           priceValidUntil: "2027-12-31",
           availability: "https://schema.org/InStock",
@@ -250,7 +250,7 @@ export function getPricingProductSchema() {
       "@type": "AggregateOffer",
       priceCurrency: "USD",
       lowPrice: "0",
-      highPrice: "79",
+      highPrice: "199",
       offerCount: "3",
       offers: [
         {
@@ -266,22 +266,22 @@ export function getPricingProductSchema() {
         {
           "@type": "Offer",
           name: "Pro Plan",
-          price: "29",
-          priceCurrency: "USD",
-          priceValidUntil: "2027-12-31",
-          availability: "https://schema.org/InStock",
-          url: `${BASE_URL}/pricing/`,
-          description: "Flat $29/mo ($23/mo billed annually ($276/yr)) for 15 team members, 50 client organizations, 100 active projects, and white-label client portal.",
-        },
-        {
-          "@type": "Offer",
-          name: "Enterprise Plan",
           price: "79",
           priceCurrency: "USD",
           priceValidUntil: "2027-12-31",
           availability: "https://schema.org/InStock",
           url: `${BASE_URL}/pricing/`,
-          description: "Flat $79/mo ($63/mo billed annually ($756/yr)) for unlimited team members, unlimited projects, and custom CNAME domains.",
+          description: "Flat $79/mo ($67/mo billed annually ($799/yr)) for 15 team members, 50 client organizations, 100 active projects, and white-label client portal.",
+        },
+        {
+          "@type": "Offer",
+          name: "Enterprise Plan",
+          price: "199",
+          priceCurrency: "USD",
+          priceValidUntil: "2027-12-31",
+          availability: "https://schema.org/InStock",
+          url: `${BASE_URL}/pricing/`,
+          description: "Flat $199/mo ($150/mo billed annually ($1,799/yr)) for unlimited team members, unlimited projects, and custom CNAME domains.",
         },
       ],
     },

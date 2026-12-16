@@ -14,7 +14,7 @@ import { ArrowRight } from "lucide-react";
 const CALCULATOR_FAQS = [
   {
     q: "How does Eidoncore flat pricing work for growing agencies?",
-    a: "Eidoncore charges per workspace tier rather than per user seat: Free ($0/mo for 2 members), Pro ($29/mo or $23/mo annual for up to 15 members), and Enterprise ($79/mo or $63/mo annual for unlimited team members).",
+    a: "Eidoncore charges per workspace tier rather than per user seat: Free ($0/mo for 2 members), Pro ($79/mo or $67/mo annual for up to 15 members), and Enterprise ($199/mo or $150/mo annual for unlimited team members).",
   },
   {
     q: "Why do per-seat agency tools get expensive quickly?",
@@ -75,7 +75,7 @@ export default function AgencyCostCalculatorPage() {
                   <ArrowRight size={14} />
                 </div>
                 <p className="mt-1.5 text-xs text-[#64748B]">
-                  Compare Free ($0), Pro ($29/mo), and Enterprise ($79/mo) limits.
+                  Compare Free ($0), Pro ($79/mo), and Enterprise ($199/mo) limits.
                 </p>
               </Link>
               <Link

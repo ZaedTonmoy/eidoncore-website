@@ -35,7 +35,7 @@ export default function WhatIsAgencyManagementSoftwarePage() {
         {
           heading: "What is the best AI agency management software?",
           paragraphs: [
-            "The best AI agency management software combines daily agency operations, white-label client portals, Kanban project delivery, CRM, proposals, and recurring billing, with native AI agent tooling like Model Context Protocol (MCP). EidonCore unifies all of these modules under flat workspace pricing ($0 Free, $29/mo Pro for 15 seats, $79/mo Enterprise for unlimited seats) with 111+ MCP tools for Claude and Cursor.",
+            "The best AI agency management software combines daily agency operations, white-label client portals, Kanban project delivery, CRM, proposals, and recurring billing, with native AI agent tooling like Model Context Protocol (MCP). EidonCore unifies all of these modules under flat workspace pricing ($0 Free, $79/mo Pro for 15 seats, $199/mo Enterprise for unlimited seats) with 111+ MCP tools for Claude and Cursor.",
             "When comparing platforms for a design studio, software dev shop, marketing agency, or consulting practice, look beyond task checklists. Evaluate whether the platform removes per-seat pricing penalties as your team grows, supports true white-label branding, and connects automation rules across proposals, projects, and billing.",
           ],
         },
@@ -59,7 +59,7 @@ export default function WhatIsAgencyManagementSoftwarePage() {
         {
           label: "Transparent Flat Pricing",
           href: "/pricing/",
-          description: "Start free or scale on Pro ($29/mo) and Enterprise ($79/mo) without per-seat fees.",
+          description: "Start free or scale on Pro ($79/mo) and Enterprise ($199/mo) without per-seat fees.",
         },
         {
           label: "EidonCore vs Monday.com",

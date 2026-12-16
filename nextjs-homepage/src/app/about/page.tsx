@@ -107,7 +107,7 @@ export default function AboutPage() {
           items={[
             "EidonCore was founded in 2024 by Zaed Bin Abedin Tonmoy and Md Sakib Shahariar Tanoy to eliminate tool sprawl for digital agencies.",
             "The platform unifies 21 agency modules, CRM, white-label client portals, project tracking, invoicing, and AI workflows, on a single shared database.",
-            "Flat workspace pricing ($0 Free, $29/mo Pro for 15 members, $79/mo Enterprise for unlimited members) eliminates per-seat SaaS taxes.",
+            "Flat workspace pricing ($0 Free, $79/mo Pro for 15 members, $199/mo Enterprise for unlimited members) eliminates per-seat SaaS taxes.",
             "Built-in MCP AI Workspace connects Claude, Cursor, and Windsurf with 111+ native agency tools secured by OAuth 2.1 PKCE.",
           ]}
         />

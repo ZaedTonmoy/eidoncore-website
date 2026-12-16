@@ -120,12 +120,12 @@ Agencies can point a custom DNS CNAME record (e.g., `portal.youragency.com`) to 
   - 2 team members, 3 client organizations, 5 active projects
   - 3 productized services, 1 intake form, 500 MB secure storage
   - Basic financial reports and executive dashboard
-- **Pro Plan**: $29/month ($23/month billed annually)
+- **Pro Plan**: $79/month ($67/month billed annually)
   - 15 team members, 50 client organizations, 100 active projects
   - 30 productized services, 20 workflow automations, 20 recurring invoices
   - 100% white-label client portal (no EidonCore badge), custom branded emails
   - Full AI Workspace with MCP server tools and client health scoring
-- **Enterprise Plan**: $79/month ($63/month billed annually)
+- **Enterprise Plan**: $199/month ($150/month billed annually)
   - Unlimited team members (zero per-seat fees), unlimited client organizations, unlimited projects
   - Custom CNAME domains with automated SSL and custom SMTP email gateway
   - 100 GB cloud storage, and OAuth 2.1 MCP access
@@ -137,7 +137,7 @@ Agencies can point a custom DNS CNAME record (e.g., `portal.youragency.com`) to 
 
 - **What is EidonCore?** EidonCore is an all-in-one AI-native agency management platform that unifies white-label client portals, project tracking, Kanban tasks, CRM pipelines, recurring Stripe invoicing, proposals with e-signatures, intake forms, and an MCP-powered AI Workspace.
 - **Who is EidonCore built for?** Digital agencies, web & product design studios, software development shops, marketing agencies, consulting firms, and scaling freelancers.
-- **Does EidonCore charge per-seat fees?** No. EidonCore uses flat tier pricing ($0 Free, $29/mo Pro for 15 members, $79/mo Enterprise for unlimited members).
+- **Does EidonCore charge per-seat fees?** No. EidonCore uses flat tier pricing ($0 Free, $79/mo Pro for 15 members, $199/mo Enterprise for unlimited members).
 - **How does EidonCore's AI Workspace work?** EidonCore includes a native Model Context Protocol (MCP) server exposing 111+ tools so Claude, Cursor, Windsurf, and custom agents can read project health, create tasks, draft proposals, and automate agency workflows with role-based permissions.
 
 ---

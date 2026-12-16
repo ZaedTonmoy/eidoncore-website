@@ -296,7 +296,7 @@ export default function FeaturesPage() {
             "EidonCore unifies 21 agency modules across Core Workspace, Project Delivery, Client Portal, Revenue & Billing, and Automation & AI.",
             "Every module shares one database so leads, proposals, projects, tasks, time logs, tickets, and Stripe invoices stay automatically synchronized.",
             "The AI Workspace exposes 111+ native Model Context Protocol (MCP) tools secured by OAuth 2.1 PKCE for Claude, Cursor, and Windsurf.",
-            "All 21 modules are included under flat workspace pricing ($0 Free, $29/mo Pro, $79/mo Enterprise) with zero per-seat charges.",
+            "All 21 modules are included under flat workspace pricing ($0 Free, $79/mo Pro, $199/mo Enterprise) with zero per-seat charges.",
           ]}
         />
 

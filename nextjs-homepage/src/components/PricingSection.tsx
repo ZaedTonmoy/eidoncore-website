@@ -62,7 +62,7 @@ export default function PricingSection() {
             >
               <span>Annual billing</span>
               <span className="px-1.5 sm:px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-mono font-bold bg-emerald-100 text-emerald-800 whitespace-nowrap shrink-0">
-                SAVE 20%
+                SAVE UP TO 25%
               </span>
             </button>
           </div>
@@ -72,6 +72,10 @@ export default function PricingSection() {
         <StaggerGroup viewportAmount={0.01} className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
           {tiers.map((tier) => {
             const price = isAnnual ? tier.annualPrice : tier.monthlyPrice;
+            const annualSavePct =
+              tier.monthlyPrice > 0 && tier.annualTotal > 0
+                ? Math.round((1 - tier.annualTotal / (tier.monthlyPrice * 12)) * 100)
+                : 0;
 
             return (
               <StaggerItem
@@ -101,11 +105,11 @@ export default function PricingSection() {
                     </span>
                     <span className="text-xs text-[#6B6F76]">
                       / month
-                      {tier.annualPrice > 0 && (
+                      {tier.annualTotal > 0 && (
                         <span className="ml-1 text-[11px] font-medium text-emerald-700">
                           {isAnnual
-                            ? `· billed annually ($${tier.annualPrice * 12}/yr)`
-                            : `· or $${tier.annualPrice}/mo ($${tier.annualPrice * 12}/yr) annually`}
+                            ? `· billed annually ($${tier.annualTotal}/yr · save ${annualSavePct}%)`
+                            : `· or $${tier.annualPrice}/mo ($${tier.annualTotal}/yr · save ${annualSavePct}%) annually`}
                         </span>
                       )}
                     </span>

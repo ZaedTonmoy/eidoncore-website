@@ -35,7 +35,7 @@ export default function ScaleAgencyWithoutToolSprawlPage() {
         {
           heading: "Replacing Per-Seat Penalties With Predictable Flat Tiers",
           paragraphs: [
-            "Per-seat pricing punishes agencies for bringing contractors, part-time specialists, and account leads into the same workspace. EidonCore removes per-seat fees with flat plans, Free ($0 for 2 members), Pro ($29/mo for 15 members), and Enterprise ($79/mo for unlimited members), so your software bill stays predictable as headcount grows.",
+            "Per-seat pricing punishes agencies for bringing contractors, part-time specialists, and account leads into the same workspace. EidonCore removes per-seat fees with flat plans, Free ($0 for 2 members), Pro ($79/mo for 15 members), and Enterprise ($199/mo for unlimited members), so your software bill stays predictable as headcount grows.",
           ],
         },
       ]}
@@ -53,7 +53,7 @@ export default function ScaleAgencyWithoutToolSprawlPage() {
         {
           label: "Flat Agency Pricing",
           href: "/pricing/",
-          description: "Compare Free, Pro ($29/mo), and Enterprise ($79/mo) tiers.",
+          description: "Compare Free, Pro ($79/mo), and Enterprise ($199/mo) tiers.",
         },
         {
           label: "Compare EidonCore vs Productive",

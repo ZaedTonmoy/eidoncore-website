@@ -20,7 +20,7 @@ const EXTENDED_FAQS: FAQItem[] = [
   },
   {
     q: "What are your support hours and SLA options?",
-    a: "Free plans include community support. Pro plans ($29/mo) include standard support Mon–Fri, 9am–6pm EST with an average response time under 4 hours. Enterprise plans ($79/mo) include priority email support.",
+    a: "Free plans include community support. Pro plans ($79/mo) include standard support Mon–Fri, 9am–6pm EST with an average response time under 4 hours. Enterprise plans ($199/mo) include priority email support.",
   },
   {
     q: "How do client payments and Stripe Connect payouts work?",
@@ -67,7 +67,7 @@ export default function FAQPage() {
 
         <KeyTakeaways
           items={[
-            "EidonCore offers a permanent Free plan ($0) for up to 2 team members plus flat workspace pricing: Pro at $29/mo (15 members) and Enterprise at $79/mo (unlimited members).",
+            "EidonCore offers a permanent Free plan ($0) for up to 2 team members plus flat workspace pricing: Pro at $79/mo (15 members) and Enterprise at $199/mo (unlimited members).",
             "Pro and Enterprise workspaces support custom CNAME domains (e.g., portal.youragency.com) with automated SSL and zero EidonCore branding.",
             "After the 14-day Pro trial, workspaces automatically downgrade to Free with zero data loss and no credit card required upfront.",
             "All workspace data is protected by AES-256 encryption, TLS 1.3, 2FA support, and strict multi-tenant isolation.",

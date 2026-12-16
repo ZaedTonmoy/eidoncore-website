@@ -40,7 +40,7 @@ export default function TermsPage() {
         <KeyTakeaways
           items={[
             "Your agency retains 100% ownership of all client records, deliverables, invoices, and files uploaded to your EidonCore workspace.",
-            "Subscriptions are billed monthly or annually at flat workspace rates ($0 Free, $29/mo Pro, $79/mo Enterprise) with zero long-term lock-in.",
+            "Subscriptions are billed monthly or annually at flat workspace rates ($0 Free, $79/mo Pro, $199/mo Enterprise) with zero long-term lock-in.",
             "API and MCP AI Workspace access uses OAuth 2.1 PKCE and role-scoped permissions governed by your workspace administrators.",
             "Workspaces can be exported or cancelled at any time; questions regarding terms can be sent to hello@eidoncore.com.",
           ]}

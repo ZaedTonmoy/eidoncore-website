@@ -217,7 +217,7 @@ export default function ModulePageTemplate({
           },
           {
             q: `How does ${name} work with the rest of EidonCore?`,
-            a: `${name} connects directly to EidonCore's white-label client portal, CRM, project delivery, invoicing, and MCP AI Workspace under flat team pricing ($0 Free, $29/mo Pro, $79/mo Enterprise).`,
+            a: `${name} connects directly to EidonCore's white-label client portal, CRM, project delivery, invoicing, and MCP AI Workspace under flat team pricing ($0 Free, $79/mo Pro, $199/mo Enterprise).`,
           },
         ];
   const isBlended =

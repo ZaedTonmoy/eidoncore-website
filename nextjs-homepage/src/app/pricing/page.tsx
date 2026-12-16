@@ -24,6 +24,7 @@ interface PlanTier {
   name: string;
   monthlyPrice: number;
   annualPrice: number;
+  annualTotal: number;
   description: string;
   popular?: boolean;
   features: string[];
@@ -37,6 +38,7 @@ const PLANS: PlanTier[] = [
     name: "Free",
     monthlyPrice: 0,
     annualPrice: 0,
+    annualTotal: 0,
     description: "For freelancers and solo consultants getting started.",
     features: [
       "2 Team Members",
@@ -56,8 +58,9 @@ const PLANS: PlanTier[] = [
   {
     id: "pro",
     name: "Pro",
-    monthlyPrice: 29,
-    annualPrice: 23,
+    monthlyPrice: 79,
+    annualPrice: 67,
+    annualTotal: 799,
     popular: true,
     description: "For growing agencies that need full autonomous power.",
     features: [
@@ -83,8 +86,9 @@ const PLANS: PlanTier[] = [
   {
     id: "enterprise",
     name: "Enterprise",
-    monthlyPrice: 79,
-    annualPrice: 63,
+    monthlyPrice: 199,
+    annualPrice: 150,
+    annualTotal: 1799,
     description: "For established agencies that demand total isolation and scale.",
     features: [
       "Unlimited Team Members",
@@ -186,7 +190,7 @@ export default function PricingPage() {
             >
               <span>Annual billing</span>
               <span className="px-1.5 sm:px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-mono font-bold bg-emerald-100 text-emerald-800 whitespace-nowrap shrink-0">
-                SAVE 20%
+                SAVE UP TO 25%
               </span>
             </button>
           </div>
@@ -198,6 +202,10 @@ export default function PricingPage() {
             <StaggerGroup viewportAmount={0.01} className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
               {PLANS.map((plan) => {
                 const price = annual ? plan.annualPrice : plan.monthlyPrice;
+                const annualSavePct =
+                  plan.monthlyPrice > 0 && plan.annualTotal > 0
+                    ? Math.round((1 - plan.annualTotal / (plan.monthlyPrice * 12)) * 100)
+                    : 0;
 
                 return (
                   <StaggerItem
@@ -236,11 +244,11 @@ export default function PricingPage() {
                         </span>
                         <span className="text-xs sm:text-sm text-[#64748B] font-medium">
                           / month{" "}
-                          {plan.annualPrice > 0 && (
+                          {plan.annualTotal > 0 && (
                             <span className="text-[11px] text-emerald-600 font-semibold">
                               {annual
-                                ? `(billed annually · $${plan.annualPrice * 12}/yr)`
-                                : `(or $${plan.annualPrice}/mo · $${plan.annualPrice * 12}/yr annually)`}
+                                ? `(billed annually · $${plan.annualTotal}/yr · save ${annualSavePct}%)`
+                                : `(or $${plan.annualPrice}/mo · $${plan.annualTotal}/yr · save ${annualSavePct}%)`}
                             </span>
                           )}
                         </span>
@@ -282,8 +290,8 @@ export default function PricingPage() {
         <KeyTakeaways
           items={[
             "Free ($0/mo forever) includes 2 team members, 3 client organizations, 5 active projects, and core agency modules with no credit card required.",
-            "Pro ($29/mo monthly or $23/mo billed annually ($276/yr)) supports 15 team members, 50 client organizations, 100 active projects, and custom CNAME white-labeling.",
-            "Enterprise ($79/mo monthly or $63/mo billed annually ($756/yr)) includes unlimited team members, unlimited projects, unlimited clients, and priority email support.",
+            "Pro ($79/mo monthly or $67/mo billed annually ($799/yr)) supports 15 team members, 50 client organizations, 100 active projects, and custom CNAME white-labeling.",
+            "Enterprise ($199/mo monthly or $150/mo billed annually ($1,799/yr)) includes unlimited team members, unlimited projects, unlimited clients, and priority email support.",
             "All paid plans include a 14-day free trial, direct Stripe payouts with zero platform markup, and 111+ MCP AI Workspace tools.",
           ]}
         />
@@ -382,7 +390,7 @@ export default function PricingPage() {
                   Compare Flat Pricing vs. Per-Seat Platforms
                 </h3>
                 <p className="text-xs text-[#64748B] mt-1">
-                  See how Eidoncore&apos;s $0 / $29 / $79 flat tiers stack up against per-user agency tools.
+                  See how Eidoncore&apos;s $0 / $79 / $199 flat tiers stack up against per-user agency tools.
                 </p>
               </div>
               <div className="flex flex-wrap gap-2.5 text-xs font-semibold">

@@ -321,7 +321,7 @@ export default function UseCasesPage() {
             "EidonCore adapts to marketing agencies, design studios, software development shops, consulting firms, and solo freelancers using one 21-module OS.",
             "Each workflow connects intake forms, proposals with e-signatures, Kanban tasks, time tracking, and Stripe invoicing in one workspace.",
             "Custom CNAME white-label portals let agencies present deliverables, reports, and support tickets under their own domain.",
-            "Flat workspace pricing ($0 Free, $29/mo Pro, $79/mo Enterprise) prevents per-seat cost spikes as client and team counts grow.",
+            "Flat workspace pricing ($0 Free, $79/mo Pro, $199/mo Enterprise) prevents per-seat cost spikes as client and team counts grow.",
           ]}
         />
 

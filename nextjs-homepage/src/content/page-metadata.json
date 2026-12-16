@@ -233,11 +233,11 @@
   },
   "compare/suitedash": {
     "title": "EidonCore vs SuiteDash (2026) | Modern Agency Portal & MCP AI",
-    "description": "Compare EidonCore vs SuiteDash: modern client portal UI, 111+ MCP AI tools, flat pricing ($0 Free, $29/mo Pro), and fast agency onboarding."
+    "description": "Compare EidonCore vs SuiteDash: modern client portal UI, 111+ MCP AI tools, flat pricing ($0 Free, $79/mo Pro), and fast agency onboarding."
   },
   "compare/plutio": {
     "title": "EidonCore vs Plutio (2026) | Flat Agency Pricing & Portals",
-    "description": "Compare EidonCore vs Plutio: 15 team members on $29/mo Pro, white-label CNAME portals, SLA ticketing, and native MCP AI workflows."
+    "description": "Compare EidonCore vs Plutio: 15 team members on $79/mo Pro, white-label CNAME portals, SLA ticketing, and native MCP AI workflows."
   },
   "compare/agiled": {
     "title": "EidonCore vs Agiled (2026) | Focused Agency OS & Portals",
@@ -289,6 +289,6 @@
   },
   "agency-cost-calculator": {
     "title": "Agency Per-Seat vs Flat Pricing Calculator | EidonCore",
-    "description": "Calculate how much your digital agency saves with Eidoncore's flat pricing ($0, $29, $79) compared to per-seat tools like Productive, Scoro, and Teamwork."
+    "description": "Calculate how much your digital agency saves with Eidoncore's flat pricing ($0, $79, $199) compared to per-seat tools like Productive, Scoro, and Teamwork."
   }
 }

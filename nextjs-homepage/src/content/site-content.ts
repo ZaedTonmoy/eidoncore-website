@@ -122,12 +122,13 @@ export const siteContent = {
     eyebrow: "Pricing",
     title: "Simple, Transparent Pricing",
     description:
-      "EidonCore offers three transparent plans: Free ($0/month for 2 team members and 3 clients), Pro ($29/month for 15 team members and 50 clients), and Enterprise ($79/month for unlimited seats and full white-labeling), all backed by a 14-day free Pro trial.",
+      "EidonCore offers three transparent plans: Free ($0/month for 2 team members and 3 clients), Pro ($79/month for 15 team members and 50 clients), and Enterprise ($199/month for unlimited seats and full white-labeling), all backed by a 14-day free Pro trial.",
     tiers: [
       {
         name: "Free",
         monthlyPrice: 0,
         annualPrice: 0,
+        annualTotal: 0,
         desc: "For freelancers getting started",
         features: [
           "2 Team Members",
@@ -144,8 +145,9 @@ export const siteContent = {
       },
       {
         name: "Pro",
-        monthlyPrice: 29,
-        annualPrice: 23,
+        monthlyPrice: 79,
+        annualPrice: 67,
+        annualTotal: 799,
         desc: "For growing agencies",
         popularBadge: "Most Popular",
         features: [
@@ -166,8 +168,9 @@ export const siteContent = {
       },
       {
         name: "Enterprise",
-        monthlyPrice: 79,
-        annualPrice: 63,
+        monthlyPrice: 199,
+        annualPrice: 150,
+        annualTotal: 1799,
         desc: "For established agencies",
         features: [
           "Unlimited Everything",

@@ -122,7 +122,7 @@ export default function ComparePage() {
 
         <KeyTakeaways
           items={[
-            "EidonCore replaces fragmented agency stacks with 21 native modules under flat pricing: $0 Free, $29/mo Pro (15 members), and $79/mo Enterprise (unlimited members).",
+            "EidonCore replaces fragmented agency stacks with 21 native modules under flat pricing: $0 Free, $79/mo Pro (15 members), and $199/mo Enterprise (unlimited members).",
             "Unlike per-seat tools such as Scoro, Productive, or Teamwork, EidonCore charges zero per-user fees as your agency scales.",
             "Unlike freelancer-focused tools such as Bonsai or HoneyBook, EidonCore includes multi-member role permissions, Kanban sprints, and CNAME white-label portals.",
             "EidonCore is the only agency OS with a built-in 111+ tool MCP AI Workspace for Claude, Cursor, and Windsurf.",

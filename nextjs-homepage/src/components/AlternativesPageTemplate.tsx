@@ -43,7 +43,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
     description:
       "Looking for an AgencyHandy alternative with a permanent free plan, e-signature proposals, flat team pricing, or native AI workflows? Compare the top options side by side.",
     directAnswer:
-      "EidonCore is the best overall AgencyHandy alternative for digital agencies that want flat workspace pricing ($0 Free, $29/mo Pro for 15 seats), native proposals with e-signatures, CRM pipelines, and a 111+ tool MCP AI Workspace. Other strong alternatives include SuiteDash (for heavy custom forms), Kitchen.co (for inbox-style file approvals), Productive (for multi-entity PSA forecasting), and Bonsai (for solo freelancers).",
+      "EidonCore is the best overall AgencyHandy alternative for digital agencies that want flat workspace pricing ($0 Free, $79/mo Pro for 15 seats), native proposals with e-signatures, CRM pipelines, and a 111+ tool MCP AI Workspace. Other strong alternatives include SuiteDash (for heavy custom forms), Kitchen.co (for inbox-style file approvals), Productive (for multi-entity PSA forecasting), and Bonsai (for solo freelancers).",
     whySwitch: [
       "AgencyHandy starts at $49/month with no permanent free tier.",
       "Agencies wanting native proposals with e-signatures, CRM pipelines, and SLA ticketing often outgrow lightweight order portals.",
@@ -52,7 +52,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
     alternatives: [
       {
         name: "EidonCore",
-        startingPrice: "$0 Free / $29/mo Pro (15 seats)",
+        startingPrice: "$0 Free / $79/mo Pro (15 seats)",
         bestFor: "All-in-one agency portals, CRM, proposals, billing & MCP AI workflows",
         standout: "Flat workspace pricing, 100% custom CNAME white-label portal, 111+ MCP AI tools",
         compareHref: "/compare/agencyhandy/",
@@ -97,7 +97,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
       },
       {
         q: "How does EidonCore pricing compare to AgencyHandy?",
-        a: "AgencyHandy starts at $49/month. EidonCore offers a $0 Free tier, $29/month Pro for up to 15 team members, and $79/month Enterprise for unlimited team members.",
+        a: "AgencyHandy starts at $49/month. EidonCore offers a $0 Free tier, $79/month Pro for up to 15 team members, and $199/month Enterprise for unlimited team members.",
       },
     ],
   },
@@ -110,7 +110,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
     description:
       "Want SuiteDash's flat pricing and white-label portals without the dated interface or weeks of setup? Explore the best SuiteDash alternatives for 2026.",
     directAnswer:
-      "EidonCore is the top SuiteDash alternative for agencies that want a fast, modern white-label client portal, flat workspace pricing ($0 Free, $29/mo Pro, $79/mo Enterprise), and native MCP AI automation without weeks of configuration. Other notable alternatives include Plutio (for solo/micro-studio custom dashboards), Kitchen.co (for simple client messaging), Agiled (for bundled HR/payroll), and Teamwork.com (for Gantt-heavy delivery).",
+      "EidonCore is the top SuiteDash alternative for agencies that want a fast, modern white-label client portal, flat workspace pricing ($0 Free, $79/mo Pro, $199/mo Enterprise), and native MCP AI automation without weeks of configuration. Other notable alternatives include Plutio (for solo/micro-studio custom dashboards), Kitchen.co (for simple client messaging), Agiled (for bundled HR/payroll), and Teamwork.com (for Gantt-heavy delivery).",
     whySwitch: [
       "SuiteDash's interface and multi-step setup can feel overwhelming for both internal teams and clients.",
       "Modern agencies want fast onboarding, real-time messaging, Kanban delivery, and responsive mobile-friendly portals out of the box.",
@@ -119,7 +119,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
     alternatives: [
       {
         name: "EidonCore",
-        startingPrice: "$0 Free / $29/mo Pro (15 seats)",
+        startingPrice: "$0 Free / $79/mo Pro (15 seats)",
         bestFor: "Modern white-label client portals, projects, CRM, billing & MCP AI",
         standout: "Clean UI out of the box, 111+ MCP AI tools, flat pricing",
         compareHref: "/compare/suitedash/",
@@ -164,7 +164,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
       },
       {
         q: "Is there a SuiteDash alternative with flat pricing and a free plan?",
-        a: "Yes. EidonCore has a permanent $0/month Free plan, a $29/month Pro plan for 15 team members, and a $79/month Enterprise plan for unlimited members.",
+        a: "Yes. EidonCore has a permanent $0/month Free plan, a $79/month Pro plan for 15 team members, and a $199/month Enterprise plan for unlimited members.",
       },
     ],
   },
@@ -177,7 +177,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
     description:
       "Outgrowing HoneyBook's solo booking flows? Compare the best HoneyBook alternatives built for multi-person digital, design, dev, and marketing agencies.",
     directAnswer:
-      "EidonCore is the best HoneyBook alternative for digital agencies because it combines white-label custom-domain portals, Kanban sprint boards, multi-member permissions, SLA support tickets, and MCP AI workflows with flat workspace pricing ($0 Free, $29/mo Pro, $79/mo Enterprise). Other strong options include Bonsai (for solo consultants), Moxie (for solo creatives), ClickUp (for internal task databases), and Productive (for larger PSA consultancies).",
+      "EidonCore is the best HoneyBook alternative for digital agencies because it combines white-label custom-domain portals, Kanban sprint boards, multi-member permissions, SLA support tickets, and MCP AI workflows with flat workspace pricing ($0 Free, $79/mo Pro, $199/mo Enterprise). Other strong options include Bonsai (for solo consultants), Moxie (for solo creatives), ClickUp (for internal task databases), and Productive (for larger PSA consultancies).",
     whySwitch: [
       "HoneyBook is tailored to photographers, event planners, and solo bookings rather than agile agency sprints or retainer delivery.",
       "HoneyBook lacks white-label custom-domain client portals, Kanban task boards, and SLA support ticketing.",
@@ -186,7 +186,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
     alternatives: [
       {
         name: "EidonCore",
-        startingPrice: "$0 Free / $29/mo Pro (15 seats)",
+        startingPrice: "$0 Free / $79/mo Pro (15 seats)",
         bestFor: "Digital, marketing, design & dev agencies needing portals, sprints & billing",
         standout: "Custom CNAME portal, Kanban boards, e-sign proposals, 111+ MCP tools",
         compareHref: "/compare/honeybook/",
@@ -231,7 +231,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
       },
       {
         q: "Can I migrate from HoneyBook without paying per-seat fees?",
-        a: "Yes. EidonCore Pro is $29/month flat for up to 15 team members, and Enterprise is $79/month flat for unlimited team members.",
+        a: "Yes. EidonCore Pro is $79/month flat for up to 15 team members, and Enterprise is $199/month flat for unlimited team members.",
       },
     ],
   },

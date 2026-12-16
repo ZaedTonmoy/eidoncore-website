@@ -17,8 +17,8 @@ export default function AgencyCostCalculator({ compact = false }: CalculatorProp
     seats <= 2
       ? { name: "Free", cost: 0 }
       : seats <= 15
-      ? { name: "Pro (up to 15 seats)", cost: annual ? 23 : 29 }
-      : { name: "Enterprise (unlimited seats)", cost: annual ? 63 : 79 };
+      ? { name: "Pro (up to 15 seats)", cost: annual ? 67 : 79 }
+      : { name: "Enterprise (unlimited seats)", cost: annual ? 150 : 199 };
 
   // Verified per-seat agency platforms (mid-tier agency plans with seat minimums)
   const productiveCost = Math.round(

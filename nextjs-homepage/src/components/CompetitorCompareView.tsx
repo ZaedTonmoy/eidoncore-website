@@ -45,11 +45,11 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     eidoncoreAdvantage:
       "Save $1,200+/year on team seats while unlocking autonomous AI agent orchestration.",
     bestForEidoncore:
-      "Choose EidonCore if you want a permanent free plan, flat workspace pricing ($29/mo Pro for 15 seats), built-in proposals with e-signatures, and native Claude/Cursor MCP workflows.",
+      "Choose EidonCore if you want a permanent free plan, flat workspace pricing ($79/mo Pro for 15 seats), built-in proposals with e-signatures, and native Claude/Cursor MCP workflows.",
     bestForCompetitor:
       "Choose AgencyHandy if you only need a lightweight productized service checkout and simple client order tracking without CRM pipelines or AI agent tooling.",
     pricingComparison:
-      "AgencyHandy starts at $49/month with no permanent free tier. EidonCore offers a permanent Free plan ($0), Pro at $29/month (15 members), and Enterprise at $79/month (unlimited members).",
+      "AgencyHandy starts at $49/month with no permanent free tier. EidonCore offers a permanent Free plan ($0), Pro at $79/month (15 members), and Enterprise at $199/month (unlimited members).",
     features: [
       { name: "Native AI Workspace (111+ MCP Tools)", eidoncore: true, competitor: false },
       { name: "White-Label CNAME Custom Domain", eidoncore: true, competitor: true },
@@ -75,7 +75,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose Bonsai if you are a solo US-based freelancer primarily looking for lightweight contracts, tax/expense bookkeeping, and basic time tracking.",
     pricingComparison:
-      "Bonsai charges per user ($15–$25+/user/month) with agency features gated on higher tiers. EidonCore Pro is $29/month flat for up to 15 team members.",
+      "Bonsai charges per user ($15–$25+/user/month) with agency features gated on higher tiers. EidonCore Pro is $79/month flat for up to 15 team members.",
     features: [
       { name: "Multi-Member Team Permissions", eidoncore: true, competitor: "Limited" },
       { name: "AI Workspace with Model Context Protocol", eidoncore: true, competitor: false },
@@ -101,7 +101,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose HoneyBook if you are a photographer, event planner, or solo creative service provider centered around session booking, schedulers, and smart files.",
     pricingComparison:
-      "HoneyBook starts at $19/month (Starter) and scales to $79/month for team seats. EidonCore includes a $0 Free tier, $29/month Pro (15 members), and $79/month Enterprise (unlimited members).",
+      "HoneyBook starts at $19/month (Starter) and scales to $79/month for team seats. EidonCore includes a $0 Free tier, $79/month Pro (15 members), and $199/month Enterprise (unlimited members).",
     features: [
       { name: "Agile Sprint Kanban Boards", eidoncore: true, competitor: false },
       { name: "White-Label Portal (Your Own Domain)", eidoncore: true, competitor: false },
@@ -127,7 +127,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose Kitchen.co if you already have separate CRM and invoicing tools and only want a clean inbox-style portal for client requests and file approvals.",
     pricingComparison:
-      "Kitchen.co starts at $29/month for basic portal workflows. EidonCore Pro is $29/month flat for 15 members and includes CRM, proposals, invoicing, projects, and AI Workspace.",
+      "Kitchen.co starts at $29/month for basic portal workflows. EidonCore Pro is $79/month flat for 15 members and includes CRM, proposals, invoicing, projects, and AI Workspace.",
     features: [
       { name: "Recurring Retainer Invoicing via Stripe", eidoncore: true, competitor: "Basic" },
       { name: "Interactive Proposals & Contracts", eidoncore: true, competitor: false },
@@ -153,7 +153,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose Moxie if you are a solo freelancer who wants a simple personal CRM, meeting scheduler, and basic client portal at a low solo price.",
     pricingComparison:
-      "Moxie starts around $16–$25/month for solo plans with extra fees for team collaboration. EidonCore offers a permanent Free plan ($0) and $29/month Pro for 15 team members.",
+      "Moxie starts around $16–$25/month for solo plans with extra fees for team collaboration. EidonCore offers a permanent Free plan ($0) and $79/month Pro for 15 team members.",
     features: [
       { name: "Team Workload & Capacity Planning", eidoncore: true, competitor: false },
       { name: "Model Context Protocol (MCP) Tools", eidoncore: true, competitor: false },
@@ -173,13 +173,13 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     summary:
       "Productive is a strong agency PSA platform for resource forecasting and multi-subsidiary finance, priced per user with a 3-seat minimum. EidonCore unifies projects, CRM, proposals, recurring Stripe billing, a white-label client portal, and a 111+ tool MCP AI Workspace on flat tier pricing.",
     eidoncoreAdvantage:
-      "Predictable flat pricing ($0 Free, $29/mo Pro for 15 members, $79/mo Enterprise for unlimited members) with built-in white-label portals and proposals.",
+      "Predictable flat pricing ($0 Free, $79/mo Pro for 15 members, $199/mo Enterprise for unlimited members) with built-in white-label portals and proposals.",
     bestForEidoncore:
       "Choose EidonCore if you want flat pricing without per-seat fees, a custom-domain client portal, interactive proposals, and native MCP AI workflows.",
     bestForCompetitor:
       "Choose Productive if you are a larger consultancy needing multi-entity subsidiary accounting, complex rate-card forecasting, and dedicated resource scheduling.",
     pricingComparison:
-      "Productive charges per user ($11–$25+/user/month billed annually, 3-seat minimum) plus custom Ultimate pricing. EidonCore offers a permanent Free plan ($0), Pro at $29/mo flat (15 members), and Enterprise at $79/mo flat (unlimited members).",
+      "Productive charges per user ($11–$25+/user/month billed annually, 3-seat minimum) plus custom Ultimate pricing. EidonCore offers a permanent Free plan ($0), Pro at $79/mo flat (15 members), and Enterprise at $199/mo flat (unlimited members).",
     features: [
       { name: "Flat Team Pricing (No Per-Seat Fee)", eidoncore: true, competitor: false },
       { name: "Permanent Free Plan ($0/mo)", eidoncore: true, competitor: false },
@@ -205,7 +205,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose Scoro if you are an established professional services firm needing deep quote-to-cash ERP controls, multi-currency financial governance, and two-way QuickBooks/Xero accounting.",
     pricingComparison:
-      "Scoro requires a 5-user minimum across paid plans (starting around $26+/user/month). EidonCore starts at $0/mo (2 members), $29/mo Pro (15 members), and $79/mo Enterprise (unlimited members).",
+      "Scoro requires a 5-user minimum across paid plans (starting around $26+/user/month). EidonCore starts at $0/mo (2 members), $79/mo Pro (15 members), and $199/mo Enterprise (unlimited members).",
     features: [
       { name: "No Minimum Paid Seat Requirement", eidoncore: true, competitor: false },
       { name: "White-Label Custom Domain Client Portal", eidoncore: true, competitor: "Add-on / Limited" },
@@ -231,7 +231,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose Teamwork.com if you prioritize classic Gantt charts, granular task dependencies, and native HubSpot, Salesforce, or QuickBooks integrations.",
     pricingComparison:
-      "Teamwork.com charges per user per month with 3-to-5 seat minimums on paid tiers. EidonCore Pro costs $29/month for 15 team members, and Enterprise costs $79/month for unlimited team members.",
+      "Teamwork.com charges per user per month with 3-to-5 seat minimums on paid tiers. EidonCore Pro costs $79/month for 15 team members, and Enterprise costs $199/month for unlimited team members.",
     features: [
       { name: "Flat Pricing (Up to 15 or Unlimited Seats)", eidoncore: true, competitor: false },
       { name: "White-Label Custom Domain Portal", eidoncore: true, competitor: "Higher Tiers" },
@@ -257,7 +257,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose SuiteDash if you want deeply customizable legacy form/LMS portals and don't mind spending weeks configuring complex conditional logic.",
     pricingComparison:
-      "SuiteDash starts at $19/month (Start) up to $99/month (Pinnacle). EidonCore offers a $0 Free tier, $29/month Pro (15 members), and $79/month Enterprise (unlimited members).",
+      "SuiteDash starts at $19/month (Start) up to $99/month (Pinnacle). EidonCore offers a $0 Free tier, $79/month Pro (15 members), and $199/month Enterprise (unlimited members).",
     features: [
       { name: "Modern, Fast Agency & Client UI", eidoncore: true, competitor: false },
       { name: "Native AI Workspace (111+ MCP Tools)", eidoncore: true, competitor: false },
@@ -275,7 +275,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     competitorStartingPrice: "From $19/mo",
     competitorPricingUrl: "https://www.plutio.com/pricing",
     summary:
-      "Plutio is a popular all-in-one workspace for freelancers and small studios, with team seats and white-labeling gated behind higher tiers or add-ons. EidonCore includes 15 team members on Pro ($29/mo) plus native MCP AI workflows.",
+      "Plutio is a popular all-in-one workspace for freelancers and small studios, with team seats and white-labeling gated behind higher tiers or add-ons. EidonCore includes 15 team members on Pro ($79/mo) plus native MCP AI workflows.",
     eidoncoreAdvantage:
       "More team capacity per dollar, built-in SLA support ticketing, and native Model Context Protocol (MCP) AI integration.",
     bestForEidoncore:
@@ -283,7 +283,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose Plutio if you are a solo creative or micro-studio wanting a drag-and-drop dashboard builder with simple freelance invoicing.",
     pricingComparison:
-      "Plutio starts at $19/month for solo use and charges extra for team seats and white-label add-ons. EidonCore Pro is $29/month flat for 15 members with white-label portals included.",
+      "Plutio starts at $19/month for solo use and charges extra for team seats and white-label add-ons. EidonCore Pro is $79/month flat for 15 members with white-label portals included.",
     features: [
       { name: "15 Team Members Included on Pro", eidoncore: true, competitor: false },
       { name: "Native AI Workspace (111+ MCP Tools)", eidoncore: true, competitor: false },
@@ -309,7 +309,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose Agiled if you specifically need built-in internal HR, employee attendance, and payroll tracking inside the same tool.",
     pricingComparison:
-      "Agiled starts at $15/month (Basic) up to $79+/month for agency plans. EidonCore offers Free ($0), Pro ($29/mo for 15 members), and Enterprise ($79/mo unlimited).",
+      "Agiled starts at $15/month (Basic) up to $79+/month for agency plans. EidonCore offers Free ($0), Pro ($79/mo for 15 members), and Enterprise ($199/mo unlimited).",
     features: [
       { name: "Native AI Workspace (111+ MCP Tools)", eidoncore: true, competitor: false },
       { name: "White-Label Custom CNAME Portal", eidoncore: true, competitor: true },
@@ -335,7 +335,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose Nifty if you only need internal product/engineering roadmaps, docs, and milestone discussions without billing or client portals.",
     pricingComparison:
-      "Nifty charges per member ($7–$16+/member/month on paid tiers). EidonCore Pro is $29/month flat for up to 15 team members, and Enterprise is $79/month for unlimited members.",
+      "Nifty charges per member ($7–$16+/member/month on paid tiers). EidonCore Pro is $79/month flat for up to 15 team members, and Enterprise is $199/month for unlimited members.",
     features: [
       { name: "Flat Pricing (No Per-Seat Fee)", eidoncore: true, competitor: false },
       { name: "White-Label Client Portal (CNAME)", eidoncore: true, competitor: false },
@@ -361,7 +361,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose ClickUp if you want an endlessly customizable internal wiki and task database and already have separate tools for billing and client portals.",
     pricingComparison:
-      "ClickUp charges $7–$12+/user/month per seat (meaning 15 members costs $105–$180/month). EidonCore Pro is $29/month flat for 15 members.",
+      "ClickUp charges $7–$12+/user/month per seat (meaning 15 members costs $105–$180/month). EidonCore Pro is $79/month flat for 15 members.",
     features: [
       { name: "White-Label Custom Domain Portal", eidoncore: true, competitor: false },
       { name: "Native Proposals & E-Signatures", eidoncore: true, competitor: false },
@@ -387,7 +387,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose Monday.com if you are an internal operations or enterprise cross-functional team building custom spreadsheet-style trackers.",
     pricingComparison:
-      "Monday.com charges $9–$19+/seat/month (3-seat minimum; 15 seats costs $135–$285+/month). EidonCore Pro is $29/month flat for 15 members.",
+      "Monday.com charges $9–$19+/seat/month (3-seat minimum; 15 seats costs $135–$285+/month). EidonCore Pro is $79/month flat for 15 members.",
     features: [
       { name: "Flat Team Pricing (No Per-Seat Fee)", eidoncore: true, competitor: false },
       { name: "White-Label Custom Domain Portal", eidoncore: true, competitor: false },
