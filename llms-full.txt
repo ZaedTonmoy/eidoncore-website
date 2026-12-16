@@ -33,7 +33,7 @@ Agencies can point a custom DNS CNAME record (e.g., `portal.youragency.com`) to 
 
 ### 3.1 AI Workspace & Model Context Protocol (MCP)
 - **Endpoint**: https://eidoncore.com/ai-workspace/
-- **Description**: A native Model Context Protocol server exposing 111+ tool calls to connected AI assistants.
+- **Description**: A native Model Context Protocol server exposing 276+ tool calls to connected AI assistants.
 - **Supported Assistants**: Claude Desktop, Cursor, Windsurf, Claude Code, and custom agentic frameworks.
 - **Capabilities**:
   - Reading project statuses, health scores, and budget metrics.
@@ -138,7 +138,7 @@ Agencies can point a custom DNS CNAME record (e.g., `portal.youragency.com`) to 
 - **What is EidonCore?** EidonCore is an all-in-one AI-native agency management platform that unifies white-label client portals, project tracking, Kanban tasks, CRM pipelines, recurring Stripe invoicing, proposals with e-signatures, intake forms, and an MCP-powered AI Workspace.
 - **Who is EidonCore built for?** Digital agencies, web & product design studios, software development shops, marketing agencies, consulting firms, and scaling freelancers.
 - **Does EidonCore charge per-seat fees?** No. EidonCore uses flat tier pricing ($0 Free, $79/mo Pro for 15 members, $199/mo Enterprise for unlimited members).
-- **How does EidonCore's AI Workspace work?** EidonCore includes a native Model Context Protocol (MCP) server exposing 111+ tools so Claude, Cursor, Windsurf, and custom agents can read project health, create tasks, draft proposals, and automate agency workflows with role-based permissions.
+- **How does EidonCore's AI Workspace work?** EidonCore includes a native Model Context Protocol (MCP) server exposing 276+ tools so Claude, Cursor, Windsurf, and custom agents can read project health, create tasks, draft proposals, and automate agency workflows with role-based permissions.
 
 ---
 

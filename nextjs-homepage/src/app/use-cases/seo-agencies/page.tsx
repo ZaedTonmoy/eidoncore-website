@@ -55,7 +55,7 @@ export default function SeoAgenciesPage() {
         {
                 "label": "AI Workspace (MCP)",
                 "href": "/ai-workspace/",
-                "description": "Connect Claude, Cursor, and custom AI agents via 111+ MCP tools."
+                "description": "Connect Claude, Cursor, and custom AI agents via 276+ MCP tools."
         }
 ]}
     />

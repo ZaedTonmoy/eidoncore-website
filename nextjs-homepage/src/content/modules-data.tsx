@@ -48,7 +48,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "AI Workspace" },
     ],
     stats: [
-      { value: "111", suffix: "+", label: "Native AI Tools" },
+      { value: "276", suffix: "+", label: "Native AI Tools" },
       { value: "21", label: "Connected Modules" },
       { value: "OAuth 2.1", label: "PKCE Protocol Security" },
       { value: "Zero", label: "Cross-Tenant Data Access" },
@@ -136,7 +136,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       },
       {
         icon: <Sparkles size={20} className="text-pink-600" />,
-        title: "111+ Native Tools",
+        title: "276+ Native Tools",
         description:
           "Pre-built functions for generating proposals, tracking leads, and reconciling payments.",
       },

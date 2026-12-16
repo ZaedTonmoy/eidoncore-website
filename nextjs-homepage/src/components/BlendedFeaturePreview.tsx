@@ -2888,7 +2888,7 @@ export default function BlendedFeaturePreview({
                       : "text-slate-500 hover:text-slate-900"
                   }`}
                 >
-                  116 Tools
+                  276 Tools
                 </button>
                 <button
                   type="button"
@@ -3138,7 +3138,7 @@ export default function BlendedFeaturePreview({
                 </div>
               )}
 
-              {/* TAB 3: 116 MODULE TOOLS REFERENCE (Screenshot 3: media_...c4864046.png) */}
+              {/* TAB 3: 276 MODULE TOOLS REFERENCE (Screenshot 3: media_...c4864046.png) */}
               {mcpActiveTab === "tools" && (
                 <div className="p-3.5 sm:p-4 flex-1 flex flex-col gap-2.5 text-xs">
                   {/* Header & Live Filter Input */}
@@ -3147,7 +3147,7 @@ export default function BlendedFeaturePreview({
                       <div className="flex items-center gap-2">
                         <span className="font-bold text-slate-900 text-xs">Module Reference</span>
                         <span className="bg-blue-50 text-[#3F72AF] font-bold text-[10px] px-2 py-0.2 rounded-full border border-blue-200">
-                          116 tools
+                          276 tools
                         </span>
                       </div>
                       <span className="text-[10px] text-slate-400">Click any module to inspect tools</span>

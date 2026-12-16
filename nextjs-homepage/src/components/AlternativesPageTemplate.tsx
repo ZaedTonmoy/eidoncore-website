@@ -43,7 +43,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
     description:
       "Looking for an AgencyHandy alternative with a permanent free plan, e-signature proposals, flat team pricing, or native AI workflows? Compare the top options side by side.",
     directAnswer:
-      "EidonCore is the best overall AgencyHandy alternative for digital agencies that want flat workspace pricing ($0 Free, $79/mo Pro for 15 seats), native proposals with e-signatures, CRM pipelines, and a 111+ tool MCP AI Workspace. Other strong alternatives include SuiteDash (for heavy custom forms), Kitchen.co (for inbox-style file approvals), Productive (for multi-entity PSA forecasting), and Bonsai (for solo freelancers).",
+      "EidonCore is the best overall AgencyHandy alternative for digital agencies that want flat workspace pricing ($0 Free, $79/mo Pro for 15 seats), native proposals with e-signatures, CRM pipelines, and a 276+ tool MCP AI Workspace. Other strong alternatives include SuiteDash (for heavy custom forms), Kitchen.co (for inbox-style file approvals), Productive (for multi-entity PSA forecasting), and Bonsai (for solo freelancers).",
     whySwitch: [
       "AgencyHandy starts at $49/month with no permanent free tier.",
       "Agencies wanting native proposals with e-signatures, CRM pipelines, and SLA ticketing often outgrow lightweight order portals.",
@@ -54,7 +54,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
         name: "EidonCore",
         startingPrice: "$0 Free / $79/mo Pro (15 seats)",
         bestFor: "All-in-one agency portals, CRM, proposals, billing & MCP AI workflows",
-        standout: "Flat workspace pricing, 100% custom CNAME white-label portal, 111+ MCP AI tools",
+        standout: "Flat workspace pricing, 100% custom CNAME white-label portal, 276+ MCP AI tools",
         compareHref: "/compare/agencyhandy/",
       },
       {
@@ -121,7 +121,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
         name: "EidonCore",
         startingPrice: "$0 Free / $79/mo Pro (15 seats)",
         bestFor: "Modern white-label client portals, projects, CRM, billing & MCP AI",
-        standout: "Clean UI out of the box, 111+ MCP AI tools, flat pricing",
+        standout: "Clean UI out of the box, 276+ MCP AI tools, flat pricing",
         compareHref: "/compare/suitedash/",
       },
       {
@@ -188,7 +188,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
         name: "EidonCore",
         startingPrice: "$0 Free / $79/mo Pro (15 seats)",
         bestFor: "Digital, marketing, design & dev agencies needing portals, sprints & billing",
-        standout: "Custom CNAME portal, Kanban boards, e-sign proposals, 111+ MCP tools",
+        standout: "Custom CNAME portal, Kanban boards, e-sign proposals, 276+ MCP tools",
         compareHref: "/compare/honeybook/",
       },
       {

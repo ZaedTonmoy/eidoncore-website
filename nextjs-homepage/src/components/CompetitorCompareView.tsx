@@ -41,7 +41,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     competitorStartingPrice: "From $49/mo",
     competitorPricingUrl: "https://www.agencyhandy.com/pricing/",
     summary:
-      "While AgencyHandy covers basic client portals and invoicing, EidonCore gives you the full AI Workspace (111+ MCP tools), native proposals with e-signatures, and zero per-seat fees.",
+      "While AgencyHandy covers basic client portals and invoicing, EidonCore gives you the full AI Workspace (276+ MCP tools), native proposals with e-signatures, and zero per-seat fees.",
     eidoncoreAdvantage:
       "Save $1,200+/year on team seats while unlocking autonomous AI agent orchestration.",
     bestForEidoncore:
@@ -51,7 +51,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     pricingComparison:
       "AgencyHandy starts at $49/month with no permanent free tier. EidonCore offers a permanent Free plan ($0), Pro at $79/month (15 members), and Enterprise at $199/month (unlimited members).",
     features: [
-      { name: "Native AI Workspace (111+ MCP Tools)", eidoncore: true, competitor: false },
+      { name: "Native AI Workspace (276+ MCP Tools)", eidoncore: true, competitor: false },
       { name: "White-Label CNAME Custom Domain", eidoncore: true, competitor: true },
       { name: "Proposals with Digital E-Signatures", eidoncore: true, competitor: false },
       { name: "Kanban Task Boards & Subtasks", eidoncore: true, competitor: true },
@@ -171,7 +171,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     competitorStartingPrice: "From $11/user/mo (3-seat min)",
     competitorPricingUrl: "https://productive.io/pricing/",
     summary:
-      "Productive is a strong agency PSA platform for resource forecasting and multi-subsidiary finance, priced per user with a 3-seat minimum. EidonCore unifies projects, CRM, proposals, recurring Stripe billing, a white-label client portal, and a 111+ tool MCP AI Workspace on flat tier pricing.",
+      "Productive is a strong agency PSA platform for resource forecasting and multi-subsidiary finance, priced per user with a 3-seat minimum. EidonCore unifies projects, CRM, proposals, recurring Stripe billing, a white-label client portal, and a 276+ tool MCP AI Workspace on flat tier pricing.",
     eidoncoreAdvantage:
       "Predictable flat pricing ($0 Free, $79/mo Pro for 15 members, $199/mo Enterprise for unlimited members) with built-in white-label portals and proposals.",
     bestForEidoncore:
@@ -187,7 +187,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
       { name: "Project Budgets & Milestone Tracking", eidoncore: true, competitor: true },
       { name: "Interactive Proposals & E-Signatures", eidoncore: true, competitor: "Quotes / Docs" },
       { name: "Multi-Subsidiary Revenue Forecasting", eidoncore: false, competitor: true },
-      { name: "Native MCP AI Workspace (111+ Tools)", eidoncore: true, competitor: "Ultimate / Add-on" },
+      { name: "Native MCP AI Workspace (276+ Tools)", eidoncore: true, competitor: "Ultimate / Add-on" },
     ],
   },
   scoro: {
@@ -239,7 +239,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
       { name: "Native CRM & Interactive Proposals", eidoncore: true, competitor: false },
       { name: "Productized Services & Digital Storefront", eidoncore: true, competitor: false },
       { name: "Gantt Charts & Role Resource Scheduling", eidoncore: "Milestones", competitor: true },
-      { name: "Native MCP AI Workspace (111+ Tools)", eidoncore: true, competitor: false },
+      { name: "Native MCP AI Workspace (276+ Tools)", eidoncore: true, competitor: false },
     ],
   },
   suitedash: {
@@ -251,7 +251,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     summary:
       "SuiteDash packs many white-label portal, CRM, and billing features into flat tiers, but agencies often struggle with its dated interface and steep configuration curve. EidonCore delivers a clean, fast modern workspace with native MCP AI orchestration.",
     eidoncoreAdvantage:
-      "Fast, modern client experience clients actually enjoy using, plus 111+ MCP AI tools and instant onboarding.",
+      "Fast, modern client experience clients actually enjoy using, plus 276+ MCP AI tools and instant onboarding.",
     bestForEidoncore:
       "Choose EidonCore if you want a modern, high-speed client portal that looks great out of the box alongside native Claude/Cursor MCP automation.",
     bestForCompetitor:
@@ -260,7 +260,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
       "SuiteDash starts at $19/month (Start) up to $99/month (Pinnacle). EidonCore offers a $0 Free tier, $79/month Pro (15 members), and $199/month Enterprise (unlimited members).",
     features: [
       { name: "Modern, Fast Agency & Client UI", eidoncore: true, competitor: false },
-      { name: "Native AI Workspace (111+ MCP Tools)", eidoncore: true, competitor: false },
+      { name: "Native AI Workspace (276+ MCP Tools)", eidoncore: true, competitor: false },
       { name: "White-Label Custom CNAME Domain", eidoncore: true, competitor: true },
       { name: "Interactive Proposals & E-Signatures", eidoncore: true, competitor: true },
       { name: "Permanent Free Plan ($0/mo)", eidoncore: true, competitor: false },
@@ -286,7 +286,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
       "Plutio starts at $19/month for solo use and charges extra for team seats and white-label add-ons. EidonCore Pro is $79/month flat for 15 members with white-label portals included.",
     features: [
       { name: "15 Team Members Included on Pro", eidoncore: true, competitor: false },
-      { name: "Native AI Workspace (111+ MCP Tools)", eidoncore: true, competitor: false },
+      { name: "Native AI Workspace (276+ MCP Tools)", eidoncore: true, competitor: false },
       { name: "White-Label Custom CNAME Domain", eidoncore: true, competitor: "Add-on" },
       { name: "Proposals, Contracts & Invoicing", eidoncore: true, competitor: true },
       { name: "SLA Support Ticketing System", eidoncore: true, competitor: false },
@@ -311,7 +311,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     pricingComparison:
       "Agiled starts at $15/month (Basic) up to $79+/month for agency plans. EidonCore offers Free ($0), Pro ($79/mo for 15 members), and Enterprise ($199/mo unlimited).",
     features: [
-      { name: "Native AI Workspace (111+ MCP Tools)", eidoncore: true, competitor: false },
+      { name: "Native AI Workspace (276+ MCP Tools)", eidoncore: true, competitor: false },
       { name: "White-Label Custom CNAME Portal", eidoncore: true, competitor: true },
       { name: "Productized Services Storefront", eidoncore: true, competitor: false },
       { name: "CRM, Proposals & Recurring Billing", eidoncore: true, competitor: true },
@@ -342,7 +342,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
       { name: "Native CRM & E-Signature Proposals", eidoncore: true, competitor: false },
       { name: "Recurring Stripe Invoicing & Retainers", eidoncore: true, competitor: false },
       { name: "Milestones, Kanban & Team Chat", eidoncore: true, competitor: true },
-      { name: "Native AI Workspace (111+ MCP Tools)", eidoncore: true, competitor: false },
+      { name: "Native AI Workspace (276+ MCP Tools)", eidoncore: true, competitor: false },
       { name: "Permanent Free Plan ($0/mo)", eidoncore: true, competitor: true },
     ],
   },
@@ -368,7 +368,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
       { name: "Recurring Stripe Retainer Billing", eidoncore: true, competitor: false },
       { name: "Flat Team Pricing (No Per-Seat Fee)", eidoncore: true, competitor: false },
       { name: "Kanban Tasks, Lists & Time Tracking", eidoncore: true, competitor: true },
-      { name: "Native MCP AI Workspace (111+ Tools)", eidoncore: true, competitor: false },
+      { name: "Native MCP AI Workspace (276+ Tools)", eidoncore: true, competitor: false },
       { name: "Custom Docs & Whiteboard Views", eidoncore: "Projects & Files", competitor: true },
     ],
   },
@@ -394,7 +394,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
       { name: "Native Proposals & Stripe Invoicing", eidoncore: true, competitor: false },
       { name: "SLA Support Ticketing & Chat", eidoncore: true, competitor: "Add-on" },
       { name: "Kanban Boards & Project Tracking", eidoncore: true, competitor: true },
-      { name: "Native MCP AI Workspace (111+ Tools)", eidoncore: true, competitor: false },
+      { name: "Native MCP AI Workspace (276+ Tools)", eidoncore: true, competitor: false },
       { name: "Permanent Free Plan ($0/mo)", eidoncore: true, competitor: "2 seats max" },
     ],
   },

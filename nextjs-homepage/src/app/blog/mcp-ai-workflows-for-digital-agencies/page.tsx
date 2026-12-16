@@ -23,7 +23,7 @@ export default function McpAiWorkflowsPage() {
           heading: "How do agencies use MCP with Claude?",
           paragraphs: [
             "Agencies connect Claude Desktop, Cursor, or Windsurf to EidonCore's OAuth 2.1 MCP server so the assistant can read live workspace data and execute structured actions safely. In practice, teams use MCP with Claude to break down client scopes into tasks, summarize open support tickets before status calls, and draft proposals from their service catalog.",
-            "Model Context Protocol (MCP) is an open standard that lets AI tools call structured tools exposed by your software platform. EidonCore's AI Workspace includes a native MCP server with 111+ tool calls spanning projects, tasks, CRM, invoicing, proposals, and support tickets.",
+            "Model Context Protocol (MCP) is an open standard that lets AI tools call structured tools exposed by your software platform. EidonCore's AI Workspace includes a native MCP server with 276+ tool calls spanning projects, tasks, CRM, invoicing, proposals, and support tickets.",
           ],
           bullets: [
             "Project & Task Orchestration: Inspect active milestones, check overdue tasks, and generate structured task breakdowns from client scopes.",

@@ -214,7 +214,7 @@ export const siteContent = {
       },
       {
         q: "Does EidonCore support AI assistants?",
-        a: "Yes. EidonCore connects Claude, Cursor, and Windsurf to 111 live agency tools via the Model Context Protocol (MCP) using OAuth 2.1 PKCE authentication.",
+        a: "Yes. EidonCore connects Claude, Cursor, and Windsurf to 276 live agency tools via the Model Context Protocol (MCP) using OAuth 2.1 PKCE authentication.",
       },
     ],
   },

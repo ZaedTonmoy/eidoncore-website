@@ -79,7 +79,7 @@ export const TEAM_PROFILES: Record<"zaed" | "sakib", LeaderProfile> = {
       {
         title: "Scalable Web & API Architecture",
         description:
-          "Architects EidonCore's core web systems, REST APIs, outbound webhooks, and the 111+ tool MCP AI Workspace.",
+          "Architects EidonCore's core web systems, REST APIs, outbound webhooks, and the 276+ tool MCP AI Workspace.",
       },
       {
         title: "Security & Tenant Isolation",

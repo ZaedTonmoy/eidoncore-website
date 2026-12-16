@@ -292,7 +292,7 @@ export default function PricingPage() {
             "Free ($0/mo forever) includes 2 team members, 3 client organizations, 5 active projects, and core agency modules with no credit card required.",
             "Pro ($79/mo monthly or $67/mo billed annually ($799/yr)) supports 15 team members, 50 client organizations, 100 active projects, and custom CNAME white-labeling.",
             "Enterprise ($199/mo monthly or $150/mo billed annually ($1,799/yr)) includes unlimited team members, unlimited projects, unlimited clients, and priority email support.",
-            "All paid plans include a 14-day free trial, direct Stripe payouts with zero platform markup, and 111+ MCP AI Workspace tools.",
+            "All paid plans include a 14-day free trial, direct Stripe payouts with zero platform markup, and 276+ MCP AI Workspace tools.",
           ]}
         />
 

@@ -115,7 +115,7 @@ export default function BlogPage() {
             "Consolidating 5+ disconnected agency tools into one operating system cuts SaaS overhead and keeps client, project, and invoice records synchronized.",
             "White-label client portals with custom CNAME domains reduce client status emails and centralize file approvals, tickets, and payments.",
             "Tracking utilization rate, effective hourly rate, and gross delivery margin helps agencies scale profitably past $1M ARR.",
-            "Model Context Protocol (MCP) connects AI assistants like Claude and Cursor directly to 111+ live agency tools with role-based OAuth 2.1 controls.",
+            "Model Context Protocol (MCP) connects AI assistants like Claude and Cursor directly to 276+ live agency tools with role-based OAuth 2.1 controls.",
             "Published by the EidonCore Editorial Team · Updated December 2, 2026.",
           ]}
         />

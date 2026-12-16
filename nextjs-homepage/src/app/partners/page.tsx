@@ -60,7 +60,7 @@ export default function PartnersPage() {
               </Link>
               , and{" "}
               <Link href="/ai-workspace/" className="text-[#3F72AF] underline hover:opacity-80">
-                111 MCP AI tools
+                276 MCP AI tools
               </Link>
               , at flat $79 per month Pro and $199 per month Enterprise pricing.
             </span>,

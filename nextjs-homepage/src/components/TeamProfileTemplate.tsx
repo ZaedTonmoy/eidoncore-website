@@ -82,7 +82,7 @@ export default function TeamProfileTemplate({ profile }: { profile: LeaderProfil
                 </p>
 
                 <p className="mt-4 text-sm sm:text-base text-[#334155] leading-relaxed">
-                  We provide EidonCore as an all-in-one AI agency management platform unifying 21 native modules and 111 MCP AI tools, with plans starting at $0 per month.{" "}
+                  We provide EidonCore as an all-in-one AI agency management platform unifying 21 native modules and 276 MCP AI tools, with plans starting at $0 per month.{" "}
                   {profile.bio}
                 </p>
                 <p className="mt-3 text-sm sm:text-base text-[#64748B] leading-relaxed">

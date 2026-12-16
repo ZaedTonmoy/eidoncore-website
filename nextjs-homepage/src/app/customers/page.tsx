@@ -144,7 +144,7 @@ export default function CustomersPage() {
                     MCP-Native AI Workspace
                   </h3>
                   <p className="text-sm text-[#64748B] leading-relaxed">
-                    Connect Claude, Cursor, or Windsurf using OAuth 2.1 to query client statuses, draft updates, summarize tickets, and automate repetitive agency operations across 111+ tools.
+                    Connect Claude, Cursor, or Windsurf using OAuth 2.1 to query client statuses, draft updates, summarize tickets, and automate repetitive agency operations across 276+ tools.
                   </p>
                 </div>
               </div>
