@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import WhatIsEidoncore from "@/components/WhatIsEidoncore";
 import TrustBento from "@/components/TrustBento";
+import ExplainerVideoSection from "@/components/ExplainerVideoSection";
 import FeaturesBento from "@/components/FeaturesBento";
 import HowItWorks from "@/components/HowItWorks";
 import LiveLoopSection from "@/components/LiveLoopSection";
@@ -28,6 +29,9 @@ export default function Home() {
 
         {/* 3. TRUSTED BY 500+ AGENCIES WORLDWIDE & SECURITY BENTO */}
         <TrustBento />
+
+        {/* 3.5 PRODUCT EXPLAINER VIDEO */}
+        <ExplainerVideoSection />
 
         {/* 4. PLATFORM MODULES BENTO WITH EXPLORE ALL MODULES */}
         <FeaturesBento />

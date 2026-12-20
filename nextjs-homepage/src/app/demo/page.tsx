@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import InnerHero from "@/components/InnerHero";
+import ExplainerVideoSection from "@/components/ExplainerVideoSection";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import CTA from "@/components/CTA";
 import Testimonials from "@/components/Testimonials";
@@ -146,6 +147,8 @@ export default function DemoPage() {
             href: "/contact/",
           }}
         />
+
+        <ExplainerVideoSection id="tour-video" compact />
 
         <KeyTakeaways
           items={[
