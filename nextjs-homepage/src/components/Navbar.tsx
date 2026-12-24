@@ -79,16 +79,18 @@ export default function Navbar() {
     };
   }, []);
 
-  // Lock page scroll behind the mobile drawer without shifting fixed positioning
+  // Keep sticky header pinned when mobile drawer opens (avoid mutating html overflow which breaks sticky positioning)
   useEffect(() => {
     if (!mobileOpen) return;
-    const prevHtmlOverflow = document.documentElement.style.overflow;
-    const prevBodyOverflow = document.body.style.overflow;
-    document.documentElement.style.overflow = "hidden";
-    document.body.style.overflow = "hidden";
+    const onTouchMove = (e: TouchEvent) => {
+      const nav = document.getElementById("mobile-nav");
+      if (nav && !nav.contains(e.target as Node)) {
+        e.preventDefault();
+      }
+    };
+    document.addEventListener("touchmove", onTouchMove, { passive: false });
     return () => {
-      document.documentElement.style.overflow = prevHtmlOverflow;
-      document.body.style.overflow = prevBodyOverflow;
+      document.removeEventListener("touchmove", onTouchMove);
     };
   }, [mobileOpen]);
 
