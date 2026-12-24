@@ -239,7 +239,7 @@ export default function Navbar() {
       {mobileOpen && (
         <>
           <div
-            className="lg:hidden fixed inset-0 top-16 bg-black/20 backdrop-blur-[1px] z-40"
+            className="lg:hidden absolute left-0 right-0 top-full h-[100dvh] bg-black/20 backdrop-blur-[1px] z-40"
             onClick={() => setMobileOpen(false)}
             aria-hidden="true"
           />
@@ -249,7 +249,7 @@ export default function Navbar() {
             onClick={(e) => {
               if ((e.target as HTMLElement).closest("a")) setMobileOpen(false);
             }}
-            className="lg:hidden fixed top-16 left-0 right-0 z-50 border-t border-[#E7E7EA] bg-white px-4 sm:px-6 py-3 flex flex-col max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain shadow-lg animate-in fade-in slide-in-from-top-1 duration-200"
+            className="lg:hidden absolute top-full left-0 right-0 z-50 border-t border-[#E7E7EA] bg-white px-4 sm:px-6 py-3 flex flex-col max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain shadow-lg animate-in fade-in slide-in-from-top-1 duration-200"
           >
           {/* Features accordion */}
           <div className="border-b border-[#F1F5F9]">
