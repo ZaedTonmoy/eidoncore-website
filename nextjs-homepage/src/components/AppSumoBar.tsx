@@ -27,8 +27,8 @@ export default function AppSumoBar() {
       aria-label="AppSumo deal announcement"
       className="appsumo-bar relative z-[60] w-full bg-[#0F172A] text-white border-b border-white/10"
     >
-      <div className="max-w-[1320px] mx-auto px-3 sm:px-6 py-2.5 sm:py-2 flex items-center justify-between gap-2 sm:gap-4">
-        <div className="flex-1 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-center sm:text-left pr-6 sm:pr-0">
+      <div className="max-w-[1320px] mx-auto px-3 sm:px-6 py-2.5 sm:py-2 flex items-center justify-center sm:justify-between gap-2 sm:gap-4">
+        <div className="flex-1 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-center sm:text-left px-7 sm:px-0">
           <p className="text-[12px] sm:text-[13px] font-medium leading-snug text-white/95">
             <span className="inline-flex items-center px-1.5 py-0.5 mr-2 rounded bg-[#FFDF00] text-[#0F172A] text-[10px] font-extrabold uppercase tracking-wide align-middle">
               AppSumo
