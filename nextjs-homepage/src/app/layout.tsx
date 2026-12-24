@@ -3,7 +3,6 @@ import Script from "next/script";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import MotionProvider from "@/components/MotionProvider";
-import AppSumoBar from "@/components/AppSumoBar";
 import JsonLd from "@/components/JsonLd";
 import {
   GoogleAnalytics,
@@ -129,7 +128,6 @@ export default function RootLayout({
         <a href="#main-content" className="skip-link">
           Skip to content
         </a>
-        <AppSumoBar />
         <MotionProvider>{children}</MotionProvider>
       </body>
     </html>

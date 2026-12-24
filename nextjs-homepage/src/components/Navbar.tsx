@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown } from "lucide-react";
 import AnimatedButton from "./AnimatedButton";
+import AppSumoBar from "./AppSumoBar";
 import EidoncoreLogo from "./EidoncoreLogo";
 
 type NavDropdownId = "features" | "use-cases";
@@ -107,10 +108,12 @@ export default function Navbar() {
 
   return (
     <>
-      <header
-        ref={headerRef}
-        className="fixed top-0 left-0 right-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-[#E7E7EA]"
-      >
+      <div className="sticky top-0 left-0 right-0 z-50 w-full">
+        <AppSumoBar />
+        <header
+          ref={headerRef}
+          className="relative w-full bg-white/95 backdrop-blur-md border-b border-[#E7E7EA]"
+        >
       <div className="w-full max-w-[1240px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center group py-1 rounded-md" aria-label="EidonCore home">
@@ -351,8 +354,7 @@ export default function Navbar() {
         </>
       )}
     </header>
-    {/* Spacer to preserve 64px header height in document flow */}
-    <div className="h-16 w-full shrink-0" aria-hidden="true" />
+      </div>
     </>
   );
 }
