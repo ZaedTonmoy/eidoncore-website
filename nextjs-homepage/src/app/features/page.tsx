@@ -301,7 +301,7 @@ export default function FeaturesPage() {
         />
 
         {/* Category Pill Filters */}
-        <section className="py-6 border-b border-[#E7E7EA] bg-[#F8FAFC] sticky top-16 z-30 backdrop-blur-md bg-white/90">
+        <section className="py-6 border-b border-[#E7E7EA] bg-[#F8FAFC] sticky top-[var(--site-header-height,64px)] z-30 backdrop-blur-md bg-white/90">
           <div className="max-w-[1200px] mx-auto px-4 sm:px-6 flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar py-1">
             {CATEGORIES.map((cat) => (
               <button

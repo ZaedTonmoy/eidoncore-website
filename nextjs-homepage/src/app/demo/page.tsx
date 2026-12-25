@@ -160,7 +160,7 @@ export default function DemoPage() {
         />
 
         {/* 7 Steps Horizontal Navigation Bar */}
-        <section className="py-8 bg-[#F8FAFC] border-b border-[#E7E7EA] sticky top-16 z-30 backdrop-blur-md bg-white/90">
+        <section className="py-8 bg-[#F8FAFC] border-b border-[#E7E7EA] sticky top-[var(--site-header-height,64px)] z-30 backdrop-blur-md bg-white/90">
           <div className="max-w-[1200px] mx-auto px-4 sm:px-6 overflow-x-auto no-scrollbar">
             <div className="flex items-center gap-2 min-w-max">
               {TOUR_STEPS.map((s, idx) => (

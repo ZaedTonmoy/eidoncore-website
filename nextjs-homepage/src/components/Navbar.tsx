@@ -46,6 +46,27 @@ export default function Navbar() {
   const [mobileFeaturesOpen, setMobileFeaturesOpen] = useState(false);
   const [mobileUseCasesOpen, setMobileUseCasesOpen] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
+  const navWrapperRef = useRef<HTMLDivElement>(null);
+
+  // Publish full sticky header height (AppSumoBar + Navbar) so page-level sticky menus sit cleanly below it
+  useEffect(() => {
+    const el = navWrapperRef.current;
+    if (!el) return;
+    const updateHeight = () => {
+      document.documentElement.style.setProperty(
+        "--site-header-height",
+        `${Math.round(el.getBoundingClientRect().height)}px`
+      );
+    };
+    updateHeight();
+    const ro = new ResizeObserver(updateHeight);
+    ro.observe(el);
+    window.addEventListener("resize", updateHeight);
+    return () => {
+      ro.disconnect();
+      window.removeEventListener("resize", updateHeight);
+    };
+  }, []);
 
   const isActive = (href: string) => {
     const clean = href.split("#")[0];
@@ -110,7 +131,7 @@ export default function Navbar() {
 
   return (
     <>
-      <div className="sticky top-0 left-0 right-0 z-50 w-full">
+      <div ref={navWrapperRef} className="sticky top-0 left-0 right-0 z-50 w-full">
         <AppSumoBar />
         <header
           ref={headerRef}

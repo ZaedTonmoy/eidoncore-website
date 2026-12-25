@@ -1,13 +1,32 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { ArrowUpRight, X } from "lucide-react";
 
 const STORAGE_KEY = "eidoncore_appsumo_bar_dismissed_v1";
 const APPSUMO_URL = "https://appsumo.com/pl/eidoncore-link/";
+// Midnight Dhaka time (UTC+6) at the end of December 31, 2026
+const DISCOUNT_END_MS = new Date("2027-01-01T00:00:00+06:00").getTime();
 
 export default function AppSumoBar() {
   const [dismissed, setDismissed] = useState(false);
+  const [discountActive, setDiscountActive] = useState(
+    () => Date.now() < DISCOUNT_END_MS
+  );
+
+  useEffect(() => {
+    const remaining = DISCOUNT_END_MS - Date.now();
+    if (remaining <= 0) {
+      setDiscountActive(false);
+      return;
+    }
+    // Schedule automatic update if the tab stays open past midnight (cap to max 32-bit timeout)
+    const timer = window.setTimeout(
+      () => setDiscountActive(Date.now() < DISCOUNT_END_MS),
+      Math.min(remaining, 2147483647)
+    );
+    return () => window.clearTimeout(timer);
+  }, []);
 
   const handleClose = () => {
     try {
@@ -34,8 +53,14 @@ export default function AppSumoBar() {
               AppSumo
             </span>
             <span>
-              <strong className="font-semibold text-white">EidonCore</strong> is on sale on AppSumo: lifetime deal,{" "}
-              <span className="font-semibold text-emerald-300">15% off</span> for the first 100 buyers until December 31.
+              <strong className="font-semibold text-white">EidonCore</strong> is on sale on AppSumo: lifetime deal
+              {discountActive ? (
+                <>
+                  , <span className="font-semibold text-emerald-300">15% off</span> for the first 100 buyers until December 31.
+                </>
+              ) : (
+                "."
+              )}
             </span>
           </p>
 
