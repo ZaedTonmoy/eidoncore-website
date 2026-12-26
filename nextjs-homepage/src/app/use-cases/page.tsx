@@ -577,6 +577,7 @@ export default function UseCasesPage() {
             <div className="flex flex-wrap gap-2.5 text-xs font-semibold">
               {[
                 { label: "Marketing Agencies", href: "/use-cases/marketing-agencies/" },
+                { label: "Creative Agencies", href: "/use-cases/creative-agencies/" },
                 { label: "Design Studios", href: "/use-cases/design-studios/" },
                 { label: "Development Agencies", href: "/use-cases/development-agencies/" },
                 { label: "Consulting Firms", href: "/use-cases/consulting-firms/" },

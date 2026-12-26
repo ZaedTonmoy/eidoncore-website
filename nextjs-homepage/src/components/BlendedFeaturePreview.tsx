@@ -77,9 +77,19 @@ import {
 import BlendMockupCard from "@/components/BlendMockupCard";
 import ScreenshotComingSoon from "@/components/ScreenshotComingSoon";
 
+interface ProposalAddOn {
+  id: string;
+  title: string;
+  h3: string;
+  p: string;
+  price: number;
+  selected?: boolean;
+}
+
 // Optional sample content, so a page can show work its own readers recognise.
 // Without it, every screen keeps its default sample data.
 export interface PreviewSamples {
+  proposal?: { name: string; basePrice: number; addOns: ProposalAddOn[] };
   milestones?: Array<{ title: string; description: string }>; // three items
   services?: {
     filterLabel: string;
@@ -341,15 +351,19 @@ export default function BlendedFeaturePreview({
   });
 
   // State for Proposals Features
-  const [selectedAddons, setSelectedAddons] = useState<Record<string, boolean>>({
-    fintech: true,
-    webrtc: false,
-    qa_retainer: true,
-    robotics: false,
-    advisory: true,
-    starter_kit: false,
-    uikit: true,
-  });
+  const [selectedAddons, setSelectedAddons] = useState<Record<string, boolean>>(
+    samples?.proposal
+      ? Object.fromEntries(samples.proposal.addOns.map((item) => [item.id, !!item.selected]))
+      : {
+          fintech: true,
+          webrtc: false,
+          qa_retainer: true,
+          robotics: false,
+          advisory: true,
+          starter_kit: false,
+          uikit: true,
+        }
+  );
   const [proposalSignMode, setProposalSignMode] = useState<"draw" | "type">("draw");
   const [legalNameInput, setLegalNameInput] = useState<string>("Alex Morgan");
   const [signatureAgreed, setSignatureAgreed] = useState<boolean>(true);
@@ -3773,7 +3787,7 @@ export default function BlendedFeaturePreview({
   // CUSTOM EIDONCORE MODULE: PROPOSALS
   // =========================================================================
   if (moduleName.toLowerCase().includes("proposal")) {
-    const addonsData = [
+    const addonsData: ProposalAddOn[] = samples?.proposal?.addOns ?? [
       {
         id: "fintech",
         title: "Fintech Compliance & Payment Flow Audit",
@@ -3818,7 +3832,7 @@ export default function BlendedFeaturePreview({
       },
     ];
 
-    const baseProposalPrice = 32000;
+    const baseProposalPrice = samples?.proposal?.basePrice ?? 32000;
     const currentAddonsSum = addonsData.reduce((acc, item) => {
       return selectedAddons[item.id] ? acc + item.price : acc;
     }, 0);
@@ -3871,7 +3885,7 @@ export default function BlendedFeaturePreview({
                     Accept &amp; Sign Proposal
                   </div>
                   <p className="text-[10.5px] font-mono text-[#64748B] mt-0.5">
-                    #PROP-002 - WEB DESIGN &amp; DEVELOPMENT PROPOSAL (Copy)
+                    #PROP-002 - {samples?.proposal?.name ?? "WEB DESIGN & DEVELOPMENT PROPOSAL (Copy)"}
                   </p>
                 </div>
                 <button
@@ -3948,7 +3962,7 @@ export default function BlendedFeaturePreview({
               <div className="pt-3 border-t border-slate-100 flex flex-col gap-2.5">
                 <div className="flex items-center justify-between text-xs bg-slate-50 p-2.5 rounded-xl border border-slate-200/80">
                   <div className="flex items-center gap-3 text-slate-600">
-                    <span>Base: <b className="text-slate-900 font-mono font-bold">$32,000.00</b></span>
+                    <span>Base: <b className="text-slate-900 font-mono font-bold">${baseProposalPrice.toLocaleString("en-US", { minimumFractionDigits: 2 })}</b></span>
                     <span>Add-ons: <b className="text-indigo-600 font-mono font-bold">+${currentAddonsSum.toLocaleString("en-US", { minimumFractionDigits: 2 })}</b></span>
                   </div>
                   <div className="text-right">

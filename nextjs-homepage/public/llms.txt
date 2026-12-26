@@ -30,6 +30,7 @@ EidonCore is an AI agency management platform built for digital agencies, design
 
 ## Agency Use Cases
 
+- [Creative Agencies](https://eidoncore.com/use-cases/creative-agencies/): Proposals, multi-discipline projects, client approvals, retainers, and invoicing for agencies that mix design, copy, video, and campaign work.
 - [Design Studios](https://eidoncore.com/use-cases/design-studios/): Creative deliverable sharing, visual feedback approvals, revision round limits, and asset gallery delivery.
 - [Development Agencies](https://eidoncore.com/use-cases/development-agencies/): Sprint management, bug issue ticketing, milestone release invoicing, and GitHub/MCP webhook syncing.
 - [Marketing Agencies](https://eidoncore.com/use-cases/marketing-agencies/): Retainer budget burndown tracking, campaign deliverable schedules, and transparent client reporting.
