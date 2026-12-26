@@ -3,6 +3,88 @@
 import React from "react";
 import UseCasePageTemplate from "@/components/UseCasePageTemplate";
 import UseCaseFeatureRows from "@/components/UseCaseFeatureRows";
+import ResearchSection from "@/components/ResearchSection";
+import type { ResearchChartProps } from "@/components/ResearchChart";
+import { CreativeJobDoodle, RoundsDoodle } from "@/components/doodles/CreativeDoodles";
+
+// Figures read on the linked pages on December 26, 2026.
+const RESEARCH: ResearchChartProps[] = [
+  {
+    title: "Clients Rate Their Briefs Far Higher Than Agencies Do",
+    groups: [
+      {
+        statement: "Say the briefs are good",
+        bars: [
+          { label: "Marketers", value: 80, tone: "other" },
+          { label: "Creative agencies", value: 10 },
+        ],
+      },
+      {
+        statement: "Say they give clear strategic direction",
+        bars: [
+          { label: "Marketers", value: 78, tone: "other" },
+          { label: "Creative agencies", value: 5 },
+        ],
+      },
+    ],
+    takeaway: "an intake form asks every client the same questions before the work starts.",
+    source: {
+      name: "BetterBriefs Project, reported by the IPA",
+      year: 2021,
+      href: "https://ipa.co.uk/news/betterbriefs",
+      detail: "Survey of more than 1,700 marketers and agency staff in over 70 countries.",
+    },
+  },
+  {
+    title: "Agencies Are Less Happy With How Work Gets Approved",
+    groups: [
+      {
+        statement: "Say the approval process works well",
+        bars: [
+          { label: "Marketers", value: 56, tone: "other" },
+          { label: "Agencies", value: 23 },
+        ],
+      },
+      {
+        statement: "Say the right people sign off",
+        bars: [
+          { label: "Marketers", value: 62, tone: "other" },
+          { label: "Agencies", value: 43 },
+        ],
+      },
+    ],
+    takeaway: "each milestone goes to the client's approver, who approves it or asks for changes.",
+    source: {
+      name: "BetterIdeas Project, reported by the IPA",
+      year: 2025,
+      href: "https://ipa.co.uk/news/betterbriefs-creative-ideas/",
+      detail: "Survey of 1,034 agency, marketer and in-house people in 54 countries.",
+    },
+  },
+  {
+    title: "Unbilled Work Costs Agencies Thousands a Month",
+    groups: [
+      {
+        statement: "What US agencies say it costs them",
+        bars: [
+          { label: "$1,000 to $5,000 a month", value: 57 },
+          { label: "More than $5,000 a month", value: 30 },
+        ],
+      },
+      {
+        statement: "When a client asks for work outside the scope",
+        bars: [{ label: "Rarely or only sometimes charge for it", value: 78 }],
+      },
+    ],
+    takeaway: "unbilled hours go onto a draft invoice, and extra retainer hours are billed at your overtime rate.",
+    source: {
+      name: "Ignition",
+      year: 2025,
+      href: "https://www.ignitionapp.com/news/2025-agency-pricing-cashflow-report",
+      detail: "Survey of 273 agency managers and executives. Ignition sells billing software.",
+    },
+  },
+];
 
 export default function CreativeAgenciesPage() {
   return (
@@ -19,6 +101,19 @@ export default function CreativeAgenciesPage() {
         "Clients approve files and milestones, or ask for changes, from their own portal.",
         "You pay a flat price, not a price per person: free for 2 team members, $79 a month for 15, or $199 a month for unlimited.",
       ]}
+      introSection={
+        <section className="py-16 md:py-20 bg-white border-b border-[#E7E7EA]">
+          <div className="max-w-[860px] mx-auto px-4 sm:px-6">
+            <h2 className="[text-wrap:balance] text-2xl sm:text-3xl font-bold tracking-tight text-[#0F172A] text-center">
+              One Job, Several Crafts, One Place
+            </h2>
+            <p className="mt-2 mb-8 text-sm sm:text-base text-[#64748B] text-center">
+              A single brief can keep four people busy. The client still wants one answer and one invoice.
+            </p>
+            <CreativeJobDoodle />
+          </div>
+        </section>
+      }
       cardsHeading="Built for Agencies With More Than One Craft"
       cardsSubheading="When designers, writers and editors all work on the same client, these are the parts that keep everyone on the same page."
       cards={[
@@ -48,6 +143,26 @@ export default function CreativeAgenciesPage() {
         },
       ]}
       customSection={
+        <>
+        <ResearchSection
+          heading="Where Creative Jobs Lose Time and Money"
+          description={
+            <>
+              It typically takes five rounds to get to a signed-off idea, up from three in UK research from 2007 (
+              <a
+                href="https://ipa.co.uk/news/betterbriefs-creative-ideas/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#2F5F96] underline underline-offset-2 hover:text-[#0F172A]"
+              >
+                IPA, 2025
+              </a>
+              ). Three surveys show where the trouble starts: the brief, the sign-off and the work nobody bills for.
+            </>
+          }
+          picture={<RoundsDoodle />}
+          charts={RESEARCH}
+        />
         <UseCaseFeatureRows
           rows={[
             {
@@ -144,6 +259,7 @@ export default function CreativeAgenciesPage() {
             },
           ]}
         />
+        </>
       }
       relatedModules={[
         { label: "Proposals & E-Sign", href: "/proposals/", description: "Send proposals with optional extras, signatures and deposits." },

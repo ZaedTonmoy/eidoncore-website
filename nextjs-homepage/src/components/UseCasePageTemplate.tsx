@@ -31,6 +31,7 @@ export interface UseCasePageProps {
   breadcrumbs?: Array<{ label: string; href?: string }>;
   datePublished?: string;
   dateModified?: string;
+  introSection?: React.ReactNode;
   customSection?: React.ReactNode;
   relatedUseCases?: {
     heading: string;
@@ -53,6 +54,7 @@ export default function UseCasePageTemplate({
   breadcrumbs,
   datePublished = "2026-07-01",
   dateModified = "2026-12-05",
+  introSection,
   customSection,
   relatedUseCases,
   faqs,
@@ -95,6 +97,9 @@ export default function UseCasePageTemplate({
         />
 
         <KeyTakeaways items={takeaways} />
+
+        {/* Intro section (e.g. a picture of how the work flows) */}
+        {introSection}
 
         <section className="py-16 md:py-24 bg-[#F8FAFC] border-b border-[#E7E7EA]">
           <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
