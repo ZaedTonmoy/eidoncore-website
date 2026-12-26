@@ -11,10 +11,18 @@ import KeyTakeaways from "@/components/KeyTakeaways";
 import { getBlogPostingSchema, getFAQSchema } from "@/lib/schema";
 import { ArrowLeft, Calendar, Clock, ArrowRight } from "lucide-react";
 
+/** A paragraph, or a drawing or tool that stands between paragraphs. */
+export type BlogArticleBlock = React.ReactNode | { visual: React.ReactNode };
+
 export interface BlogArticleSection {
   heading: string;
-  paragraphs: string[];
-  bullets?: string[];
+  paragraphs: BlogArticleBlock[];
+  bullets?: React.ReactNode[];
+  table?: { caption: string; head: string[]; rows: string[][] };
+  /** Shown after the bullets and table. */
+  after?: BlogArticleBlock[];
+  youtube?: { id: string; title: string };
+  cta?: { label: string; href: string };
 }
 
 export interface BlogArticleProps {
@@ -29,6 +37,25 @@ export interface BlogArticleProps {
   sections: BlogArticleSection[];
   relatedLinks: Array<{ label: string; href: string; description: string }>;
   faqs?: Array<{ q: string; a: string }>;
+  /** Defaults to the first three sections. */
+  takeaways?: React.ReactNode[];
+  dateModified?: string;
+  author?: { name: string; href: string };
+  /** Absolute path of the article's own share image. */
+  shareImage?: string;
+}
+
+function isVisual(block: BlogArticleBlock): block is { visual: React.ReactNode } {
+  return typeof block === "object" && block !== null && "visual" in block;
+}
+
+function ArticleBlock({ block }: { block: BlogArticleBlock }) {
+  if (isVisual(block)) return <>{block.visual}</>;
+  return (
+    <p className="text-sm sm:text-base text-[#4A4E57] leading-relaxed [&_a]:text-[#2F5F96] [&_a]:font-medium [&_a]:underline [&_a]:underline-offset-2">
+      {block}
+    </p>
+  );
 }
 
 export default function BlogArticleTemplate({
@@ -43,13 +70,18 @@ export default function BlogArticleTemplate({
   sections,
   relatedLinks,
   faqs,
+  takeaways,
+  dateModified = "2026-12-07",
+  author = { name: "EidonCore Team", href: "/about/" },
+  shareImage,
 }: BlogArticleProps) {
   const schema = getBlogPostingSchema({
     title,
     summary: description,
     date: isoDate,
-    dateModified: "2026-12-07",
+    dateModified,
     href: `/blog/${slug}/`,
+    image: shareImage,
   });
 
   return (
@@ -75,8 +107,8 @@ export default function BlogArticleTemplate({
               <div className="flex flex-wrap items-center gap-4">
                 <span className="text-[#0F172A] font-semibold">
                   By{" "}
-                  <Link href="/about/" className="text-[#3F72AF] hover:underline">
-                    EidonCore Team
+                  <Link href={author.href} className="text-[#3F72AF] hover:underline">
+                    {author.name}
                   </Link>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
@@ -104,9 +136,12 @@ export default function BlogArticleTemplate({
             <KeyTakeaways
               compact
               className="mb-10"
-              items={sections
-                .slice(0, 3)
-                .map((s) => `${s.heading}: ${s.paragraphs[0]}`)}
+              items={
+                takeaways ??
+                sections
+                  .slice(0, 3)
+                  .map((s) => `${s.heading}: ${s.paragraphs[0]}`)
+              }
             />
 
             <div className="space-y-10">
@@ -117,22 +152,85 @@ export default function BlogArticleTemplate({
                   </h2>
                   <div className="space-y-4">
                     {section.paragraphs.map((p, idx) => (
-                      <p
-                        key={idx}
-                        className="text-sm sm:text-base text-[#4A4E57] leading-relaxed"
-                      >
-                        {p}
-                      </p>
+                      <ArticleBlock key={idx} block={p} />
                     ))}
                   </div>
                   {section.bullets && section.bullets.length > 0 && (
                     <ul className="mt-4 space-y-2.5 pl-5 list-disc text-sm sm:text-base text-[#334155]">
                       {section.bullets.map((b, idx) => (
-                        <li key={idx} className="leading-relaxed">
+                        <li key={idx} className="leading-relaxed [&_a]:text-[#2F5F96] [&_a]:font-medium [&_a]:underline [&_a]:underline-offset-2">
                           {b}
                         </li>
                       ))}
                     </ul>
+                  )}
+                  {section.table && (
+                    <div
+                      className="mt-6 overflow-x-auto rounded-xl border border-[#E2E8F0]"
+                      role="region"
+                      aria-label={section.table.caption}
+                      tabIndex={0}
+                    >
+                      <table className="w-full min-w-[560px] text-left text-sm text-[#334155]">
+                        <caption className="sr-only">{section.table.caption}</caption>
+                        <thead className="bg-[#F8FAFC] text-[#0F172A]">
+                          <tr>
+                            {section.table.head.map((h) => (
+                              <th key={h} scope="col" className="px-4 py-3 font-semibold">
+                                {h}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {section.table.rows.map((row) => (
+                            <tr key={row[0]} className="border-t border-[#E2E8F0]">
+                              {row.map((cell, idx) =>
+                                idx === 0 ? (
+                                  <th key={idx} scope="row" className="px-4 py-3 font-medium text-[#0F172A]">
+                                    {cell}
+                                  </th>
+                                ) : (
+                                  <td key={idx} className="px-4 py-3">
+                                    {cell}
+                                  </td>
+                                )
+                              )}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+                  {section.after && (
+                    <div className="mt-6 space-y-4">
+                      {section.after.map((p, idx) => (
+                        <ArticleBlock key={idx} block={p} />
+                      ))}
+                    </div>
+                  )}
+                  {section.youtube && (
+                    <div className="mt-6 aspect-video overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#0F172A]">
+                      <iframe
+                        src={`https://www.youtube-nocookie.com/embed/${section.youtube.id}`}
+                        title={section.youtube.title}
+                        loading="lazy"
+                        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                        referrerPolicy="strict-origin-when-cross-origin"
+                        className="h-full w-full"
+                      />
+                    </div>
+                  )}
+                  {section.cta && (
+                    <a
+                      href={section.cta.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#0F172A] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1E293B] transition-colors"
+                    >
+                      {section.cta.label}
+                      <ArrowRight size={14} aria-hidden="true" />
+                    </a>
                   )}
                 </section>
               ))}

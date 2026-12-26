@@ -1,0 +1,129 @@
+/* Doodles rest in their finished state. Script sets data-state to "wait" and
+   then "play" once they scroll into view, so they stay complete without
+   JavaScript and with reduced motion. Each part sets its own delay in --d. */
+.stage svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.stage[data-state="wait"] :is(.pop, .drop, .fade) {
+  opacity: 0;
+}
+
+.stage[data-state="wait"] .draw {
+  stroke-dashoffset: 1;
+}
+
+.pop,
+.sway {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+
+.stage[data-state="play"] .pop {
+  animation: pop 0.45s cubic-bezier(0.3, 1.5, 0.6, 1) var(--d, 0s) both;
+}
+
+.stage[data-state="play"] .drop {
+  animation: drop 0.5s cubic-bezier(0.3, 1.3, 0.6, 1) var(--d, 0s) both;
+}
+
+.stage[data-state="play"] .fade {
+  animation: fade 0.5s ease-out var(--d, 0s) both;
+}
+
+.stage[data-state="play"] .draw {
+  animation: draw var(--t, 0.8s) ease-in-out var(--d, 0s) both;
+}
+
+.stage[data-state="play"] .sway {
+  animation: sway 1.2s ease-in-out var(--d, 0s) 2;
+}
+
+.stage[data-state="play"] .gather {
+  animation: gather 0.9s cubic-bezier(0.6, 0, 0.3, 1.15) var(--d, 0s) both;
+}
+
+.stage[data-state="wait"] .gather {
+  transform: translate(var(--x), var(--y)) rotate(var(--r));
+}
+
+.gather {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Only the "before" moment of a doodle: hidden once it has played. */
+.before {
+  opacity: 0;
+}
+
+.stage[data-state="wait"] .before {
+  opacity: 1;
+}
+
+.stage[data-state="play"] .before {
+  animation: leave 0.4s ease-in var(--d, 0s) both;
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+}
+
+@keyframes drop {
+  from {
+    opacity: 0;
+    transform: translateY(-46px);
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+@keyframes sway {
+  25% {
+    transform: rotate(-3deg);
+  }
+  75% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes gather {
+  from {
+    transform: translate(var(--x), var(--y)) rotate(var(--r));
+  }
+}
+
+@keyframes leave {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage * {
+    animation: none !important;
+  }
+}

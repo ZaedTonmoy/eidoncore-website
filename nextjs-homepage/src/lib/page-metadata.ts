@@ -3,10 +3,17 @@ import pages from "@/content/page-metadata.json";
 
 // Keep search and social metadata aligned, including images: Next.js replaces
 // nested openGraph objects rather than merging them with the root layout.
+// An entry may name its own 1200x630 share image, as a path under /public.
+interface PageEntry {
+  title: string;
+  description: string;
+  shareImage?: { src: string; alt: string };
+}
+
 export function pageMetadata(route: keyof typeof pages): Metadata {
-  const { title, description } = pages[route];
+  const { title, description, shareImage }: PageEntry = pages[route];
   const url = `https://eidoncore.com/${route}/`;
-  const image = "https://eidoncore.com/images/og-image.webp";
+  const image = `https://eidoncore.com${shareImage?.src ?? "/images/og-image.webp"}`;
   return {
     title,
     description,
@@ -35,7 +42,7 @@ export function pageMetadata(route: keyof typeof pages): Metadata {
       siteName: "EidonCore",
       type: "website",
       locale: "en_US",
-      images: [{ url: image, width: 1200, height: 630, alt: "EidonCore Platform" }],
+      images: [{ url: image, width: 1200, height: 630, alt: shareImage?.alt ?? "EidonCore Platform" }],
     },
     twitter: {
       card: "summary_large_image",

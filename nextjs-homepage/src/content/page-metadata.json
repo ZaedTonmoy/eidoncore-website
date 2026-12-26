@@ -175,6 +175,14 @@
     "title": "Getting Started Guide | EidonCore Documentation",
     "description": "Comprehensive guides and tutorials for every EidonCore feature: client portals, AI workspace, automations, billing, and team permissions."
   },
+  "blog/agency-management-software-cost": {
+    "title": "How Much Does Agency Management Software Cost? | EidonCore",
+    "description": "Real prices from five agency tools. A 10-person team pays $480 to $2,999 a year, or $99 once. See how per-seat, flat and lifetime pricing compare.",
+    "shareImage": {
+      "src": "/images/agency-software-cost-10-people-og.png",
+      "alt": "Bar chart of what six agency software plans cost a 10-person team in the first year"
+    }
+  },
   "blog/what-is-agency-management-software": {
     "title": "What Is Agency Management Software? Guide | EidonCore",
     "description": "Learn what agency management software is, which disconnected tools it replaces, and how unified platforms help digital agencies manage projects and clients."

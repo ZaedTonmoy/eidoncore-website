@@ -14,6 +14,16 @@ import { BookOpen, Calendar, Clock, ArrowRight, Sparkles } from "lucide-react";
 
 const ARTICLES = [
   {
+    title: "How Much Does Agency Management Software Cost?",
+    tag: "Pricing",
+    readTime: "7 min read",
+    date: "Dec 2026",
+    isoDate: "2026-12-26",
+    summary:
+      "Real prices from five tools, what a 10-person agency pays in a year, and how per-seat plans, flat plans and lifetime deals compare.",
+    href: "/blog/agency-management-software-cost/",
+  },
+  {
     title: "What Is Agency Management Software? A Complete Guide",
     tag: "Guide",
     readTime: "6 min read",
@@ -116,7 +126,7 @@ export default function BlogPage() {
             "White-label client portals with custom CNAME domains reduce client status emails and centralize file approvals, tickets, and payments.",
             "Tracking utilization rate, effective hourly rate, and gross delivery margin helps agencies scale profitably past $1M ARR.",
             "Model Context Protocol (MCP) connects AI assistants like Claude and Cursor directly to 276+ live agency tools with role-based OAuth 2.1 controls.",
-            "Published by the EidonCore Editorial Team · Updated December 2, 2026.",
+            "Published by the EidonCore Editorial Team · Updated December 26, 2026.",
           ]}
         />
 

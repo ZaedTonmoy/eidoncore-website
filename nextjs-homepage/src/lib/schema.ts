@@ -295,6 +295,7 @@ export function getBlogPostingSchema(article: {
   dateModified?: string;
   href: string;
   author?: string;
+  image?: string;
 }) {
   const articleUrl = article.href.startsWith("http")
     ? article.href
@@ -320,7 +321,7 @@ export function getBlogPostingSchema(article: {
       "@type": "WebPage",
       "@id": articleUrl,
     },
-    image: `${BASE_URL}/images/og-image.webp`,
+    image: `${BASE_URL}${article.image || "/images/og-image.webp"}`,
   };
 }
 
