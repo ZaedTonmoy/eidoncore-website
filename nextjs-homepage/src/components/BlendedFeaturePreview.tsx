@@ -77,12 +77,24 @@ import {
 import BlendMockupCard from "@/components/BlendMockupCard";
 import ScreenshotComingSoon from "@/components/ScreenshotComingSoon";
 
+// Optional sample content, so a page can show work its own readers recognise.
+// Without it, every screen keeps its default sample data.
+export interface PreviewSamples {
+  milestones?: Array<{ title: string; description: string }>; // three items
+  services?: {
+    filterLabel: string;
+    items: Array<{ title: string; description: string; price: string; period?: string; badge: string }>; // four items
+  };
+  timeEntryTasks?: string[]; // four items
+}
+
 interface BlendedFeaturePreviewProps {
   image?: string;
   title: string;
   isReverse?: boolean;
   moduleName: string;
   featureIndex: string;
+  samples?: PreviewSamples;
 }
 
 export default function BlendedFeaturePreview({
@@ -90,6 +102,7 @@ export default function BlendedFeaturePreview({
   title,
   moduleName,
   featureIndex,
+  samples,
 }: BlendedFeaturePreviewProps) {
   // Live animated state for Tasks features
   const [activeTaskView, setActiveTaskView] = useState<"board" | "list">("board");
@@ -5660,6 +5673,13 @@ export default function BlendedFeaturePreview({
     // FEATURE 01: Productized Catalog (Services Catalog Grid - Screenshot 2)
     // =========================================================================
     if (featureIndex === "01") {
+      const services = samples?.services?.items ?? [
+        { title: "Cloud VPS Architecture", description: "Dedicated cloud VPS resources, isolated environment, and enterprise performance.", price: "$40", period: "/mo", badge: "Recurring" },
+        { title: "Managed Web Infrastructure", description: "High-speed cloud hosting with SSL, automated backups, and monitored cloud uptime.", price: "$19", period: "/mo", badge: "Recurring" },
+        { title: "Security & WAF Shield", description: "", price: "", badge: "Recurring" },
+        { title: "Core Vitals Performance", description: "", price: "", badge: "Recurring" },
+      ];
+
       return (
         <div className="relative w-full max-w-xl group min-w-0">
           <BlendMockupCard className="bg-white p-3.5 sm:p-4 rounded-2xl w-full min-w-0 flex flex-col gap-3 text-slate-800">
@@ -5724,7 +5744,7 @@ export default function BlendedFeaturePreview({
                 }`}
               >
                 <span>All</span>
-                <span className="bg-white/80 px-1 rounded-full text-[9px] font-bold">7</span>
+                <span className="bg-white/80 px-1 rounded-full text-[9px] font-bold">{samples?.services ? services.length : 7}</span>
               </button>
               <button
                 type="button"
@@ -5736,8 +5756,8 @@ export default function BlendedFeaturePreview({
                 }`}
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-                <span>WordPress Plugin</span>
-                <span className="bg-white/80 px-1 rounded-full text-[9px] font-bold">0</span>
+                <span>{samples?.services?.filterLabel ?? "WordPress Plugin"}</span>
+                <span className="bg-white/80 px-1 rounded-full text-[9px] font-bold">{samples?.services ? services.length : 0}</span>
               </button>
             </div>
 
@@ -5754,19 +5774,19 @@ export default function BlendedFeaturePreview({
                     </div>
                     <div className="p-3">
                       <span className="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-[10px] font-semibold mb-1 border border-blue-100">
-                        Recurring
+                        {services[0].badge}
                       </span>
                       <div className="text-xs font-bold text-slate-900 tracking-tight leading-snug">
-                        Cloud VPS Architecture
+                        {services[0].title}
                       </div>
                       <p className="text-[11px] text-slate-500 mt-1 line-clamp-2 leading-relaxed">
-                        Dedicated cloud VPS resources, isolated environment, and enterprise performance.
+                        {services[0].description}
                       </p>
                     </div>
                   </div>
                   <div className="p-3 pt-0 flex items-center justify-between border-t border-slate-100/80 mt-1">
                     <div className="text-xs font-extrabold text-slate-900">
-                      $40 <span className="text-[10px] font-normal text-slate-500">/mo</span>
+                      {services[0].price} <span className="text-[10px] font-normal text-slate-500">{services[0].period}</span>
                     </div>
                     <div className="w-5 h-5 rounded-full border border-slate-200 flex items-center justify-center text-slate-500 hover:text-slate-900 shadow-2xs">
                       <ArrowRight size={10} />
@@ -5784,19 +5804,19 @@ export default function BlendedFeaturePreview({
                     </div>
                     <div className="p-3">
                       <span className="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-[10px] font-semibold mb-1 border border-blue-100">
-                        Recurring
+                        {services[1].badge}
                       </span>
                       <div className="text-xs font-bold text-slate-900 tracking-tight leading-snug">
-                        Managed Web Infrastructure
+                        {services[1].title}
                       </div>
                       <p className="text-[11px] text-slate-500 mt-1 line-clamp-2 leading-relaxed">
-                        High-speed cloud hosting with SSL, automated backups, and monitored cloud uptime.
+                        {services[1].description}
                       </p>
                     </div>
                   </div>
                   <div className="p-3 pt-0 flex items-center justify-between border-t border-slate-100/80 mt-1">
                     <div className="text-xs font-extrabold text-slate-900">
-                      $19 <span className="text-[10px] font-normal text-slate-500">/mo</span>
+                      {services[1].price} <span className="text-[10px] font-normal text-slate-500">{services[1].period}</span>
                     </div>
                     <div className="w-5 h-5 rounded-full border border-slate-200 flex items-center justify-center text-slate-500 hover:text-slate-900 shadow-2xs">
                       <ArrowRight size={10} />
@@ -5813,9 +5833,9 @@ export default function BlendedFeaturePreview({
                   </div>
                   <div className="p-3">
                     <span className="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-[10px] font-semibold mb-1 border border-blue-100">
-                      Recurring
+                      {services[2].badge}
                     </span>
-                    <div className="text-xs font-bold text-slate-900 tracking-tight">Security & WAF Shield</div>
+                    <div className="text-xs font-bold text-slate-900 tracking-tight">{services[2].title}</div>
                   </div>
                 </div>
 
@@ -5828,9 +5848,9 @@ export default function BlendedFeaturePreview({
                   </div>
                   <div className="p-3">
                     <span className="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-[10px] font-semibold mb-1 border border-blue-100">
-                      Recurring
+                      {services[3].badge}
                     </span>
-                    <div className="text-xs font-bold text-slate-900 tracking-tight">Core Vitals Performance</div>
+                    <div className="text-xs font-bold text-slate-900 tracking-tight">{services[3].title}</div>
                   </div>
                 </div>
               </div>
@@ -6247,6 +6267,12 @@ export default function BlendedFeaturePreview({
     // Matches screenshot media_1791143193949.png 100%
     // =========================================================================
     if (featureIndex === "02") {
+      const milestones = samples?.milestones ?? [
+        { title: "Core Architecture & UX", description: "Design tokens, user journey flows & initial client review" },
+        { title: "API Integration & Database", description: "Authentication endpoints, webhooks & storage pipeline" },
+        { title: "Production Handover & QA", description: "Staging tests, client sign-off & DNS launch checklist" },
+      ];
+
       return (
         <div className="relative w-full max-w-xl group min-w-0">
           {/* Wrapped in BlendMockupCard for smooth light theme edge blending */}
@@ -6320,8 +6346,8 @@ export default function BlendedFeaturePreview({
                   1
                 </div>
                 <div className="bg-white rounded-xl border border-slate-200/80 p-3.5 sm:p-4 shadow-2xs">
-                  <div className="text-sm font-bold text-slate-900 tracking-tight">Core Architecture & UX</div>
-                  <p className="text-xs text-slate-500 mt-0.5">Design tokens, user journey flows & initial client review</p>
+                  <div className="text-sm font-bold text-slate-900 tracking-tight">{milestones[0].title}</div>
+                  <p className="text-xs text-slate-500 mt-0.5">{milestones[0].description}</p>
                   <div className="flex flex-wrap items-center gap-3 mt-3 pt-1">
                     <div className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-medium text-slate-700 shadow-2xs">
                       <span>In Progress</span>
@@ -6346,8 +6372,8 @@ export default function BlendedFeaturePreview({
                   2
                 </div>
                 <div className="bg-white rounded-xl border border-slate-200/80 p-3.5 sm:p-4 shadow-2xs">
-                  <div className="text-sm font-bold text-slate-900 tracking-tight">API Integration & Database</div>
-                  <p className="text-xs text-slate-500 mt-0.5">Authentication endpoints, webhooks & storage pipeline</p>
+                  <div className="text-sm font-bold text-slate-900 tracking-tight">{milestones[1].title}</div>
+                  <p className="text-xs text-slate-500 mt-0.5">{milestones[1].description}</p>
                   <div className="flex flex-wrap items-center gap-3 mt-3 pt-1">
                     <div className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-medium text-slate-700 shadow-2xs">
                       <span>Not Started</span>
@@ -6372,8 +6398,8 @@ export default function BlendedFeaturePreview({
                   3
                 </div>
                 <div className="bg-white rounded-xl border border-slate-200/80 p-3.5 sm:p-4 shadow-2xs">
-                  <div className="text-sm font-bold text-slate-900 tracking-tight">Production Handover & QA</div>
-                  <p className="text-xs text-slate-500 mt-0.5">Staging tests, client sign-off & DNS launch checklist</p>
+                  <div className="text-sm font-bold text-slate-900 tracking-tight">{milestones[2].title}</div>
+                  <p className="text-xs text-slate-500 mt-0.5">{milestones[2].description}</p>
                   <div className="flex flex-wrap items-center gap-3 mt-3 pt-1">
                     <div className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white border border-slate-200 rounded-lg text-xs font-medium text-slate-700 shadow-2xs">
                       <span>Not Started</span>
@@ -6401,6 +6427,13 @@ export default function BlendedFeaturePreview({
     // Matches screenshot media_1791143196054.png 100%
     // =========================================================================
     if (featureIndex === "03") {
+      const timeTasks = samples?.timeEntryTasks ?? [
+        "Google Search Console & SEO QA",
+        "Duplicate footer responsive module fix",
+        "Client authorization request header",
+        "FAQ Accordion & search filter indexing",
+      ];
+
       return (
         <div className="relative w-full max-w-xl group min-w-0">
           {/* Wrapped in BlendMockupCard for smooth light theme edge blending */}
@@ -6513,7 +6546,7 @@ export default function BlendedFeaturePreview({
                     1h 30m
                   </div>
                   <div className="hidden sm:block sm:col-span-4 text-slate-600 truncate">
-                    Google Search Console & SEO QA
+                    {timeTasks[0]}
                   </div>
                   <div className="col-span-3 sm:col-span-2 text-center">
                     <span className="inline-block px-2 py-0.5 rounded-md text-[10px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200/60">
@@ -6537,7 +6570,7 @@ export default function BlendedFeaturePreview({
                     1h
                   </div>
                   <div className="hidden sm:block sm:col-span-4 text-slate-600 truncate">
-                    Duplicate footer responsive module fix
+                    {timeTasks[1]}
                   </div>
                   <div className="col-span-3 sm:col-span-2 text-center">
                     <span className="inline-block px-2 py-0.5 rounded-md text-[10px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200/60">
@@ -6561,7 +6594,7 @@ export default function BlendedFeaturePreview({
                     1h 30m
                   </div>
                   <div className="hidden sm:block sm:col-span-4 text-slate-600 truncate">
-                    Client authorization request header
+                    {timeTasks[2]}
                   </div>
                   <div className="col-span-3 sm:col-span-2 text-center">
                     <span className="inline-block px-2 py-0.5 rounded-md text-[10px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200/60">
@@ -6585,7 +6618,7 @@ export default function BlendedFeaturePreview({
                     1h 20m
                   </div>
                   <div className="hidden sm:block sm:col-span-4 text-slate-600 truncate">
-                    FAQ Accordion & search filter indexing
+                    {timeTasks[3]}
                   </div>
                   <div className="col-span-3 sm:col-span-2 text-center">
                     <span className="inline-block px-2 py-0.5 rounded-md text-[10px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200/60">

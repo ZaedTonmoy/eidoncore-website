@@ -35,7 +35,7 @@ EidonCore is an AI agency management platform built for digital agencies, design
 - [Marketing Agencies](https://eidoncore.com/use-cases/marketing-agencies/): Retainer budget burndown tracking, campaign deliverable schedules, and transparent client reporting.
 - [Consulting Firms](https://eidoncore.com/use-cases/consulting-firms/): Scope of work (SOW) proposals, multi-stakeholder billing, and executive client portals.
 - [Freelancers](https://eidoncore.com/use-cases/freelancers/): All-in-one business management replacing 5 separate apps with professional client-facing branding.
-- [SEO Agencies](https://eidoncore.com/use-cases/seo-agencies/): Monthly SEO retainers, automated reporting, and client deliverables in one portal.
+- [SEO Agencies](https://eidoncore.com/use-cases/seo-agencies/): SEO agency management software for retainers, audit projects, tracked hours, client approvals, monthly reports, and invoicing. Works alongside SEO tools; it doesn't track rankings.
 - [Social Media Agencies](https://eidoncore.com/use-cases/social-media-agencies/): Content approval workflows, retainer billing, and client messaging.
 - [Web Design Agencies](https://eidoncore.com/use-cases/web-design-agencies/): Milestone approvals, staging handoffs, and productized web design packages.
 - [Branding Agencies](https://eidoncore.com/use-cases/branding-agencies/): Brand guideline delivery, interactive proposals, and revision tracking.

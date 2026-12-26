@@ -29,6 +29,15 @@ export interface UseCasePageProps {
   cards: UseCaseCard[];
   relatedModules: Array<{ label: string; href: string; description: string }>;
   breadcrumbs?: Array<{ label: string; href?: string }>;
+  datePublished?: string;
+  dateModified?: string;
+  customSection?: React.ReactNode;
+  relatedUseCases?: {
+    heading: string;
+    description: string;
+    links: Array<{ label: string; href: string }>;
+  };
+  faqs?: Array<{ q: string; a: string }>;
 }
 
 export default function UseCasePageTemplate({
@@ -42,6 +51,11 @@ export default function UseCasePageTemplate({
   cards,
   relatedModules,
   breadcrumbs,
+  datePublished = "2026-07-01",
+  dateModified = "2026-12-05",
+  customSection,
+  relatedUseCases,
+  faqs,
 }: UseCasePageProps) {
   const crumbs = breadcrumbs || [
     { label: "Home", href: "/" },
@@ -58,8 +72,8 @@ export default function UseCasePageTemplate({
           title,
           description,
           path,
-          datePublished: "2026-07-01",
-          dateModified: "2026-12-05",
+          datePublished,
+          dateModified,
         })}
       />
       <Navbar />
@@ -119,6 +133,9 @@ export default function UseCasePageTemplate({
           </div>
         </section>
 
+        {/* Custom section (e.g. feature rows with live previews) */}
+        {customSection}
+
         <section className="py-16 md:py-20 bg-white border-b border-[#E7E7EA]">
           <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
             <h2 className="text-xl sm:text-2xl font-bold text-[#0F172A] mb-6">
@@ -146,7 +163,28 @@ export default function UseCasePageTemplate({
           </div>
         </section>
 
-        <FAQSection />
+        {relatedUseCases && (
+          <section className="py-12 bg-[#F8FAFC] border-b border-[#E7E7EA]">
+            <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
+              <h2 className="text-lg font-bold text-[#0F172A]">{relatedUseCases.heading}</h2>
+              <p className="mt-1 mb-4 text-sm text-[#64748B]">{relatedUseCases.description}</p>
+              <div className="flex flex-wrap gap-2.5 text-xs font-semibold">
+                {relatedUseCases.links.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="px-3.5 py-2 rounded-lg bg-white border border-[#E2E8F0] text-[#0F172A] hover:border-[#3F72AF] hover:text-[#3F72AF] transition-colors inline-flex items-center gap-1.5"
+                  >
+                    {item.label}
+                    <ArrowRight size={12} />
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        <FAQSection items={faqs} />
         <CTA />
       </main>
 
