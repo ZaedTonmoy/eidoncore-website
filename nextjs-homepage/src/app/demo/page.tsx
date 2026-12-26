@@ -155,7 +155,7 @@ export default function DemoPage() {
             "The 7-step interactive tour walks through the complete agency lifecycle: intake, proposals, CRM, Kanban delivery, client portals, invoicing, and AI Workspace.",
             "Approved proposals with digital e-signatures automatically convert into active projects and Stripe-ready milestone invoices.",
             "Clients collaborate inside your custom CNAME white-label portal without ever seeing EidonCore branding.",
-            "Start a 14-day free Pro trial at register.eidoncore.com with zero credit card required and full access to all 21 modules.",
+            "Start a 14-day free Pro trial at register.eidoncore.com with zero credit card required and full access to every Pro feature.",
           ]}
         />
 

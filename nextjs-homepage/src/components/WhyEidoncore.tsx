@@ -32,7 +32,7 @@ const CARDS: DiffCard[] = [
   {
     num: "02 / 04",
     title: "Full White-Label",
-    desc: "Custom logo, colors, fonts, email templates, and even your own domain. Enterprise plans remove all EidonCore branding - your clients see only your brand.",
+    desc: "Enterprise gives you a custom logo, colors, fonts, email templates, and even your own domain, with all EidonCore branding removed - your clients see only your brand.",
     icon: <Palette size={20} className="text-purple-600" />,
   },
   {

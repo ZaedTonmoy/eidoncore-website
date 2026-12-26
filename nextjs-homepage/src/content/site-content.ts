@@ -157,7 +157,7 @@ export const siteContent = {
           "30 Services",
           "20 Automations",
           "10 GB Storage",
-          "AI Workspace (21 Modules)",
+          "AI Workspace (Read + Task Updates)",
           "Advanced Reports",
           "Custom Roles & Permissions",
           "Branded Emails & Client Portal",
@@ -198,7 +198,7 @@ export const siteContent = {
       },
       {
         q: "Can I use my own domain?",
-        a: "Absolutely. Pro and Enterprise plans allow you to map your own custom domain (e.g., portal.youragency.com) to the client portal so clients see only your agency's brand.",
+        a: "Yes, on the Enterprise plan. You can map your own custom domain (e.g., portal.youragency.com) to the client portal so clients see only your agency's brand. Pro includes a branded client portal on your EidonCore address.",
       },
       {
         q: "What happens after the 14-day trial?",

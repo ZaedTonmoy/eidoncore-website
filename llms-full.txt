@@ -118,17 +118,17 @@ Agencies can point a custom DNS CNAME record (e.g., `portal.youragency.com`) to 
 
 - **Free Plan**: $0/month forever
   - 2 team members, 3 client organizations, 5 active projects
-  - 3 productized services, 1 intake form, 500 MB secure storage
+  - 3 productized services, support tickets, 500 MB secure storage
   - Basic financial reports and executive dashboard
 - **Pro Plan**: $79/month ($67/month billed annually)
   - 15 team members, 50 client organizations, 100 active projects
   - 30 productized services, 20 workflow automations, 20 recurring invoices
-  - 100% white-label client portal (no EidonCore badge), custom branded emails
-  - Full AI Workspace with MCP server tools and client health scoring
+  - Branded client portal, custom branded emails
+  - AI Workspace with MCP access that reads your workspace and updates tasks, plus client health scoring
 - **Enterprise Plan**: $199/month ($150/month billed annually)
   - Unlimited team members (zero per-seat fees), unlimited client organizations, unlimited projects
-  - Custom CNAME domains with automated SSL and custom SMTP email gateway
-  - 100 GB cloud storage, and OAuth 2.1 MCP access
+  - Full white-labeling (no EidonCore badge), custom CNAME domains with automated SSL, and custom SMTP email gateway
+  - 100 GB cloud storage, and MCP AI Workspace with full write access
 - **Trial Policy**: 14-day free Pro trial. No credit card required. No automatic lockouts.
 
 ---

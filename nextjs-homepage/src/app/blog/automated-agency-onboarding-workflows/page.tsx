@@ -66,7 +66,7 @@ export default function AutomatedOnboardingWorkflowsPage() {
         {
           label: "For Freelancers",
           href: "/use-cases/freelancers/",
-          description: "Automate proposals, client onboarding, and invoicing on the Free plan.",
+          description: "Run projects, clients, and invoicing on the Free plan.",
         },
         {
           label: "For Branding Agencies",

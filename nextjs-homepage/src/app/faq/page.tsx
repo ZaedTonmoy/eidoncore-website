@@ -68,7 +68,7 @@ export default function FAQPage() {
         <KeyTakeaways
           items={[
             "EidonCore offers a permanent Free plan ($0) for up to 2 team members plus flat workspace pricing: Pro at $79/mo (15 members) and Enterprise at $199/mo (unlimited members).",
-            "Pro and Enterprise workspaces support custom CNAME domains (e.g., portal.youragency.com) with automated SSL and zero EidonCore branding.",
+            "Enterprise workspaces support custom CNAME domains (e.g., portal.youragency.com) with automated SSL and zero EidonCore branding.",
             "After the 14-day Pro trial, workspaces automatically downgrade to Free with zero data loss and no credit card required upfront.",
             "All workspace data is protected by AES-256 encryption, TLS 1.3, 2FA support, and strict multi-tenant isolation.",
           ]}

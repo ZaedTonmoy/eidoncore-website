@@ -130,7 +130,7 @@ export function getSoftwareApplicationSchema() {
           priceValidUntil: "2027-12-31",
           availability: "https://schema.org/InStock",
           url: `${BASE_URL}/pricing/`,
-          description: "For growing agencies: 15 team members, 50 client organizations, 100 active projects, white-label client portal, and full AI Workspace.",
+          description: "For growing agencies: 15 team members, 50 client organizations, 100 active projects, branded client portal, and an AI Workspace that can read your workspace and update tasks.",
         },
         {
           "@type": "Offer",
@@ -271,7 +271,7 @@ export function getPricingProductSchema() {
           priceValidUntil: "2027-12-31",
           availability: "https://schema.org/InStock",
           url: `${BASE_URL}/pricing/`,
-          description: "Flat $79/mo ($67/mo billed annually ($799/yr)) for 15 team members, 50 client organizations, 100 active projects, and white-label client portal.",
+          description: "Flat $79/mo ($67/mo billed annually ($799/yr)) for 15 team members, 50 client organizations, 100 active projects, and a branded client portal.",
         },
         {
           "@type": "Offer",

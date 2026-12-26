@@ -45,7 +45,6 @@ const PLANS: PlanTier[] = [
       "3 Client Organizations",
       "5 Active Projects",
       "3 Productized Services",
-      "1 Intake Form",
       "500 MB Secure Storage",
       "10 Chat Channels",
       "Basic Financial Reports",
@@ -76,7 +75,7 @@ const PLANS: PlanTier[] = [
       "50 Chat Channels",
       "Advanced Revenue Reports",
       "Custom Branded Emails",
-      "100% White-Label Client Portal",
+      "Branded Client Portal",
       "Credit Notes & Refunds",
       "Client Health Scoring",
     ],
@@ -123,13 +122,13 @@ const COMPARISON_ROWS = [
   {
     category: "Modules & Features",
     items: [
-      { name: "AI Workspace (MCP Agents)", free: "Limited", pro: "Full Access", enterprise: "Unlimited + OAuth 2.1" },
+      { name: "AI Workspace (MCP Agents)", free: false, pro: "Read + Task Updates", enterprise: "Full Write Access" },
       { name: "Project Milestones & Budgets", free: true, pro: true, enterprise: true },
       { name: "Task Kanban & Timers", free: true, pro: true, enterprise: true },
       { name: "CRM & Pipelines", free: "Basic", pro: "Advanced + Health Scoring", enterprise: "Full Custom Fields" },
       { name: "Recurring Invoicing & Stripe", free: "Manual", pro: "20 Recurring", enterprise: "Unlimited Recurring" },
       { name: "Automations Builder", free: false, pro: "20 Active", enterprise: "Unlimited" },
-      { name: "Support Ticketing & SLAs", free: false, pro: true, enterprise: true },
+      { name: "Support Ticketing & SLAs", free: "Tickets, No SLAs", pro: true, enterprise: true },
       { name: "Financial & Revenue Reports", free: "Basic", pro: "Advanced", enterprise: "Executive + Custom Export" },
     ],
   },
@@ -139,7 +138,7 @@ const COMPARISON_ROWS = [
       { name: "Branded Client Portal", free: false, pro: true, enterprise: true },
       { name: "Custom Domain (CNAME)", free: false, pro: false, enterprise: true },
       { name: "Custom SMTP Email Gateway", free: false, pro: false, enterprise: true },
-      { name: "Remove EidonCore Branding", free: false, pro: true, enterprise: true },
+      { name: "Remove EidonCore Branding", free: false, pro: false, enterprise: true },
       { name: "Priority Support SLA", free: "Community", pro: "Standard", enterprise: "Priority email" },
     ],
   },
@@ -290,9 +289,9 @@ export default function PricingPage() {
         <KeyTakeaways
           items={[
             "Free ($0/mo forever) includes 2 team members, 3 client organizations, 5 active projects, and core agency modules with no credit card required.",
-            "Pro ($79/mo monthly or $67/mo billed annually ($799/yr)) supports 15 team members, 50 client organizations, 100 active projects, and custom CNAME white-labeling.",
-            "Enterprise ($199/mo monthly or $150/mo billed annually ($1,799/yr)) includes unlimited team members, unlimited projects, unlimited clients, and priority email support.",
-            "All paid plans include a 14-day free trial, direct Stripe payouts with zero platform markup, and 276+ MCP AI Workspace tools.",
+            "Pro ($79/mo monthly or $67/mo billed annually ($799/yr)) supports 15 team members, 50 client organizations, 100 active projects, and a branded client portal.",
+            "Enterprise ($199/mo monthly or $150/mo billed annually ($1,799/yr)) includes unlimited team members, unlimited projects, unlimited clients, custom CNAME domains, full white-labeling, and priority email support.",
+            "All paid plans include a 14-day free trial, direct Stripe payouts with zero platform markup, and the MCP AI Workspace (task updates on Pro, full write access on Enterprise).",
           ]}
         />
 

@@ -43,9 +43,9 @@ EidonCore is an AI agency management platform built for digital agencies, design
 
 ## Plans & Pricing
 
-- **Free Plan** ($0/month forever): 2 team members, 3 client organizations, 5 active projects, 3 productized services, 1 intake form, and 500 MB secure storage.
-- **Pro Plan** ($79/month, or $67/month billed annually): 15 team members, 50 client organizations, 100 active projects, 30 productized services, 20 workflow automations, 100% white-label client portal, and full AI Workspace.
-- **Enterprise Plan** ($199/month, or $150/month billed annually): Unlimited team members, unlimited client organizations, unlimited projects, custom CNAME domains, custom SMTP gateway, and 100 GB storage.
+- **Free Plan** ($0/month forever): 2 team members, 3 client organizations, 5 active projects, 3 productized services, support tickets, and 500 MB secure storage.
+- **Pro Plan** ($79/month, or $67/month billed annually): 15 team members, 50 client organizations, 100 active projects, 30 productized services, 20 workflow automations, branded client portal, and an AI Workspace that can read your workspace and update tasks.
+- **Enterprise Plan** ($199/month, or $150/month billed annually): Unlimited team members, unlimited client organizations, unlimited projects, full white-labeling, custom CNAME domains, custom SMTP gateway, AI Workspace with full write access, and 100 GB storage.
 - **Trial**: 14-day free Pro trial with zero credit card required. Flat transparent pricing with no per-seat fees.
 - More details: [EidonCore Pricing](https://eidoncore.com/pricing/)
 - Interactive Cost Tool: [Agency Per-Seat vs. Flat Pricing Calculator](https://eidoncore.com/agency-cost-calculator/)
@@ -63,7 +63,7 @@ EidonCore is an AI agency management platform built for digital agencies, design
 - [EidonCore vs ClickUp](https://eidoncore.com/compare/clickup/): Turnkey white-label client portals, proposals, and Stripe invoicing without per-seat fees.
 - [EidonCore vs Monday.com](https://eidoncore.com/compare/monday/): Eliminate per-seat bloat with native client portals, proposals, and recurring billing.
 - [EidonCore vs SuiteDash](https://eidoncore.com/compare/suitedash/): Modern client portal UI, 276+ MCP AI tools, and fast onboarding on flat pricing.
-- [EidonCore vs Plutio](https://eidoncore.com/compare/plutio/): 15 team members on $79/mo Pro, white-label CNAME portals, SLA ticketing, and MCP AI.
+- [EidonCore vs Plutio](https://eidoncore.com/compare/plutio/): 15 team members on $79/mo Pro, branded client portals, SLA ticketing, and MCP AI.
 - [EidonCore vs Agiled](https://eidoncore.com/compare/agiled/): Streamlined client portals, real-time messaging, productized storefronts, and MCP AI tools.
 - [EidonCore vs Nifty](https://eidoncore.com/compare/nifty/): Flat team pricing with white-label client portals, proposals, recurring Stripe billing, and CRM.
 - [Best AgencyHandy Alternatives](https://eidoncore.com/alternatives/agencyhandy/): Side-by-side roundup of top AgencyHandy alternatives for agencies.

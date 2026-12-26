@@ -411,7 +411,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         icon: <Users size={20} className="text-amber-600" />,
         title: "Unlimited Contacts",
         description:
-          "Store unlimited clients and contacts without ever hitting arbitrary tier paywalls.",
+          "Keep every client contact in one place, with room for 3 clients on Free, 50 on Pro, and unlimited on Enterprise.",
       },
       {
         icon: <DollarSign size={20} className="text-emerald-600" />,
@@ -1453,7 +1453,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         points: [
           "Folder hierarchy with drag-and-drop organization",
           "Rich previews for PNG, JPG, WebP, PDF, and video formats",
-          "File size up to 2GB per upload on Pro plans",
+          "File size up to 25 MB per upload on Pro and 50 MB on Enterprise",
           "Tagging by deliverable stage (Draft, Review, Final)",
         ],
         image: "/images/13-projects-internal-tasks-overview-details.webp",

@@ -71,7 +71,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     eidoncoreAdvantage:
       "Granular team role permissions, project budget burndowns, and native Claude/Cursor MCP integration.",
     bestForEidoncore:
-      "Choose EidonCore if you manage multiple team members and clients and want flat workspace pricing, a full white-label portal on all paid tiers, and MCP AI automation.",
+      "Choose EidonCore if you manage multiple team members and clients and want flat workspace pricing, a branded client portal on all paid tiers, and MCP AI automation.",
     bestForCompetitor:
       "Choose Bonsai if you are a solo US-based freelancer primarily looking for lightweight contracts, tax/expense bookkeeping, and basic time tracking.",
     pricingComparison:
@@ -283,7 +283,7 @@ export const COMPETITORS: Record<string, CompetitorData> = {
     bestForCompetitor:
       "Choose Plutio if you are a solo creative or micro-studio wanting a drag-and-drop dashboard builder with simple freelance invoicing.",
     pricingComparison:
-      "Plutio starts at $19/month for solo use and charges extra for team seats and white-label add-ons. EidonCore Pro is $79/month flat for 15 members with white-label portals included.",
+      "Plutio starts at $19/month for solo use and charges extra for team seats and white-label add-ons. EidonCore Pro is $79/month flat for 15 members with a branded client portal included, and full white-labeling comes with Enterprise.",
     features: [
       { name: "15 Team Members Included on Pro", eidoncore: true, competitor: false },
       { name: "Native AI Workspace (276+ MCP Tools)", eidoncore: true, competitor: false },
