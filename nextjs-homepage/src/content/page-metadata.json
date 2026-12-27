@@ -4,16 +4,16 @@
     "description": "Connect Claude, Cursor, Windsurf, or MCP-compatible AI assistants to manage agency projects, tasks, invoices, and workflows with role-based security."
   },
   "projects": {
-    "title": "Agency Project Management & Milestone Tracking | EidonCore",
-    "description": "Create agency projects with real-time budget burndowns, milestones, health scoring, and automated billable hour tracking in one unified workspace."
+    "title": "Agency Project Management Software With Client Portal | EidonCore",
+    "description": "Agency project management software with a client portal, budgets, milestones and time tracking. Free for 5 active projects, $79 a month for 100."
   },
   "tasks": {
     "title": "Agency Task Management & Kanban Boards | EidonCore",
     "description": "Manage client deliverables with fluid Kanban boards, subtask checklists, priority matrices, and integrated timer tracking that keeps teams in sync."
   },
   "crm": {
-    "title": "Client Health & Pipeline Intelligence | EidonCore CRM",
-    "description": "Track client health scores, deal pipelines, centralized communication timelines, and account profitability from first pitch to recurring retainer."
+    "title": "CRM for Agencies: Pipeline & Client Health | EidonCore",
+    "description": "A CRM for agencies with a deal pipeline, daily client health scores from 0 to 100, follow-ups and a client portal. Free for 3 clients, $79 a month for 50."
   },
   "invoicing": {
     "title": "Agency Invoicing, Retainer Billing & Payments | EidonCore",

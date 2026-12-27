@@ -19,6 +19,7 @@ import JsonLd from "@/components/JsonLd";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import FAQSection from "@/components/FAQSection";
 import { getServiceSchema, getFAQSchema } from "@/lib/schema";
+import { MODULE_PLAN_FACTS } from "@/content/plan-facts";
 import { Check, ArrowRight, Sparkles } from "lucide-react";
 
 const MODULE_CROSS_LINKS: Record<string, Array<{ label: string; href: string }>> = {
@@ -40,7 +41,7 @@ const MODULE_CROSS_LINKS: Record<string, Array<{ label: string; href: string }>>
     { label: "Notifications", href: "/notifications/" },
     { label: "Messaging", href: "/messaging/" },
   ],
-  "crm": [
+  "crm & clients": [
     { label: "Proposals", href: "/proposals/" },
     { label: "Intake Forms", href: "/intake-forms/" },
     { label: "Client Portal", href: "/portal/" },
@@ -52,7 +53,7 @@ const MODULE_CROSS_LINKS: Record<string, Array<{ label: string; href: string }>>
     { label: "Digital Products", href: "/digital-products/" },
     { label: "Flat Pricing", href: "/pricing/" },
   ],
-  "services": [
+  "offerings & services": [
     { label: "Digital Products", href: "/digital-products/" },
     { label: "Intake Forms", href: "/intake-forms/" },
     { label: "Client Portal", href: "/portal/" },
@@ -76,7 +77,7 @@ const MODULE_CROSS_LINKS: Record<string, Array<{ label: string; href: string }>>
     { label: "AI Workspace", href: "/ai-workspace/" },
     { label: "Automated Onboarding Guide", href: "/blog/automated-agency-onboarding-workflows/" },
   ],
-  "messaging": [
+  "messaging & chat": [
     { label: "Client Portal", href: "/portal/" },
     { label: "Notifications", href: "/notifications/" },
     { label: "Files", href: "/files/" },
@@ -94,19 +95,19 @@ const MODULE_CROSS_LINKS: Record<string, Array<{ label: string; href: string }>>
     { label: "Support Tickets", href: "/tickets/" },
     { label: "Client Portal", href: "/portal/" },
   ],
-  "security": [
+  "security & compliance": [
     { label: "White-Label & Domains", href: "/white-label/" },
     { label: "Client Portal", href: "/portal/" },
     { label: "Files", href: "/files/" },
     { label: "AI Workspace", href: "/ai-workspace/" },
   ],
-  "team": [
+  "team management": [
     { label: "Tasks & Kanban", href: "/tasks/" },
     { label: "Reports & Intelligence", href: "/reports/" },
     { label: "Projects", href: "/projects/" },
     { label: "Agency KPIs Guide", href: "/blog/important-agency-kpis-utilization-margin/" },
   ],
-  "files": [
+  "file management": [
     { label: "Client Portal", href: "/portal/" },
     { label: "Digital Products", href: "/digital-products/" },
     { label: "Messaging", href: "/messaging/" },
@@ -118,7 +119,7 @@ const MODULE_CROSS_LINKS: Record<string, Array<{ label: string; href: string }>>
     { label: "Offerings & Services", href: "/services/" },
     { label: "Automated Onboarding Guide", href: "/blog/automated-agency-onboarding-workflows/" },
   ],
-  "white-label": [
+  "white-label & domains": [
     { label: "Client Portal", href: "/portal/" },
     { label: "Offerings & Services", href: "/services/" },
     { label: "Digital Products", href: "/digital-products/" },
@@ -220,6 +221,7 @@ export default function ModulePageTemplate({
             a: `${name} connects directly to EidonCore's white-label client portal, CRM, project delivery, invoicing, and MCP AI Workspace under flat team pricing ($0 Free, $79/mo Pro, $199/mo Enterprise).`,
           },
         ];
+  const planFacts = MODULE_PLAN_FACTS[name.toLowerCase()];
   const isBlended =
     useBlendedImages ||
     name.toLowerCase() === "projects" ||
@@ -392,6 +394,49 @@ export default function ModulePageTemplate({
                   </div>
                 ))}
               </div>
+            </div>
+          </section>
+        )}
+
+        {/* What each plan includes */}
+        {planFacts && (
+          <section className="py-16 md:py-20 bg-white border-b border-[#E7E7EA]">
+            <div className="max-w-[1000px] mx-auto px-4 sm:px-6">
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#0F172A]">
+                What {name} Includes on Each Plan
+              </h2>
+              <p className="mt-3 text-sm sm:text-base text-[#4A4E57] leading-relaxed">
+                {planFacts.intro}
+              </p>
+              <div className="mt-8 overflow-x-auto border border-[#E2E8F0] rounded-2xl">
+                <table className="w-full text-left text-xs sm:text-sm border-collapse">
+                  <thead>
+                    <tr className="border-b border-[#E2E8F0] bg-[#F8FAFC] text-[#0F172A]">
+                      <th className="py-3.5 px-3 sm:px-5 font-semibold">Included</th>
+                      <th className="py-3.5 px-3 sm:px-5 font-semibold">Free</th>
+                      <th className="py-3.5 px-3 sm:px-5 font-semibold text-[#3F72AF]">Pro</th>
+                      <th className="py-3.5 px-3 sm:px-5 font-semibold">Enterprise</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[#E2E8F0] text-[#334155]">
+                    {planFacts.rows.map((row) => (
+                      <tr key={row.label}>
+                        <td className="py-3 px-3 sm:px-5 font-medium">{row.label}</td>
+                        <td className="py-3 px-3 sm:px-5">{row.free}</td>
+                        <td className="py-3 px-3 sm:px-5">{row.pro}</td>
+                        <td className="py-3 px-3 sm:px-5">{row.enterprise}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-3 text-xs text-[#64748B]">
+                Every new workspace starts with a 14-day free trial of Pro, with no credit card. See{" "}
+                <Link href="/pricing/" className="text-[#3F72AF] underline hover:text-[#2F5F96]">
+                  all plan limits and yearly prices
+                </Link>
+                .
+              </p>
             </div>
           </section>
         )}

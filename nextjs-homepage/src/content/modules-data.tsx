@@ -50,8 +50,8 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
     stats: [
       { value: "276", suffix: "+", label: "Native AI Tools" },
       { value: "21", label: "Connected Modules" },
-      { value: "OAuth 2.1", label: "PKCE Protocol Security" },
-      { value: "Zero", label: "Cross-Tenant Data Access" },
+      { value: "5,000", label: "Calls a Month on Pro" },
+      { value: "100,000", label: "Calls on Enterprise" },
     ],
     features: [
       {
@@ -145,7 +145,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
 
   projects: {
     name: "Projects",
-    eyebrow: "Budget-Aware Delivery",
+    eyebrow: "Agency Project Management Software",
     title: "Project Management That Just Works",
     description:
       "Create projects with budgets, milestones, and real-time health scoring. Track progress, allocate team bandwidth, and monitor billable hours - all automatically.",
@@ -155,10 +155,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Projects" },
     ],
     stats: [
-      { value: "12,000", suffix: "+", label: "Projects Delivered" },
-      { value: "35", suffix: "%", label: "Faster Delivery Speed" },
-      { value: "100", suffix: "%", label: "Budget Visibility" },
-      { value: "24/7", label: "Continuous Health Alerts" },
+      { value: "5", label: "Active Projects on Free" },
+      { value: "100", label: "Active Projects on Pro" },
+      { value: "10", label: "Project Templates on Pro" },
+      { value: "$0", label: "Per-User Fees" },
     ],
     features: [
       {
@@ -256,10 +256,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Tasks" },
     ],
     stats: [
-      { value: "4.8", suffix: "x", label: "Faster Task Execution" },
-      { value: "100", suffix: "%", label: "Team Alignment" },
-      { value: "Zero", label: "Dropped Deadlines" },
-      { value: "<50", suffix: "ms", label: "Instant Interface Updates" },
+      { value: "10", label: "Task Lists per Project" },
+      { value: "25", suffix: " MB", label: "Largest File on Pro" },
+      { value: "15", label: "Team Members on Pro" },
+      { value: "$0", label: "Per-User Fees" },
     ],
     features: [
       {
@@ -347,7 +347,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
 
   crm: {
     name: "CRM & Clients",
-    eyebrow: "Client Relationship Engine",
+    eyebrow: "CRM for Agencies",
     title: "Client Health & Pipeline Intelligence",
     description:
       "Track every client from lead acquisition to repeat retainer. Monitor customer health scores, centralize communication history, and never lose track of an account.",
@@ -357,9 +357,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "CRM" },
     ],
     stats: [
-      { value: "98", suffix: "%", label: "Client Retention Rate" },
-      { value: "3.2", suffix: "x", label: "Pipeline Visibility" },
-      { value: "100", suffix: "%", label: "Centralized History" },
+      { value: "0–100", label: "Daily Health Score" },
+      { value: "50", label: "Client Accounts on Pro" },
+      { value: "Unlimited", label: "Portal Users on Pro" },
       { value: "$0", label: "Per-Contact Fees" },
     ],
     features: [
@@ -458,10 +458,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Invoicing" },
     ],
     stats: [
-      { value: "2.1", suffix: "x", label: "Faster Payment Speed" },
+      { value: "20", label: "Recurring Invoices on Pro" },
+      { value: "2", label: "Accounting Syncs" },
+      { value: "15", label: "Billing Triggers" },
       { value: "$0", label: "Hidden Transaction Fees" },
-      { value: "100", suffix: "%", label: "Automated Reminders" },
-      { value: "135", suffix: "+", label: "Global Currencies" },
     ],
     features: [
       {
@@ -559,9 +559,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Services" },
     ],
     stats: [
-      { value: "3.5", suffix: "x", label: "Higher Order Conversion" },
-      { value: "0", label: "Back-and-Forth Scoping" },
-      { value: "100", suffix: "%", label: "Upfront Payment Rate" },
+      { value: "3", label: "Services on Free" },
+      { value: "30", label: "Services on Pro" },
+      { value: "1,000", label: "Digital Products on Pro" },
       { value: "1-Click", label: "Project Spin-Up" },
     ],
     features: [
@@ -660,9 +660,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Proposals" },
     ],
     stats: [
-      { value: "48", suffix: "%", label: "Faster Closing Rate" },
+      { value: "$79", label: "Pro Plan per Month" },
       { value: "ESIGN", label: "Compliant Signatures" },
-      { value: "100", suffix: "%", label: "Audit Trail Logging" },
+      { value: "15", label: "Team Members on Pro" },
       { value: "1-Click", label: "Project & Invoice Creation" },
     ],
     features: [
@@ -761,9 +761,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Client Portal" },
     ],
     stats: [
-      { value: "100", suffix: "%", label: "White-Label Brand" },
-      { value: "CNAME", label: "Custom Domain" },
-      { value: "Zero", label: "EidonCore Mentions" },
+      { value: "10", label: "Client Users on Free" },
+      { value: "Unlimited", label: "Client Users on Pro" },
+      { value: "3", label: "Domains on Enterprise" },
       { value: "24/7", label: "Self-Service Access" },
     ],
     features: [
@@ -862,10 +862,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Automations" },
     ],
     stats: [
-      { value: "10+", label: "Hours Saved / Week" },
-      { value: "100", suffix: "%", label: "Automated Triggers" },
-      { value: "0", label: "Zapier Subscription Needed" },
-      { value: "<100", suffix: "ms", label: "Workflow Execution" },
+      { value: "20", label: "Workflows on Pro" },
+      { value: "10,000", label: "Runs a Month on Pro" },
+      { value: "100,000", label: "Runs on Enterprise" },
+      { value: "0", label: "Zapier Plan Needed" },
     ],
     features: [
       {
@@ -963,10 +963,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Messaging" },
     ],
     stats: [
-      { value: "100", suffix: "%", label: "Contextual Threading" },
-      { value: "Zero", label: "Lost Messages" },
-      { value: "Private", label: "Internal Chat Guards" },
-      { value: "Instant", label: "Push & Email Notifications" },
+      { value: "10", label: "Channels on Free" },
+      { value: "50", label: "Channels on Pro" },
+      { value: "Unlimited", label: "Messages on Pro" },
+      { value: "25", suffix: " MB", label: "Largest File on Pro" },
     ],
     features: [
       {
@@ -1058,9 +1058,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Reports" },
     ],
     stats: [
-      { value: "100", suffix: "%", label: "Profitability Visibility" },
-      { value: "Real-Time", label: "Revenue Recognition" },
-      { value: "0", label: "Spreadsheet Hassle" },
+      { value: "2", label: "Reports on Free" },
+      { value: "Pro", label: "Unlocks Every Report" },
+      { value: "$79", label: "Pro Plan per Month" },
       { value: "CSV/PDF", label: "One-Click Data Export" },
     ],
     features: [
@@ -1153,10 +1153,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Notifications" },
     ],
     stats: [
-      { value: "0", label: "Inbox Clutter" },
-      { value: "Instant", label: "Real-Time Push Alerts" },
-      { value: "100", suffix: "%", label: "Configurable Subscriptions" },
-      { value: "Unified", label: "Activity Notification Stream" },
+      { value: "80", suffix: "%", label: "First Budget Alert" },
+      { value: "1", label: "Slack Channel on Free" },
+      { value: "5,000", label: "Emails a Month on Pro" },
+      { value: "50,000", label: "Emails on Enterprise" },
     ],
     features: [
       {
@@ -1343,10 +1343,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Team" },
     ],
     stats: [
-      { value: "Flat", label: "Agency Tier Pricing" },
-      { value: "$0", label: "Per-User Penalties" },
-      { value: "5", label: "Granular Permission Roles" },
-      { value: "100", suffix: "%", label: "Workload Visibility" },
+      { value: "2", label: "Team Members on Free" },
+      { value: "15", label: "Team Members on Pro" },
+      { value: "5", label: "Custom Roles on Pro" },
+      { value: "$0", label: "Per-User Fees" },
     ],
     features: [
       {
@@ -1438,10 +1438,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Files" },
     ],
     stats: [
-      { value: "100", suffix: " GB", label: "Cloud Storage on Enterprise" },
-      { value: "100", suffix: "%", label: "Secure Client Access" },
-      { value: "Zero", label: "Expired WeTransfer Links" },
-      { value: "Full", label: "Version History Tracking" },
+      { value: "500", suffix: " MB", label: "Storage on Free" },
+      { value: "10", suffix: " GB", label: "Storage on Pro" },
+      { value: "100", suffix: " GB", label: "Storage on Enterprise" },
+      { value: "50", suffix: " MB", label: "Largest File" },
     ],
     features: [
       {
@@ -1533,8 +1533,8 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Intake Forms" },
     ],
     stats: [
-      { value: "3.8", suffix: "x", label: "Higher Form Completion" },
-      { value: "100", suffix: "%", label: "Customizable Fields" },
+      { value: "10", label: "Forms on Pro" },
+      { value: "Unlimited", label: "Forms on Enterprise" },
       { value: "Instant", label: "CRM & Task Generation" },
       { value: "0", label: "Typeform Fee Required" },
     ],
@@ -1628,7 +1628,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "White-Label" },
     ],
     stats: [
-      { value: "100", suffix: "%", label: "Your Agency Brand" },
+      { value: "3", label: "Domains on Enterprise" },
       { value: "CNAME", label: "Custom Domain Routing" },
       { value: "SSL", label: "Automated SSL Certificate" },
       { value: "SMTP", label: "Custom Email Domain" },
@@ -1723,10 +1723,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Digital Products" },
     ],
     stats: [
-      { value: "100", suffix: "%", label: "Automated Delivery" },
-      { value: "$0", label: "Gumroad 10% Cut" },
-      { value: "Instant", label: "Stripe Payouts" },
-      { value: "Secure", label: "Expiring Download Links" },
+      { value: "100", label: "Products on Free" },
+      { value: "1,000", label: "Products on Pro" },
+      { value: "Unlimited", label: "Products on Enterprise" },
+      { value: "Stripe", label: "Checkout & Payouts" },
     ],
     features: [
       {
@@ -1818,10 +1818,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Dashboard" },
     ],
     stats: [
-      { value: "360", suffix: "°", label: "Agency Visibility" },
-      { value: "0", label: "Spreadsheet Toggling" },
+      { value: "5", label: "Money Views on Free" },
+      { value: "5", label: "Active Projects on Free" },
+      { value: "100", label: "Active Projects on Pro" },
       { value: "Real-Time", label: "Activity Stream" },
-      { value: "<100", suffix: "ms", label: "Loading Speed" },
     ],
     features: [
       {
@@ -1913,10 +1913,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Integrations" },
     ],
     stats: [
-      { value: "50", suffix: "+", label: "Supported Integrations" },
-      { value: "REST", label: "Comprehensive JSON API" },
+      { value: "2", label: "Accounting Syncs" },
+      { value: "276", suffix: "+", label: "MCP Tools" },
+      { value: "5,000", label: "AI Calls a Month on Pro" },
       { value: "Webhooks", label: "Real-Time Event Streams" },
-      { value: "Real-Time", label: "Webhook Event Delivery" },
     ],
     features: [
       {
@@ -2008,10 +2008,10 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { label: "Tickets" },
     ],
     stats: [
-      { value: "2.4", suffix: "x", label: "Faster Resolution Time" },
-      { value: "100", suffix: "%", label: "SLA Accountability" },
-      { value: "0", label: "Zendesk Monthly Fees" },
-      { value: "Portal", label: "Integrated Client Submission" },
+      { value: "100", label: "Open Tickets on Free" },
+      { value: "500", label: "Open Tickets on Pro" },
+      { value: "5", label: "Priority Levels" },
+      { value: "15", suffix: " min", label: "Critical Reply Target" },
     ],
     features: [
       {

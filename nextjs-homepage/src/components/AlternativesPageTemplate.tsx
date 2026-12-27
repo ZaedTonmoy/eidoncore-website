@@ -93,7 +93,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
       },
       {
         q: "Which AgencyHandy alternative includes proposals and e-signatures?",
-        a: "EidonCore includes interactive proposals with optional add-on toggles and legally binding e-signatures natively inside every workspace, alongside CRM pipelines and Stripe Connect invoicing.",
+        a: "EidonCore includes interactive proposals with optional add-on toggles and e-signatures on the Pro and Enterprise plans, alongside CRM pipelines and Stripe Connect invoicing.",
       },
       {
         q: "How does EidonCore pricing compare to AgencyHandy?",

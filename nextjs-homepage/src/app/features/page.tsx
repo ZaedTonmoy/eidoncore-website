@@ -201,7 +201,7 @@ const ALL_MODULES: FeatureModule[] = [
     id: "white-label",
     title: "White-Label & Domains",
     category: "management",
-    tag: "PRO",
+    tag: "ENTERPRISE",
     description: "Custom domain CNAME, your agency logo, brand colors, custom email SMTP, and total branding removal.",
     href: "/white-label/",
     icon: <Palette size={22} className="text-fuchsia-600" />,
@@ -231,6 +231,19 @@ const ALL_MODULES: FeatureModule[] = [
     href: "/integrations/",
     icon: <Plug size={22} className="text-indigo-600" />,
   },
+];
+
+/** Same figures as the pricing page and the public help docs. */
+const PLAN_LIMITS = [
+  ["Team members", "2", "15", "Unlimited"],
+  ["Client organizations", "3", "50", "Unlimited"],
+  ["Client portal users", "10", "Unlimited", "Unlimited"],
+  ["Active projects", "5", "100", "Unlimited"],
+  ["Open support tickets", "100", "500", "Unlimited"],
+  ["Recurring invoices", "Not included", "20", "Unlimited"],
+  ["Automation runs a month", "Not included", "10,000", "100,000"],
+  ["AI Connector calls a month", "Not included", "5,000", "100,000"],
+  ["Storage", "500 MB", "10 GB", "100 GB"],
 ];
 
 const CATEGORIES = [
@@ -296,7 +309,7 @@ export default function FeaturesPage() {
             "EidonCore unifies 21 agency modules across Core Workspace, Project Delivery, Client Portal, Revenue & Billing, and Automation & AI.",
             "Every module shares one database so leads, proposals, projects, tasks, time logs, tickets, and Stripe invoices stay automatically synchronized.",
             "The AI Workspace exposes 276+ native Model Context Protocol (MCP) tools secured by OAuth 2.1 PKCE for Claude, Cursor, and Windsurf.",
-            "All 21 modules are available under flat workspace pricing ($0 Free, $79/mo Pro, $199/mo Enterprise) with zero per-seat charges.",
+            "EidonCore costs $0 for 2 team members, $79 a month for 15 and $199 a month for unlimited team members. Client users are free on every plan.",
           ]}
         />
 
@@ -374,6 +387,44 @@ export default function FeaturesPage() {
           </div>
         </section>
 
+        {/* Plan limits */}
+        <section className="py-16 md:py-20 bg-white border-b border-[#E7E7EA]">
+          <div className="max-w-[1000px] mx-auto px-4 sm:px-6">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#0F172A]">
+              What Each EidonCore Plan Includes
+            </h2>
+            <p className="mt-3 text-sm sm:text-base text-[#4A4E57] leading-relaxed">
+              Projects, tasks, time tracking, invoices, tickets, chat and a client portal are on every plan, including Free. Proposals, recurring invoices, automations, intake forms and the AI Connector start on Pro. Custom domains and white-labeling are on Enterprise.
+            </p>
+            <div className="mt-8 overflow-x-auto border border-[#E2E8F0] rounded-2xl">
+              <table className="w-full text-left text-xs sm:text-sm border-collapse">
+                <thead>
+                  <tr className="border-b border-[#E2E8F0] bg-[#F8FAFC] text-[#0F172A]">
+                    <th className="py-3.5 px-3 sm:px-5 font-semibold">Included</th>
+                    <th className="py-3.5 px-3 sm:px-5 font-semibold">Free ($0)</th>
+                    <th className="py-3.5 px-3 sm:px-5 font-semibold text-[#3F72AF]">Pro ($79/mo)</th>
+                    <th className="py-3.5 px-3 sm:px-5 font-semibold">Enterprise ($199/mo)</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#E2E8F0] text-[#334155]">
+                  {PLAN_LIMITS.map(([label, free, pro, enterprise]) => (
+                    <tr key={label}>
+                      <td className="py-3 px-3 sm:px-5 font-medium">{label}</td>
+                      <td className="py-3 px-3 sm:px-5">{free}</td>
+                      <td className="py-3 px-3 sm:px-5">{pro}</td>
+                      <td className="py-3 px-3 sm:px-5">{enterprise}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-xs text-[#64748B]">
+              Yearly billing is $799 for Pro and $1,799 for Enterprise. See{" "}
+              <Link href="/pricing/" className="text-[#3F72AF] underline hover:text-[#2F5F96]">all plans and prices</Link>.
+            </p>
+          </div>
+        </section>
+
         {/* Why Unified Architecture Matters */}
         <section className="py-20 md:py-28 bg-[#F8FAFC] border-b border-[#E7E7EA]">
           <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
@@ -397,9 +448,9 @@ export default function FeaturesPage() {
                   <DollarSign size={20} />
                 </div>
                 <div>
-                  <h2 className="text-lg font-bold text-[#0F172A]">Save $200+/Month</h2>
+                  <h2 className="text-lg font-bold text-[#0F172A]">One Price for 15 People</h2>
                   <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
-                    Replace 6 separate subscriptions (Asana, HubSpot, QuickBooks, PandaDoc, Notion, and Zendesk) based on typical 5-seat agency pricing. One flat subscription covers your full agency.
+                    EidonCore Pro costs $79 a month for up to 15 team members. A 5-person team pays $125 a month on Bonsai Essentials and $145 a month on Kitchen.co, which both charge per user.
                   </p>
                 </div>
               </div>
@@ -421,7 +472,7 @@ export default function FeaturesPage() {
                   <Clock size={20} />
                 </div>
                 <div>
-                  <h2 className="text-lg font-bold text-[#0F172A]">Save 10+ Hours/Week</h2>
+                  <h2 className="text-lg font-bold text-[#0F172A]">No Copying Between Tools</h2>
                   <p className="mt-2 text-xs sm:text-sm text-[#64748B] leading-relaxed">
                     No manual copy-pasting, no broken webhooks, and no hunting through 5 browser tabs to find where a client file or feedback was left.
                   </p>

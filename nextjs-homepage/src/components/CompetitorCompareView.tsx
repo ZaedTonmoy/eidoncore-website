@@ -270,8 +270,8 @@ export const COMPETITORS: Record<string, CompetitorData> = {
       "SuiteDash costs $19 (Start), $49 (Thrive) or $99 (Pinnacle) a month, or $180, $480 and $960 a year, with a 30-day trial. Proposals start on Thrive and support tickets are on Pinnacle, so a team that needs both pays $99 a month. EidonCore has a permanent $0 Free plan (2 members), Pro at $79 a month (15 members) and Enterprise at $199 a month (unlimited members).",
     features: [
       { name: "Permanent Free Plan ($0/mo)", eidoncore: true, competitor: false },
-      { name: "Proposals", eidoncore: true, competitor: "Thrive and up ($49/mo)" },
-      { name: "Support Tickets", eidoncore: true, competitor: "Pinnacle ($99/mo)" },
+      { name: "Proposals", eidoncore: "Pro and up ($79/mo)", competitor: "Thrive and up ($49/mo)" },
+      { name: "Support Tickets", eidoncore: "Every plan, including Free", competitor: "Pinnacle ($99/mo)" },
       { name: "Unlimited Staff", eidoncore: "Enterprise ($199/mo)", competitor: "All plans" },
       { name: "Unlimited Clients", eidoncore: "Enterprise ($199/mo)", competitor: "All plans" },
       { name: "Flat Price, Not per User", eidoncore: true, competitor: true },
@@ -442,7 +442,7 @@ export default function CompetitorCompareView({ slug }: { slug: string }) {
             { label: "Compare", href: "/compare/" },
             { label: comp.name },
           ]}
-          eyebrow={`Head-to-Head Comparison · Last checked ${comp.lastChecked}`}
+          eyebrow="Head-to-Head Comparison"
           title={`EidonCore vs ${comp.name}`}
           description={comp.summary}
           ctaPrimary={{
