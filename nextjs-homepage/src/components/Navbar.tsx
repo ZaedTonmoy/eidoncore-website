@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown } from "lucide-react";
+import { SANDBOX_URL } from "@/content/site-content";
 import AnimatedButton from "./AnimatedButton";
 import AppSumoBar from "./AppSumoBar";
 import EidoncoreLogo from "./EidoncoreLogo";
@@ -240,6 +241,9 @@ export default function Navbar() {
           <a href={LOGIN_URL} className={desktopLink}>
             Log In
           </a>
+          <AnimatedButton href={SANDBOX_URL} variant="secondary" newTab className="text-[13px] !px-4 !py-2 font-semibold">
+            Try sandbox
+          </AnimatedButton>
           <AnimatedButton href={SIGNUP_URL} className="text-[13px] !px-4 !py-2 shadow-sm font-semibold">
             Start Free Trial
           </AnimatedButton>
@@ -371,6 +375,9 @@ export default function Navbar() {
             </a>
             <AnimatedButton href={SIGNUP_URL} className="text-sm !py-0 h-11 font-semibold">
               Start Free Trial
+            </AnimatedButton>
+            <AnimatedButton href={SANDBOX_URL} variant="secondary" newTab className="col-span-2 text-sm !py-0 h-11 font-semibold">
+              Try sandbox
             </AnimatedButton>
           </div>
           </nav>

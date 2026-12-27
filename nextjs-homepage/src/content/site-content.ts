@@ -1,3 +1,6 @@
+/** The public sandbox's page of eight roles: a visitor picks one and lands in a private sample agency. */
+export const SANDBOX_URL = "https://lumenlane.sandbox.eidoncore.com/login";
+
 /**
  * Copy that is shared by more than one page. Section copy that only lives in a
  * single component (testimonials, how-it-works, CTA...) stays in that component.
@@ -13,6 +16,10 @@ export const siteContent = {
     ctaPrimary: {
       label: "Start Free Trial →",
       href: "https://register.eidoncore.com/",
+    },
+    ctaSandbox: {
+      label: "Try sandbox",
+      href: SANDBOX_URL,
     },
     ctaSecondary: {
       label: "Explore Features",

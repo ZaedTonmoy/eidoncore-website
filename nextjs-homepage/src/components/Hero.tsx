@@ -18,7 +18,7 @@ import { StaggerGroup, StaggerItem } from "./StaggerReveal";
 import { ArrowRight, Check } from "lucide-react";
 
 export default function Hero() {
-  const { headline, subheadline, eyebrow, eyebrowHref, ctaPrimary, ctaSecondary, trustNotes } =
+  const { headline, subheadline, eyebrow, eyebrowHref, ctaPrimary, ctaSandbox, ctaSecondary, trustNotes } =
     siteContent.hero;
 
   return (
@@ -50,6 +50,9 @@ export default function Hero() {
           <div className="mt-6 sm:mt-8 flex flex-wrap items-center justify-center gap-3">
             <AnimatedButton href={ctaPrimary.href} variant="primary">
               {ctaPrimary.label}
+            </AnimatedButton>
+            <AnimatedButton href={ctaSandbox.href} variant="secondary" newTab>
+              {ctaSandbox.label}
             </AnimatedButton>
             <AnimatedButton href={ctaSecondary.href} variant="secondary">
               {ctaSecondary.label}
