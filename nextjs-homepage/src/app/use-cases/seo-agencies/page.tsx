@@ -202,8 +202,12 @@ export default function SeoAgenciesPage() {
                   { label: "$2,000 to $5,000", values: [13] },
                   { label: "Over $5,000", values: [2] },
                 ],
-                meaning:
-                  "On a retainer that size, a few extra hours cost you real margin. Agree what's included, then count it as you go.",
+                meaning: (
+                  <>
+                    <Finding>SE Ranking&apos;s SEO pricing study says 64% of agencies offer monthly retainers under $1,000.</Finding>
+                    On a retainer that size, a few extra hours cost you real margin. Agree what&apos;s included, then count it as you go.
+                  </>
+                ),
                 source: (
                   <Source href="https://seranking.com/blog/seo-pricing/" name="SE Ranking, SEO pricing survey">
                     , published December 2024. The $500 to $1,000 share is worked out from its totals, which are rounded.
