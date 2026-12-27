@@ -93,8 +93,8 @@ export default function CreativeAgenciesPage() {
       eyebrow="Creative Agencies"
       title="Creative Agency Management Software, From Brief to Invoice"
       description="Creative agencies rarely do just one thing for a client. EidonCore keeps the design, copy, video and campaign work for each client together, along with the approvals, hours and invoices that go with it."
-      datePublished="2026-12-26"
-      dateModified="2026-12-26"
+      datePublished="2026-12-27"
+      dateModified="2026-12-27"
       takeaways={[
         "Proposals, projects, client approvals, time tracking, retainers and invoices all live in one workspace.",
         "Design, copy, video and web can each have their own task list and statuses inside the same client project.",
