@@ -197,7 +197,7 @@ const FOUNDATION: {
   {
     title: "White-Label Client Portal",
     tag: "Client experience",
-    desc: "Clients approve milestones, pay invoices and see deliverables under your own domain, without asking for updates.",
+    desc: "Clients approve milestones, pay invoices and see deliverables in one portal, without asking for updates.",
     href: "/portal/",
     Icon: Layout,
     iconClass: "text-[#3F72AF]",
@@ -320,7 +320,7 @@ export default function UseCasesPage() {
           items={[
             "EidonCore adapts to marketing agencies, design studios, software development shops, consulting firms, and solo freelancers using one 21-module OS.",
             "Each workflow connects intake forms, proposals with e-signatures, Kanban tasks, time tracking, and Stripe invoicing in one workspace.",
-            "Custom CNAME white-label portals let agencies present deliverables, reports, and support tickets under their own domain.",
+            "Every plan has a client portal for deliverables, reports and support tickets. On Enterprise it runs on the agency's own domain.",
             "Flat workspace pricing ($0 Free, $79/mo Pro, $199/mo Enterprise) prevents per-seat cost spikes as client and team counts grow.",
           ]}
         />

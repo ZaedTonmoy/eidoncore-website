@@ -55,7 +55,7 @@ export default function BrandingAgenciesPage() {
         {
                 "label": "White-Label",
                 "href": "/white-label/",
-                "description": "Run your agency portal on your own custom CNAME domain and branding."
+                "description": "Run your agency portal with your own branding, and on your own domain with Enterprise."
         }
 ]}
     />

@@ -19,7 +19,7 @@ const featureLinks = [
   { title: "Proposals", desc: "E-signatures & line item estimates", href: "/proposals/" },
   { title: "Messaging", desc: "Internal & client communication", href: "/messaging/" },
   { title: "Automations", desc: "Trigger-action workflow rules", href: "/automations/" },
-  { title: "Client Portal", desc: "100% white-label client access", href: "/portal/" },
+  { title: "Client Portal", desc: "One place for clients to track, approve and pay", href: "/portal/" },
   { title: "AI Workspace", desc: "MCP agents, Claude & Cursor sync", href: "/ai-workspace/" },
   { title: "Notifications", desc: "Real-time activity alerts", href: "/notifications/" },
   { title: "Reports", desc: "Financial & delivery intelligence", href: "/reports/" },

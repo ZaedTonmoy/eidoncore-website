@@ -120,7 +120,7 @@ export default function CustomersPage() {
                     White-Label Client Portals
                   </h3>
                   <p className="text-sm text-[#64748B] leading-relaxed">
-                    Serve clients under your own custom CNAME domain with branded login screens, shared deliverables, proposal e-signatures, and real-time project visibility.
+                    Serve clients from a client portal, on your own domain with Enterprise, with branded login screens, shared deliverables, proposal e-signatures, and real-time project visibility.
                   </p>
                 </div>
 
@@ -386,7 +386,7 @@ function CustomersPageContent() {
                     Clients Love The Portal
                   </h3>
                   <p className="mt-2 text-xs text-[#64748B] leading-relaxed">
-                    Clients log in to your custom domain, pay invoices with Apple Pay, and approve milestones in one click.
+                    Clients log in to your portal, pay invoices with Apple Pay, and approve milestones in one click.
                   </p>
                 </div>
                 <div className="mt-6 pt-3 border-t border-[#E2E8F0] text-xs text-[#64748B] flex items-center justify-between">

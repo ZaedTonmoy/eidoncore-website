@@ -52,7 +52,7 @@ const CARDS: DiffCard[] = [
 export default function WhyEidoncore() {
   const highlights = [
     "Replaces 6 disjointed subscriptions",
-    "100% white-label client portals & custom domains",
+    "Client portals on every plan, white-label on Enterprise",
     "Autonomous AI workflows via MCP & OAuth 2.1",
     "Complete agency tenant isolation from day one",
   ];

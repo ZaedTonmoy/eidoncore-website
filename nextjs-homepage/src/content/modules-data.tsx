@@ -249,7 +249,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
     eyebrow: "Precision Task Execution",
     title: "Kanban, Lists & Subtasks Built for Speed",
     description:
-      "Manage agency work your way with fluid Kanban boards, dense lists, subtask checklists, and integrated time tracking that keeps your entire team synchronized.",
+      "EidonCore Tasks is task management for agencies, with Kanban boards, lists, subtasks, checklists and time tracking. It is on every plan, starting at $0 for 2 team members, and Pro costs $79 a month for 15.",
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "Features", href: "/features/" },
@@ -772,9 +772,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "Custom Domain & Branding",
         title: "portal.youragency.com With Your Identity",
         description:
-          "Point your custom CNAME domain to EidonCore. Configure your logo, primary color scheme, and favicon. Clients never see EidonCore branding anywhere.",
+          "Set your logo, main color and favicon. On Enterprise, at $199 a month, you can point your own domain to the portal, with up to 3 domains, and EidonCore's name is removed.",
         points: [
-          "Custom domain CNAME mapping with free automated SSL",
+          "Your own domain with free automated SSL on Enterprise",
           "Agency logo, custom color palette, and bespoke favicon",
           "Custom welcome announcements and onboard greeting",
           "Branded automated transactional notification emails",
@@ -1197,7 +1197,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
           "Custom SMTP server support for complete domain alignment",
           "Customizable email headers, logos, and button colors",
           "Direct login links embedded in each alert",
-          "Zero EidonCore branding visible to clients",
+          "No EidonCore branding for clients on Enterprise",
         ],
         image: "/images/26-messaging-project-channels-and-dms.webp",
       },
@@ -1572,9 +1572,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
         eyebrow: "White-Label Experience",
         title: "Your Brand, Your Typography, Your Colors",
         description:
-          "Forms carry your agency branding and custom domain. Clients experience a polished, cohesive onboarding flow from the very first click.",
+          "Forms carry your agency branding, and on Enterprise your own domain. Clients experience a polished, cohesive onboarding flow from the very first click.",
         points: [
-          "Hosted on your custom agency CNAME domain",
+          "Hosted on your own domain on Enterprise",
           "Custom primary colors, fonts, and company logo",
           "Embeddable iframe or full-page popup widget",
           "Spam protection and honeypot validation built in",

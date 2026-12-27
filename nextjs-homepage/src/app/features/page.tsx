@@ -202,7 +202,7 @@ const ALL_MODULES: FeatureModule[] = [
     title: "White-Label & Domains",
     category: "management",
     tag: "ENTERPRISE",
-    description: "Custom domain CNAME, your agency logo, brand colors, custom email SMTP, and total branding removal.",
+    description: "On Enterprise: your own domain, logo, brand colors, email server, and no EidonCore branding.",
     href: "/white-label/",
     icon: <Palette size={22} className="text-fuchsia-600" />,
   },

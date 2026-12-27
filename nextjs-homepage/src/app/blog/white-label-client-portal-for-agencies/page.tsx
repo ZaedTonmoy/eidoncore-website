@@ -79,7 +79,7 @@ export default function WhiteLabelClientPortalPage() {
       faqs={[
         {
           q: "Can I host EidonCore's client portal on my own domain?",
-          a: "Yes. You can map a custom CNAME domain such as portal.youragency.com with automatic SSL certificate provisioning and custom branding.",
+          a: "Yes, on the Enterprise plan at $199 a month. You can map a custom CNAME domain such as portal.youragency.com with automatic SSL certificate provisioning and custom branding.",
         },
         {
           q: "Can clients see internal agency tasks or notes?",
