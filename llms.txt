@@ -52,20 +52,20 @@ EidonCore is an AI agency management platform built for digital agencies, design
 
 ## Competitor Comparisons
 
-- [EidonCore vs AgencyHandy](https://eidoncore.com/compare/agencyhandy/): EidonCore includes a native AI Workspace (276+ tools), digital e-signature proposals, and transparent flat pricing without per-seat penalties.
-- [EidonCore vs Bonsai](https://eidoncore.com/compare/bonsai/): Bonsai focuses on solo freelancers; EidonCore is engineered for scaling multi-member agencies with team permissions, budget burndowns, and MCP agent orchestration.
-- [EidonCore vs HoneyBook](https://eidoncore.com/compare/honeybook/): HoneyBook targets event planners and solo creative businesses; EidonCore provides deep white-label CNAME portals, sprint boards, and developer-grade AI tools.
-- [EidonCore vs Kitchen.co](https://eidoncore.com/compare/kitchen/): EidonCore delivers complete end-to-end agency operations including milestone budgets, automated intake forms, and AI copilots.
-- [EidonCore vs Moxie](https://eidoncore.com/compare/moxie/): EidonCore offers native model context protocol agent tools, unlimited client portals, and superior scalability for scaling teams.
-- [EidonCore vs Productive](https://eidoncore.com/compare/productive/): EidonCore offers flat pricing ($0/$79/$199) without per-seat fees, native white-label client portals, and 276+ MCP AI tools.
-- [EidonCore vs Scoro](https://eidoncore.com/compare/scoro/): EidonCore removes Scoro's 5-seat minimum and adds a custom-domain client portal and MCP AI Workspace.
+- [EidonCore vs AgencyHandy](https://eidoncore.com/compare/agencyhandy/): AgencyHandy costs $29 a month for 1 user, $99 for 10 and $199 for 30. EidonCore is free for 2 team members and $79 a month for 15, with e-signature proposals.
+- [EidonCore vs Bonsai](https://eidoncore.com/compare/bonsai/): Bonsai costs $15 to $59 per user a month. EidonCore Pro costs $79 a month for 15 team members and adds support tickets.
+- [EidonCore vs HoneyBook](https://eidoncore.com/compare/honeybook/): HoneyBook is built for bookings and needs its $129 a month plan for more than 2 team members. EidonCore is built for ongoing agency projects, with Kanban boards and support tickets.
+- [EidonCore vs Kitchen.co](https://eidoncore.com/compare/kitchen/): Kitchen.co is a white-label portal with chat, files and invoices at $29 per internal user a month. EidonCore adds CRM, e-signature proposals and support tickets.
+- [EidonCore vs Moxie](https://eidoncore.com/compare/moxie/): Moxie's largest plan includes up to five team members. EidonCore Pro includes 15 and Enterprise is unlimited.
+- [EidonCore vs Productive](https://eidoncore.com/compare/productive/): Productive costs $10 to $25 per user a month billed yearly, with a 3-seat minimum. EidonCore has flat pricing ($0/$79/$199).
+- [EidonCore vs Scoro](https://eidoncore.com/compare/scoro/): Scoro has a 5-user minimum from $17 per user a month. EidonCore has no seat minimum and includes a client portal.
 - [EidonCore vs Teamwork.com](https://eidoncore.com/compare/teamwork/): EidonCore pairs project delivery with native CRM, e-signature proposals, and flat team pricing.
-- [EidonCore vs ClickUp](https://eidoncore.com/compare/clickup/): Turnkey white-label client portals, proposals, and Stripe invoicing without per-seat fees.
-- [EidonCore vs Monday.com](https://eidoncore.com/compare/monday/): Eliminate per-seat bloat with native client portals, proposals, and recurring billing.
-- [EidonCore vs SuiteDash](https://eidoncore.com/compare/suitedash/): Modern client portal UI, 276+ MCP AI tools, and fast onboarding on flat pricing.
-- [EidonCore vs Plutio](https://eidoncore.com/compare/plutio/): 15 team members on $79/mo Pro, branded client portals, SLA ticketing, and MCP AI.
-- [EidonCore vs Agiled](https://eidoncore.com/compare/agiled/): Streamlined client portals, real-time messaging, productized storefronts, and MCP AI tools.
-- [EidonCore vs Nifty](https://eidoncore.com/compare/nifty/): Flat team pricing with white-label client portals, proposals, recurring Stripe billing, and CRM.
+- [EidonCore vs ClickUp](https://eidoncore.com/compare/clickup/): ClickUp is a general task tool at $12 to $25 per user a month. EidonCore adds a client portal, proposals and Stripe invoicing at a flat price.
+- [EidonCore vs Monday.com](https://eidoncore.com/compare/monday/): 15 people cost $135 to $285 a month on Monday.com, billed yearly, and $79 a month on EidonCore Pro.
+- [EidonCore vs SuiteDash](https://eidoncore.com/compare/suitedash/): SuiteDash has unlimited staff from $19 a month, and needs its $99 plan for proposals plus support tickets. EidonCore has a free plan and includes both on Pro at $79 a month.
+- [EidonCore vs Plutio](https://eidoncore.com/compare/plutio/): Plutio includes 30 contributors for $49 a month. EidonCore adds a permanent free plan, support tickets and an MCP server.
+- [EidonCore vs Agiled](https://eidoncore.com/compare/agiled/): Agiled includes 15 seats at $199 a month billed yearly. EidonCore Pro includes 15 at $79 a month and has a free plan.
+- [EidonCore vs Nifty](https://eidoncore.com/compare/nifty/): Nifty is a project tool with flat plans from $99 a month for 10 members. EidonCore adds CRM, proposals, Stripe invoicing and support tickets, with 15 members for $79 a month.
 - [Best AgencyHandy Alternatives](https://eidoncore.com/alternatives/agencyhandy/): Side-by-side roundup of top AgencyHandy alternatives for agencies.
 - [Best SuiteDash Alternatives](https://eidoncore.com/alternatives/suitedash/): Side-by-side roundup of modern SuiteDash alternatives for agencies.
 - [Best HoneyBook Alternatives](https://eidoncore.com/alternatives/honeybook/): Side-by-side roundup of agency-ready HoneyBook alternatives.

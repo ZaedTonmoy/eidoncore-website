@@ -28,41 +28,41 @@ const COMPETITORS: Competitor[] = [
     id: "agencyhandy",
     name: "AgencyHandy",
     category: "Agency Ops",
-    price: "$49/mo",
-    desc: "Lacks a permanent free plan, has no real-time team chat, and charges higher initial fees for basic client onboarding.",
-    tag: "Higher Starting Price",
+    price: "From $29/mo",
+    desc: "Client portals, proposals, tickets and chat, priced by team size: $29 a month for 1 user, $99 for 10 and $199 for 30. No permanent free plan.",
+    tag: "Priced by Team Size",
   },
   {
     id: "kitchen",
     name: "Kitchen.co",
     category: "Client Portal",
-    price: "$29/mo",
-    desc: "Focuses strictly on client file sharing & portals, lacking built-in project budget tracking, invoicing, and autonomous AI agents.",
-    tag: "Portal Only",
+    price: "Free, then $29/user",
+    desc: "A white-label client portal with chat, boards, files and invoices. Its pricing page doesn't list a CRM, proposals or support tickets.",
+    tag: "Portal First",
   },
   {
     id: "moxie",
     name: "Moxie",
     category: "Freelance Suite",
-    price: "$12/mo",
-    desc: "Tailored to solo freelancers. Struggles with multi-tenant agency teams, advanced client role permissions, and custom CNAME domains.",
-    tag: "Solo Focused",
+    price: "From $12/mo",
+    desc: "Made for freelancers, with invoicing, proposals, projects and accounting. Its largest plan, Teams at $40 a month, includes up to five team members.",
+    tag: "Up to Five People",
   },
   {
     id: "bonsai",
     name: "Bonsai",
     category: "Invoicing & Contracts",
-    price: "$21/mo",
-    desc: "Built around accounting and proposals, lacking true Kanban project boards, live ticket SLAs, and native visual automation builder.",
-    tag: "Accounting Heavy",
+    price: "From $15/user",
+    desc: "Contracts, invoices, projects and time tracking, priced per user. The client portal, invoices and proposals start on Essentials at $25 a user each month.",
+    tag: "Priced per User",
   },
   {
     id: "honeybook",
     name: "HoneyBook",
     category: "Event & Booking",
-    price: "$19/mo",
-    desc: "Excellent for photographers and event bookings, but lacks developer webhooks, MCP agents, and agency-grade data isolation.",
-    tag: "Non-Technical",
+    price: "From $36/mo",
+    desc: "Built for photographers and event bookings, with a scheduler, contracts and payments. More than 2 team members needs Premium at $129 a month.",
+    tag: "Booking First",
   },
 ];
 
@@ -70,35 +70,44 @@ const MATRIX_SECTIONS = [
   {
     category: "Pricing & Plans",
     rows: [
-      { feature: "Permanent Free Tier ($0/mo)", eidoncore: "Yes (2 team, 3 clients)", agencyhandy: "No", kitchen: "Limited", moxie: "No", bonsai: "No", honeybook: "No" },
-      { feature: "Starting Monthly Price", eidoncore: "$0/mo", agencyhandy: "$49/mo", kitchen: "$29/mo", moxie: "$12/mo", bonsai: "$21/mo", honeybook: "$19/mo" },
-      { feature: "Free Team Members Included", eidoncore: "2 Members", agencyhandy: "None", kitchen: "1 Member", moxie: "None", bonsai: "None", honeybook: "None" },
+      { feature: "Permanent Free Tier ($0/mo)", eidoncore: "Yes (2 team, 3 clients)", agencyhandy: "No", kitchen: "Yes (2 users)", moxie: "No", bonsai: "No", honeybook: "No" },
+      { feature: "Lowest Paid Plan, Billed Monthly", eidoncore: "$79/mo", agencyhandy: "$29/mo", kitchen: "$29/user", moxie: "$12/mo", bonsai: "$15/user", honeybook: "$36/mo" },
+      { feature: "Monthly Price for a 5-Person Team", eidoncore: "$79", agencyhandy: "$99", kitchen: "$145", moxie: "$40", bonsai: "$125 (Essentials)", honeybook: "$129" },
+      { feature: "Most People on the Mid Plan", eidoncore: "15", agencyhandy: "10", kitchen: "Per user", moxie: "1", bonsai: "Per user", honeybook: "2" },
     ],
   },
   {
     category: "Project & Task Operations",
     rows: [
-      { feature: "Kanban Boards & Subtasks", eidoncore: true, agencyhandy: true, kitchen: true, moxie: true, bonsai: false, honeybook: false },
-      { feature: "Live Time Tracking & Budgets", eidoncore: true, agencyhandy: "Basic", kitchen: false, moxie: true, bonsai: true, honeybook: false },
-      { feature: "AI Workspace & MCP Agent Sync", eidoncore: true, agencyhandy: false, kitchen: false, moxie: false, bonsai: false, honeybook: false },
+      { feature: "Kanban Boards & Subtasks", eidoncore: true, agencyhandy: true, kitchen: true, moxie: true, bonsai: true, honeybook: "Task lists" },
+      { feature: "Live Time Tracking & Budgets", eidoncore: true, agencyhandy: "Time tracking", kitchen: "Not listed", moxie: "Time tracking", bonsai: true, honeybook: "Not listed" },
+      { feature: "MCP Server for AI Assistants", eidoncore: "276+ tools", agencyhandy: true, kitchen: "Paid plans", moxie: "Pro and Teams", bonsai: "Beta", honeybook: "Claude and ChatGPT" },
     ],
   },
   {
     category: "Client CRM & White-Label",
     rows: [
-      { feature: "Client Health Scoring & CRM", eidoncore: true, agencyhandy: true, kitchen: false, moxie: true, bonsai: "Basic", honeybook: true },
-      { feature: "Branded Client Portal", eidoncore: true, agencyhandy: true, kitchen: true, moxie: "Pro Only", bonsai: "Basic", honeybook: true },
-      { feature: "Custom Domain CNAME", eidoncore: true, agencyhandy: "Pro Only", kitchen: "Pro Only", moxie: "Enterprise", bonsai: "No", honeybook: "No" },
+      { feature: "CRM & Sales Pipeline", eidoncore: true, agencyhandy: true, kitchen: "Not listed", moxie: true, bonsai: true, honeybook: true },
+      { feature: "Client Portal", eidoncore: true, agencyhandy: true, kitchen: true, moxie: "Pro and Teams", bonsai: "Essentials and up", honeybook: true },
+      { feature: "Your Own Domain", eidoncore: "Enterprise", agencyhandy: "Team plans", kitchen: "Paid plans", moxie: "Pro and Teams", bonsai: "Planned", honeybook: "Custom URLs" },
     ],
   },
   {
     category: "Communication & Automation",
     rows: [
-      { feature: "Native Visual Automation Builder", eidoncore: true, agencyhandy: "Zapier", kitchen: false, moxie: false, bonsai: false, honeybook: "Basic" },
-      { feature: "Integrated Client & Team Chat", eidoncore: true, agencyhandy: false, kitchen: true, moxie: false, bonsai: false, honeybook: false },
-      { feature: "Client Support Ticketing & SLAs", eidoncore: true, agencyhandy: true, kitchen: false, moxie: false, bonsai: false, honeybook: false },
+      { feature: "Workflow Automations", eidoncore: "Pro and Enterprise", agencyhandy: "Not listed", kitchen: "Zapier", moxie: "Pro and Teams", bonsai: true, honeybook: "Essentials and up" },
+      { feature: "Integrated Client & Team Chat", eidoncore: true, agencyhandy: true, kitchen: true, moxie: "Shared inbox", bonsai: "Client messaging", honeybook: "Email and texts" },
+      { feature: "Client Support Tickets", eidoncore: true, agencyhandy: true, kitchen: "Not listed", moxie: "Pro and Teams", bonsai: "Not listed", honeybook: "Not listed" },
     ],
   },
+];
+
+const PRICE_SOURCES = [
+  { name: "AgencyHandy", href: "https://www.agencyhandy.com/pricing/" },
+  { name: "Kitchen.co", href: "https://kitchen.co/pricing" },
+  { name: "Moxie", href: "https://www.withmoxie.com/pricing" },
+  { name: "Bonsai", href: "https://www.hellobonsai.com/pricing" },
+  { name: "HoneyBook", href: "https://www.honeybook.com/pricing" },
 ];
 
 export default function ComparePage() {
@@ -123,9 +132,9 @@ export default function ComparePage() {
         <KeyTakeaways
           items={[
             "EidonCore replaces fragmented agency stacks with 21 native modules under flat pricing: $0 Free, $79/mo Pro (15 members), and $199/mo Enterprise (unlimited members).",
-            "Unlike per-seat tools such as Scoro, Productive, or Teamwork, EidonCore charges zero per-user fees as your agency scales.",
-            "Unlike freelancer-focused tools such as Bonsai or HoneyBook, EidonCore includes multi-member role permissions, Kanban sprints, and CNAME white-label portals.",
-            "EidonCore is the only agency OS with a built-in 276+ tool MCP AI Workspace for Claude, Cursor, and Windsurf.",
+            "A 15-person team pays $79 a month on EidonCore Pro. The same team pays $375 a month on Productive Professional and about $375 on Teamwork.com Accelerate, both billed yearly.",
+            "Moxie's largest plan stops at five team members, and HoneyBook needs its $129 a month plan for more than two. EidonCore Pro covers 15.",
+            "EidonCore's MCP AI Workspace has 276+ tools, so Claude, Cursor and Windsurf can work with your projects, tasks, tickets and invoices.",
           ]}
         />
 
@@ -140,7 +149,7 @@ export default function ComparePage() {
                 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-[#0F172A] justify-center"
               />
               <p className="mt-4 text-[#64748B] text-base leading-relaxed">
-                Whether you&apos;re currently on a point solution or evaluating options, here is how EidonCore delivers more value at a lower total cost of ownership.
+                Whether you&apos;re currently on a point solution or evaluating options, here is what each tool costs and who it suits, including where another tool may fit you better.
               </p>
             </div>
 
@@ -190,7 +199,7 @@ export default function ComparePage() {
                 className="mt-3 text-3xl sm:text-4xl font-bold tracking-tight text-[#0F172A] justify-center"
               />
               <p className="mt-4 text-[#64748B] text-base leading-relaxed">
-                Horizontal comparison of capabilities, pricing, and infrastructure features across all 6 platforms.
+                Prices and features read on each company&apos;s own pricing page on December 28, 2026. &ldquo;Not listed&rdquo; means the page doesn&apos;t mention it.
               </p>
             </div>
 
@@ -312,6 +321,18 @@ export default function ComparePage() {
                 </table>
               </div>
             </div>
+            <p className="mt-4 text-xs text-[#64748B]">
+              Sources:{" "}
+              {PRICE_SOURCES.map((source, i) => (
+                <React.Fragment key={source.name}>
+                  {i > 0 && ", "}
+                  <a href={source.href} target="_blank" rel="noopener noreferrer" className="text-[#3F72AF] underline hover:text-[#2F5F96]">
+                    {source.name}
+                  </a>
+                </React.Fragment>
+              ))}
+              .
+            </p>
           </div>
           <div className="max-w-[1200px] mx-auto px-4 sm:px-6 mt-10">
             <div className="bg-white border border-[#E2E8F0] rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
