@@ -19,6 +19,8 @@ export interface AgencyResearchProps {
   cost: {
     heading: string;
     text: React.ReactNode;
+    /** Heading of the price column. */
+    priceLabel?: string;
     rows: Array<{ name: string; price: string; note: string }>;
     sources: Source[];
   };
@@ -84,7 +86,7 @@ export default function AgencyResearch({ heading, paragraphs, chart, cost }: Age
               <thead>
                 <tr className="border-b border-[#E2E8F0] bg-[#F8FAFC] text-[#0F172A]">
                   <th className="py-3.5 px-3 sm:px-5 font-semibold">Plan</th>
-                  <th className="py-3.5 px-3 sm:px-5 font-semibold">10 people, per month</th>
+                  <th className="py-3.5 px-3 sm:px-5 font-semibold">{cost.priceLabel ?? "10 people, per month"}</th>
                   <th className="py-3.5 px-3 sm:px-5 font-semibold">How it is priced</th>
                 </tr>
               </thead>

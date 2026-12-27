@@ -16,6 +16,7 @@ import AnimatedImage from "@/components/AnimatedImage";
 import BlendedFeaturePreview from "@/components/BlendedFeaturePreview";
 import ScreenshotComingSoon from "@/components/ScreenshotComingSoon";
 import JsonLd from "@/components/JsonLd";
+import { usePathname } from "next/navigation";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import FAQSection from "@/components/FAQSection";
 import { getServiceSchema, getFAQSchema } from "@/lib/schema";
@@ -221,6 +222,7 @@ export default function ModulePageTemplate({
             a: `${name} connects directly to EidonCore's white-label client portal, CRM, project delivery, invoicing, and MCP AI Workspace under flat team pricing ($0 Free, $79/mo Pro, $199/mo Enterprise).`,
           },
         ];
+  const pathname = usePathname();
   const planFacts = MODULE_PLAN_FACTS[name.toLowerCase()];
   const isBlended =
     useBlendedImages ||
@@ -241,7 +243,7 @@ export default function ModulePageTemplate({
     name.toLowerCase().includes("white-label");
   return (
     <div className="min-h-screen bg-white text-[#0B0B0F] flex flex-col antialiased selection:bg-[#3F72AF]/15 selection:text-[#0B0B0F] overflow-x-clip">
-      <JsonLd schema={getServiceSchema(name, description, name.toLowerCase().replace(/\s+/g, "-"))} />
+      <JsonLd schema={getServiceSchema(name, description, pathname)} />
       <JsonLd schema={getFAQSchema(effectiveFaqs)} />
       <Navbar />
 

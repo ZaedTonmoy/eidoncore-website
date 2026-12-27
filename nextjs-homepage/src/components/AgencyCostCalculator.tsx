@@ -12,7 +12,7 @@ export default function AgencyCostCalculator({ compact = false }: CalculatorProp
   const [seats, setSeats] = useState<number>(10);
   const [annual, setAnnual] = useState<boolean>(true);
 
-  // Eidoncore flat tiers (no per-seat fees)
+  // EidonCore flat tiers (no per-seat fees)
   const eidoncoreTier =
     seats <= 2
       ? { name: "Free", cost: 0 }
@@ -27,9 +27,8 @@ export default function AgencyCostCalculator({ compact = false }: CalculatorProp
   const teamworkCost = Math.round(
     Math.max(seats, 5) * (annual ? 24.99 : 29.99)
   );
-  const scoroCost = Math.round(
-    Math.max(seats, 5) * (annual ? 32.9 : 39.5)
-  );
+  // Scoro lists one price per combination on its pricing page
+  const scoroCost = Math.max(seats, 5) * 29;
 
   const avgCompetitorCost = Math.round(
     (productiveCost + teamworkCost + scoroCost) / 3
@@ -46,7 +45,7 @@ export default function AgencyCostCalculator({ compact = false }: CalculatorProp
 
   const rows = [
     {
-      name: "Eidoncore",
+      name: "EidonCore",
       plan: eidoncoreTier.name,
       monthlyCost: eidoncoreTier.cost,
       note: "Flat tier pricing — $0 per-seat fee",
@@ -71,9 +70,9 @@ export default function AgencyCostCalculator({ compact = false }: CalculatorProp
     },
     {
       name: "Scoro",
-      plan: "Growth (5-seat min)",
+      plan: "Projects & Resources (5-seat min)",
       monthlyCost: scoroCost,
-      note: `~${annual ? "$32.90" : "$39.50"}/user/mo × ${Math.max(seats, 5)} billed seats`,
+      note: `$29/user/mo × ${Math.max(seats, 5)} billed seats`,
       highlight: false,
       href: "/compare/scoro/",
     },
@@ -91,7 +90,7 @@ export default function AgencyCostCalculator({ compact = false }: CalculatorProp
             Flat Agency Pricing vs. Per-Seat Tools
           </h2>
           <p className="mt-1.5 text-xs sm:text-sm text-[#64748B]">
-            Adjust your team size to compare Eidoncore&apos;s flat tiers against per-seat agency platforms.
+            Adjust your team size to compare EidonCore&apos;s flat tiers against per-seat agency platforms.
           </p>
         </div>
 
@@ -156,7 +155,7 @@ export default function AgencyCostCalculator({ compact = false }: CalculatorProp
       <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div className="rounded-2xl border border-[#3F72AF]/25 bg-[#3F72AF]/5 p-5">
           <p className="text-[11px] font-mono uppercase tracking-wider text-[#3F72AF] font-semibold">
-            Eidoncore Monthly Cost
+            EidonCore Monthly Cost
           </p>
           <p className="mt-1.5 text-3xl font-extrabold text-[#0F172A] tabular-nums">
             {formatUsd(eidoncoreTier.cost)}
@@ -233,7 +232,7 @@ export default function AgencyCostCalculator({ compact = false }: CalculatorProp
 
       <div className="mt-6 pt-5 border-t border-[#E2E8F0] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <p className="text-[11px] text-[#64748B]">
-          Competitor estimates reflect publicly listed mid-tier agency plans and seat minimums (checked Nov–Dec 2026).
+          Competitor estimates reflect publicly listed mid-tier agency plans and seat minimums (checked December 28, 2026).
         </p>
         <div className="flex items-center gap-3 shrink-0">
           {compact && (

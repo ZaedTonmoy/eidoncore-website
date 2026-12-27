@@ -276,7 +276,7 @@ export default function McpWorkspaceDemo() {
                 ? phase === "studio-task-open"
                   ? "aetheris-studio.eidoncore.com/projects/nebula-telehealth-platform?task=cmxhm37"
                   : "aetheris-studio.eidoncore.com/projects/nebula-telehealth-platform"
-                : "Eidoncore / General Greeting"}
+                : "EidonCore / General Greeting"}
             </span>
           </span>
         </div>

@@ -154,8 +154,8 @@ export default function DemoPage() {
           items={[
             "The 7-step interactive tour walks through the complete agency lifecycle: intake, proposals, CRM, Kanban delivery, client portals, invoicing, and AI Workspace.",
             "Approved proposals with digital e-signatures automatically convert into active projects and Stripe-ready milestone invoices.",
-            "Clients collaborate inside your custom CNAME white-label portal without ever seeing EidonCore branding.",
-            "Start a 14-day free Pro trial at register.eidoncore.com with zero credit card required and full access to every Pro feature.",
+            "Clients work in their own portal on every plan. On Enterprise, at $199 a month, it runs on your own domain and shows only your brand.",
+            "The Pro trial lasts 14 days and needs no credit card. After it, Free covers 2 team members, 5 active projects and 3 clients, and Pro costs $79 a month for up to 15 team members.",
           ]}
         />
 

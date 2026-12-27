@@ -146,9 +146,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
   projects: {
     name: "Projects",
     eyebrow: "Agency Project Management Software",
-    title: "Project Management That Just Works",
+    title: "Project Management Software With a Client Portal",
     description:
-      "Create projects with budgets, milestones, and real-time health scoring. Track progress, allocate team bandwidth, and monitor billable hours - all automatically.",
+      "Create projects with budgets, milestones and billable hours, and let clients follow progress in their own portal. Free covers 5 active projects, and Pro covers 100 for $79 a month.",
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "Features", href: "/features/" },
@@ -348,9 +348,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
   crm: {
     name: "CRM & Clients",
     eyebrow: "CRM for Agencies",
-    title: "Client Health & Pipeline Intelligence",
+    title: "A CRM for Agencies That Shows Client Health",
     description:
-      "Track every client from lead acquisition to repeat retainer. Monitor customer health scores, centralize communication history, and never lose track of an account.",
+      "EidonCore is a CRM for agencies that tracks every client from first lead to repeat retainer. Each client gets a health score from 0 to 100, updated daily, next to their projects, invoices and tickets.",
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "Features", href: "/features/" },
@@ -752,9 +752,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
   portal: {
     name: "Client Portal",
     eyebrow: "White-Label Client Experience",
-    title: "A 100% White-Label Portal Your Clients Will Love",
+    title: "Client Portal Software for Agencies",
     description:
-      "Deliver an unforgettable client experience with a custom-branded portal under your own domain. Clients track projects, approve deliverables, pay invoices, and submit tickets.",
+      "Clients track projects, approve deliverables, pay invoices and send tickets in one portal. Every plan includes it, Pro adds unlimited client users, and Enterprise puts it on your own domain with only your brand.",
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "Features", href: "/features/" },

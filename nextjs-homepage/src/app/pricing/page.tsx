@@ -389,7 +389,7 @@ export default function PricingPage() {
                   Compare Flat Pricing vs. Per-Seat Platforms
                 </h3>
                 <p className="text-xs text-[#64748B] mt-1">
-                  See how Eidoncore&apos;s $0 / $79 / $199 flat tiers stack up against per-user agency tools.
+                  See how EidonCore&apos;s $0 / $79 / $199 flat tiers stack up against per-user agency tools.
                 </p>
               </div>
               <div className="flex flex-wrap gap-2.5 text-xs font-semibold">
