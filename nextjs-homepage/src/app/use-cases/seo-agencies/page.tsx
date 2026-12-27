@@ -22,6 +22,11 @@ function Source({ href, name, children }: { href: string; name: string; children
   );
 }
 
+/** The study's result as one full sentence that names its source. */
+function Finding({ children }: { children: React.ReactNode }) {
+  return <span className="block mb-2 font-medium text-[#0F172A]">{children}</span>;
+}
+
 export default function SeoAgenciesPage() {
   return (
     <UseCasePageTemplate
@@ -29,7 +34,7 @@ export default function SeoAgenciesPage() {
       eyebrow="SEO Agencies"
       title="SEO Agency Management Software for Retainers, Audits and Reports"
       description="Your SEO tools show what to fix. EidonCore runs everything around that work: the retainer, the monthly tasks, the hours, the client's approvals, the report and the invoice."
-      dateModified="2026-12-26"
+      dateModified="2026-12-28"
       takeaways={[
         "Sell audits as one-time services and SEO retainers as monthly plans, each with its own hours or number of tasks.",
         "Hours come off the client's retainer as your team logs them, with alerts at 80% and 100%.",
@@ -173,7 +178,12 @@ export default function SeoAgenciesPage() {
                   { label: "By the hour", values: [34.8] },
                 ],
                 meaning:
-                  "It adds up to more than 100% because many charge in more than one way. Your software should handle a retainer and a one-time audit for the same client.",
+                  (
+                  <>
+                    <Finding>In an Ahrefs poll of 439 SEO providers, 78.2% charge a monthly retainer.</Finding>
+                    It adds up to more than 100% because many charge in more than one way. Your software should handle a retainer and a one-time audit for the same client.
+                  </>
+                ),
                 source: (
                   <Source href="https://ahrefs.com/blog/seo-pricing" name="Ahrefs, SEO pricing poll">
                     , published December 2023 and updated August 2024.
@@ -211,7 +221,12 @@ export default function SeoAgenciesPage() {
                   { label: "Over 3 years old", values: [59, 72.9] },
                 ],
                 meaning:
-                  "New content needs time, and clients get nervous while they wait. Show them the work that's finished, not only the rankings.",
+                  (
+                  <>
+                    <Finding>An Ahrefs study published in May 2025 found that 72.9% of top-ten pages are over 3 years old, up from 59% in its 2017 study.</Finding>
+                    New content needs time, and clients get nervous while they wait. Show them the work that&apos;s finished, not only the rankings.
+                  </>
+                ),
                 source: (
                   <Source href="https://ahrefs.com/blog/how-long-does-it-take-to-rank/" name="Ahrefs, How long does it take to rank">
                     , published May 2025. It says some of the change since 2017 may come from sampling.
