@@ -25,7 +25,6 @@ Catalog of all 38 authentic screenshots captured from the EidonCore SaaS applica
 | 19 | `19-tasks-active-work-todo-list-view.png` | **Task Management & Workload** | Active Work Todo List View |
 | 20 | `20-tasks-kanban-board-in-progress-column.png` | **Task Management & Workload** | Kanban Board In Progress Column |
 | 21 | `21-tasks-team-workload-capacity-allocation.png` | **Task Management & Workload** | Team Workload Capacity Allocation |
-| 22 | `22-tasks-active-work-dashboard-overview.png` | **Task Management & Workload** | Active Work Dashboard Overview |
 | 23 | `23-offerings-services-catalog-grid.png` | **Offerings (Services & Digital Products)** | Services Catalog Grid |
 | 24 | `24-offerings-digital-products-catalog-grid.png` | **Offerings (Services & Digital Products)** | Digital Products Catalog Grid |
 | 25 | `25-team-directory-members-list.png` | **Team & Directory** | Directory Members List |
