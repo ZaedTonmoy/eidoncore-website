@@ -302,7 +302,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
           "Billable vs non-billable toggle",
           "Auto-syncs with invoice generation modules",
         ],
-        image: "/images/22-tasks-active-work-dashboard-overview.webp",
+        image: "/images/19-tasks-active-work-todo-list-view.webp",
       },
     ],
     bentoCards: [
