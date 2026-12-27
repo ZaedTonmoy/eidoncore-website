@@ -25,7 +25,7 @@ export default function TrustBento() {
     {
       icon: <ShieldCheck size={18} className="text-emerald-600" />,
       title: "Tenant Isolation & RBAC",
-      desc: "Strict workspace separation across 5 team and client permission roles.",
+      desc: "Strict workspace separation. Every workspace starts with 8 built-in roles: 5 for your team and 3 for clients.",
     },
     {
       icon: <KeyRound size={18} className="text-blue-600" />,

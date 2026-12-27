@@ -13,7 +13,7 @@ import { StaggerGroup, StaggerItem } from "./StaggerReveal";
 import { Check } from "lucide-react";
 
 export default function PricingSection() {
-  const { eyebrow, title, description, tiers } = siteContent.pricing;
+  const { eyebrow, title, description, tiers, planFacts } = siteContent.pricing;
   const [isAnnual, setIsAnnual] = useState(false);
 
   return (
@@ -143,6 +143,21 @@ export default function PricingSection() {
             );
           })}
         </StaggerGroup>
+
+        {/* Plan limits and prices as full sentences, so people and AI tools can quote them */}
+        <div className="mt-8 bg-[#F8FAFC] border border-[#E2E8F0] rounded-2xl p-5 sm:p-8">
+          <h3 className="text-base sm:text-lg font-semibold text-[#0F172A] tracking-tight">
+            The plans in numbers
+          </h3>
+          <ul className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 text-xs sm:text-sm text-[#475569] leading-relaxed">
+            {planFacts.map((fact) => (
+              <li key={fact} className="flex items-start gap-2">
+                <Check size={14} aria-hidden="true" className="text-emerald-600 shrink-0 mt-1" />
+                <span>{fact}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

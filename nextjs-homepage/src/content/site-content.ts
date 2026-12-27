@@ -9,7 +9,7 @@ export const siteContent = {
     eyebrowHref: "#features",
     headline: "Run your AI-powered agency from one platform",
     subheadline:
-      "EidonCore is an AI agency management platform that gives digital agencies, design studios, and consulting firms one workspace for client portals, projects, CRM, and invoicing, replacing 6 separate subscriptions.",
+      "EidonCore is an AI agency management platform for digital agencies, design studios, and consulting firms. We provide one workspace for client portals, projects, CRM, and invoicing, from $0 a month for 2 team members and 3 clients.",
     ctaPrimary: {
       label: "Start Free Trial →",
       href: "https://register.eidoncore.com/",
@@ -83,7 +83,7 @@ export const siteContent = {
       tag: "FINANCE",
       title: "Smart Invoicing & Billing",
       description:
-        "Automated recurring subscriptions, Stripe sync, tax calculations, automatic reminders, and instant payments.",
+        "Automated recurring subscriptions, Stripe sync, tax calculations, automatic reminders, and instant payments. EidonCore adds a 0% platform fee to client payments, so you pay only Stripe's own fees.",
       href: "/invoicing/",
       color: "violet",
     },
@@ -123,6 +123,14 @@ export const siteContent = {
     title: "Simple, Transparent Pricing",
     description:
       "EidonCore offers three transparent plans: Free ($0/month for 2 team members and 3 clients), Pro ($79/month for 15 team members and 50 clients), and Enterprise ($199/month for unlimited seats and full white-labeling), all backed by a 14-day free Pro trial.",
+    // Checked against the app's plan limits and prices on Dec 28, 2026. Update them when a plan changes.
+    planFacts: [
+      "Pro costs $799 a year, $149 less than 12 monthly payments. Enterprise costs $1,799 a year, $589 less.",
+      "With all 15 seats in use, Pro works out at $5.27 per person per month.",
+      "Pro includes 20 automations and 10,000 automation runs a month. Enterprise includes unlimited automations and 100,000 runs a month.",
+      "Pro includes 2,000 AI runs and 5,000 AI connector calls a month. Enterprise includes 5,000 AI runs and 100,000 calls.",
+      "One uploaded file can be up to 5 MB on Free, 25 MB on Pro, and 50 MB on Enterprise.",
+    ],
     tiers: [
       {
         name: "Free",
@@ -202,7 +210,7 @@ export const siteContent = {
       },
       {
         q: "What happens after the 14-day trial?",
-        a: "Your workspace automatically downgrades to the Free plan. No data is lost - you can upgrade anytime to restore Pro or Enterprise capabilities.",
+        a: "The Pro trial lasts 14 days, and we remind you 7 days and 1 day before it ends. If you don't subscribe, your workspace moves to the Free plan and keeps all its data. You can upgrade anytime to restore Pro or Enterprise capabilities.",
       },
       {
         q: "Can I migrate from another tool?",
@@ -210,11 +218,15 @@ export const siteContent = {
       },
       {
         q: "Is my data secure?",
-        a: "EidonCore protects every workspace with AES-256 encryption at rest, TLS 1.3 in transit, two-factor authentication, and 5 role-based permission levels with strict multi-tenant isolation.",
+        a: "EidonCore protects every workspace with AES-256 encryption at rest, TLS 1.3 in transit, two-factor authentication, and 8 built-in roles with strict multi-tenant isolation.",
       },
       {
         q: "Does EidonCore support AI assistants?",
         a: "Yes. EidonCore connects Claude, Cursor, and Windsurf to 276 live agency tools via the Model Context Protocol (MCP) using OAuth 2.1 PKCE authentication.",
+      },
+      {
+        q: "Which languages does EidonCore support?",
+        a: "EidonCore works in 6 languages: English, Spanish, French, German, Japanese, and Bengali. Each client can use the portal in their own language.",
       },
     ],
   },

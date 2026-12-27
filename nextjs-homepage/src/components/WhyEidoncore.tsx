@@ -44,7 +44,7 @@ const CARDS: DiffCard[] = [
   {
     num: "04 / 04",
     title: "AI-Native Workspace",
-    desc: "Connect Antigravity, Claude, or Cursor to summarize live project status or check open tasks automatically. When it's time to create tasks, change statuses, or message clients, the assistant always asks for your confirmation first.",
+    desc: "Connect Antigravity, Claude, or Cursor to summarize live project status or check open tasks automatically. EidonCore asks for your approval before a connected assistant sends anything to a client or deletes a client, project, task, or file. Each approval works once and expires after 10 minutes.",
     icon: <Cpu size={20} className="text-blue-600" />,
   },
 ];
