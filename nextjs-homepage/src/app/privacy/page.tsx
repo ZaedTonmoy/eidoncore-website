@@ -17,10 +17,10 @@ export default function PrivacyPage() {
         schema={getArticleSchema({
           title: "Privacy Policy - EidonCore",
           description:
-            "Last updated: March 1, 2026. At EidonCore, your privacy matters. We maintain strict tenant isolation, zero third-party tracking, and GDPR-compliant data standards.",
+            "Last updated: December 29, 2026. At EidonCore, your privacy matters. We maintain strict tenant isolation, zero third-party tracking, and GDPR-compliant data standards.",
           path: "/privacy/",
           datePublished: "2026-03-01",
-          dateModified: "2026-03-01",
+          dateModified: "2026-12-29",
         })}
       />
       <Navbar />
@@ -34,7 +34,7 @@ export default function PrivacyPage() {
           ]}
           eyebrow="Data Protection & Governance"
           title="Privacy Policy"
-          description="Last updated: March 1, 2026. At EidonCore, your privacy matters. We maintain strict tenant isolation, zero third-party tracking, and GDPR-compliant data standards."
+          description="Last updated: December 29, 2026. At EidonCore, your privacy matters. We maintain strict tenant isolation, zero third-party tracking, and GDPR-compliant data standards."
         />
 
         <KeyTakeaways
@@ -57,7 +57,7 @@ export default function PrivacyPage() {
                   <strong className="text-[#0F172A] font-semibold block mb-1">Our Core Privacy Commitment:</strong>
                   Your workspace data belongs exclusively to you. EidonCore will never sell your personal information or use your agency deliverables, client lists, or financial data for advertising.{" "}
                   <span className="block mt-1.5 text-[11px] font-mono text-[#64748B]">
-                    Published by EidonCore Privacy Team · Updated <time dateTime="2026-12-02">December 2, 2026</time>
+                    Published by EidonCore Privacy Team · Updated <time dateTime="2026-12-29">December 29, 2026</time>
                   </span>
                 </div>
               </div>
@@ -67,6 +67,10 @@ export default function PrivacyPage() {
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">Account Information</h3>
                 <p>
                   When you register for EidonCore, we collect your name, email address, agency name, and workspace credentials. When subscribing to paid tiers, credit card and payment information is securely processed directly via Stripe - zero cardholder details are ever stored on EidonCore servers.
+                </p>
+                <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">Sandbox Visitors</h3>
+                <p>
+                  If you give us your email when you open the sandbox, we save it with the time and the role you picked, and we may email you about EidonCore. You can ask us to delete it at any time at <a href="mailto:hello@eidoncore.com" className="text-[#3F72AF] underline">hello@eidoncore.com</a>.
                 </p>
                 <h3 className="text-base font-semibold text-[#0F172A] mt-4 mb-2">Agency Data</h3>
                 <p>
