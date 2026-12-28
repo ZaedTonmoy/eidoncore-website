@@ -379,6 +379,16 @@ export default function BlendedFeaturePreview({
   const [portalVerifying, setPortalVerifying] = useState<boolean>(false);
   const [portalCopiedRecord, setPortalCopiedRecord] = useState<string | null>(null);
 
+  // The feature's own app screenshot (the made-up demo workspace), where there is no interactive mockup for it
+  const screenshotOr = (placeholder: React.ReactElement) =>
+    image ? (
+      <div className="relative w-full max-w-xl group">
+        <BlendMockupCard className="bg-white rounded-2xl w-full min-w-0 overflow-hidden">
+          <img src={image} alt={title} width={1440} height={900} loading="lazy" decoding="async" className="w-full h-auto object-cover" />
+        </BlendMockupCard>
+      </div>
+    ) : placeholder;
+
   // =========================================================================
   // CUSTOM EIDONCORE MODULE: CRM & CLIENTS
   // =========================================================================
@@ -386,7 +396,7 @@ export default function BlendedFeaturePreview({
     moduleName.toLowerCase().includes("crm") ||
     (moduleName.toLowerCase().includes("client") && !moduleName.toLowerCase().includes("portal"))
   ) {
-    return (
+    return screenshotOr(
       <ScreenshotComingSoon
         moduleName="CRM & Clients"
         featureTitle={title}
@@ -3774,7 +3784,7 @@ export default function BlendedFeaturePreview({
       );
     }
 
-    return (
+    return screenshotOr(
       <ScreenshotComingSoon
         moduleName="AI Workspace"
         featureTitle={title}
@@ -4891,7 +4901,7 @@ export default function BlendedFeaturePreview({
       );
     }
 
-    return (
+    return screenshotOr(
       <ScreenshotComingSoon
         moduleName="Client Portal"
         featureTitle={title}
@@ -5881,7 +5891,7 @@ export default function BlendedFeaturePreview({
     // FEATURE 02: Automated Onboarding (Screenshots to be Added)
     // =========================================================================
     if (featureIndex === "02") {
-      return (
+      return screenshotOr(
         <ScreenshotComingSoon
           moduleName="Offerings"
           featureTitle={title}
