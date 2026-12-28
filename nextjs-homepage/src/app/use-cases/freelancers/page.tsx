@@ -12,7 +12,7 @@ export default function FreelancersPage() {
       takeaways={[
         "EidonCore's Free plan costs $0 and covers 2 team members, 5 active projects, 3 clients and 10 client portal users, with no end date.",
         "A branded client portal lets solo operators look like an established studio with centralized files and approvals.",
-        "Automated invoice reminders, recurring tasks, and revenue insights save hours of weekly admin.",
+        "Automated invoice reminders, recurring invoices, and revenue insights save hours of weekly admin.",
       ]}
       cardsHeading="Everything a Solo Operator Needs"
       cardsSubheading="Look professional to every client while keeping your admin overhead close to zero."

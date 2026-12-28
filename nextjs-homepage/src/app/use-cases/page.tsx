@@ -229,7 +229,7 @@ const FOUNDATION: {
   {
     title: "Automations",
     tag: "Workflows",
-    desc: "Trigger, condition, action. Automate assignments, emails, status changes and webhook alerts.",
+    desc: "Trigger, condition, action. Automate assignments, emails, status changes and Slack alerts.",
     href: "/automations/",
     Icon: Zap,
     iconClass: "text-amber-500",

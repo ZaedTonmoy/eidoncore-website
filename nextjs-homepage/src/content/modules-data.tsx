@@ -314,9 +314,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       },
       {
         icon: <Clock size={20} className="text-[#3F72AF]" />,
-        title: "Recurring Tasks",
+        title: "Task Dependencies",
         description:
-          "Automate weekly client check-ins, monthly maintenance, and SEO audits.",
+          "Mark tasks as blocked by others so handoffs happen in the right order.",
       },
       {
         icon: <FileText size={20} className="text-amber-600" />,
@@ -890,7 +890,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
           "Automatically send welcome sequences when proposals are signed, alert clients when milestone reviews are ready, and notify teams of urgent support tickets.",
         points: [
           "Personalized email templates with dynamic merge tags",
-          "Slack and webhook notifications for team channels",
+          "Slack notifications routed to the right team channels",
           "Escalation alerts for overdue tasks and invoices",
           "Automated review requests after project delivery",
         ],
@@ -898,15 +898,15 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       },
       {
         idx: "03",
-        eyebrow: "Outbound Webhooks",
-        title: "Connect Seamlessly to Any External Tool",
+        eyebrow: "Billing & Support Follow-Up",
+        title: "Chase Payments and Triage Tickets Automatically",
         description:
-          "Push real-time payload webhooks to custom APIs, Airtable, Make.com, or internal endpoints whenever any workspace event occurs.",
+          "Draft payment reminders when invoices fall due, triage new tickets with AI, and branch rules with if/else conditions so each event gets the right response.",
         points: [
-          "Signed HMAC-SHA256 webhook payloads for enterprise security",
-          "Retry logic with exponential backoff",
-          "Payload testing and inspection console",
-          "Full REST API compatibility",
+          "Payment reminder drafts wait in a review queue before sending",
+          "AI ticket triage with optional priority escalation",
+          "If/else branches inside a single rule",
+          "Run history for every rule, with failures flagged",
         ],
         image: "/images/app/integrations.webp",
       },
@@ -926,9 +926,9 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       },
       {
         icon: <Clock size={20} className="text-purple-600" />,
-        title: "Scheduled Workflows",
+        title: "Time-Based Triggers",
         description:
-          "Run recurring maintenance jobs and Monday morning status digests.",
+          "React when invoices fall due, follow-ups go overdue, or clients go quiet.",
       },
       {
         icon: <Sparkles size={20} className="text-indigo-600" />,
@@ -1230,7 +1230,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       },
       {
         icon: <Send size={20} className="text-indigo-600" />,
-        title: "Slack Webhooks",
+        title: "Slack Alerts",
         description: "Route alerts directly into corresponding team channels.",
       },
     ],
@@ -1251,7 +1251,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { value: "AES-256", label: "Database Encryption" },
       { value: "Isolated", label: "Multi-Tenant Data" },
       { value: "OAuth 2.1", label: "PKCE AI Auth" },
-      { value: "2FA", label: "Hardware & App Auth" },
+      { value: "2FA", label: "Authenticator App" },
     ],
     features: [
       {
@@ -1276,7 +1276,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
           "Protect agency accounts with 2FA support. Assign fine-grained roles (Owner, Admin, Project Manager, Member, Client) ensuring least-privilege access.",
         points: [
           "TOTP Two-Factor Authentication (Google Authenticator, 1Password)",
-          "Single Sign-On (SSO) for Enterprise plans",
+          "Two-factor sign-in that workspace owners can require for staff",
           "Session management and remote device revocation",
           "Role-based privilege boundaries on all API calls",
         ],
@@ -1739,7 +1739,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
           "Zero platform marketplace fees - you keep 100% minus Stripe fees",
           "Automated expiring download links prevent unauthorized file sharing",
           "License key generation and validation for software tools",
-          "Pay-what-you-want and discount coupon code support",
+          "Shareable cart links with products already picked for the buyer",
         ],
         image: "/images/app/digital-products.webp",
       },
@@ -1785,8 +1785,8 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       },
       {
         icon: <DollarSign size={20} className="text-amber-600" />,
-        title: "Coupon Codes",
-        description: "Run promotional discount campaigns and bundle sales.",
+        title: "Cart Links",
+        description: "Send a pre-filled cart link so clients check out in one step.",
       },
       {
         icon: <Receipt size={20} className="text-purple-600" />,
@@ -1906,7 +1906,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
     eyebrow: "Connected Ecosystem",
     title: "Connect EidonCore With Your Existing Tech Stack",
     description:
-      "Integrate seamlessly with Stripe, Slack, Zapier, Webhooks, Google Workspace, and GitHub. Sync notifications, automate billing, and streamline workflows.",
+      "Integrate with Stripe, Slack, Gmail, QuickBooks Online, Xero, and AI assistants over MCP. Sync notifications, automate billing, and streamline workflows.",
     breadcrumbs: [
       { label: "Home", href: "/" },
       { label: "Features", href: "/features/" },
@@ -1916,7 +1916,7 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       { value: "2", label: "Accounting Syncs" },
       { value: "276", suffix: "+", label: "MCP Tools" },
       { value: "5,000", label: "AI Calls a Month on Pro" },
-      { value: "Webhooks", label: "Real-Time Event Streams" },
+      { value: "OAuth 2.1", label: "AI Connector Sign-In" },
     ],
     features: [
       {
@@ -1936,12 +1936,12 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       {
         idx: "02",
         eyebrow: "Team Communication",
-        title: "Slack & Microsoft Teams Sync",
+        title: "Slack Channel Alerts",
         description:
           "Send instant alerts to dedicated Slack channels whenever an invoice is paid, a new lead submits an intake form, or a milestone is completed.",
         points: [
-          "Interactive Slack notifications with quick-action buttons",
-          "Configurable channel routing per client or project",
+          "Slack notifications for 30+ event categories",
+          "Configurable channel routing per notification category",
           "Daily morning digest posted directly into team channels",
           "Support ticket alerts for rapid SLA resolution",
         ],
@@ -1949,15 +1949,15 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       },
       {
         idx: "03",
-        eyebrow: "Developer Extensibility",
-        title: "REST APIs & Outbound HMAC Webhooks",
+        eyebrow: "AI Connector & Accounting",
+        title: "MCP AI Connector, QuickBooks & Xero",
         description:
-          "Build custom internal tools or connect with Zapier and Make.com using our developer-friendly REST API and cryptographic webhooks.",
+          "Connect Claude, Cursor, and other MCP clients to your workspace with a secure sign-in, and send invoices and payments to QuickBooks Online or Xero.",
         points: [
-          "REST API with comprehensive Swagger/OpenAPI documentation",
-          "HMAC-SHA256 signed webhook payloads for tamper-proof security",
-          "API keys with granular read/write permission scopes",
-          "Full MCP (Model Context Protocol) compliance for AI assistants",
+          "MCP (Model Context Protocol) server for AI assistants on Pro and Enterprise",
+          "OAuth 2.1 sign-in with PKCE, so there are no API keys to paste",
+          "Tools limited to each person's role and your plan",
+          "Invoices, payments, and credit notes synced to QuickBooks Online or Xero",
         ],
         image: "/images/app/integrations.webp",
       },
@@ -1975,8 +1975,8 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       },
       {
         icon: <Workflow size={20} className="text-amber-500" />,
-        title: "Zapier & Make",
-        description: "Connect 5,000+ web applications via pre-built webhook recipes.",
+        title: "Gmail Capture",
+        description: "Turn client emails into tasks, tickets, and CRM notes from Gmail.",
       },
       {
         icon: <Bot size={20} className="text-indigo-600" />,
@@ -1985,13 +1985,13 @@ export const MODULES_MAP: Record<string, ModulePageProps> = {
       },
       {
         icon: <Shield size={20} className="text-blue-600" />,
-        title: "Secure Webhooks",
-        description: "Real-time cryptographic webhook events with retry logic.",
+        title: "Accounting Sync",
+        description: "Send invoices, payments, and credit notes to QuickBooks Online or Xero.",
       },
       {
         icon: <Key size={20} className="text-rose-600" />,
-        title: "Developer API",
-        description: "Complete REST API access to automate every internal system.",
+        title: "Custom SMTP",
+        description: "Send client emails from your own domain through your own mail server.",
       },
     ],
   },

@@ -31,8 +31,8 @@ export default function DevelopersPage() {
           badge: "Live",
         },
         {
-          title: "Custom SMTP & Webhooks",
-          description: "Route transactional client emails through your own SMTP server and configure outbound workflow webhooks.",
+          title: "Custom SMTP & Slack Alerts",
+          description: "Route transactional client emails through your own SMTP server and post workspace alerts to Slack channels.",
           badge: "Live",
         },
         {

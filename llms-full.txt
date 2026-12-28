@@ -110,7 +110,7 @@ Agencies can point a custom DNS CNAME record (e.g., `portal.youragency.com`) to 
 - **Capabilities**:
   - Triggers: Proposal signed, Invoice paid, Task completed, Intake form submitted, Ticket created.
   - Actions: Create project, deploy task board, send Slack alert, invite client, update CRM deal stage.
-  - Webhooks: Inbound and outbound webhooks connecting EidonCore with Zapier, Make, and internal APIs.
+  - Connections: rules post Slack alerts and send emails. There are no outbound webhooks or Zapier/Make connector; AI assistants connect through the MCP AI Connector instead.
 
 ---
 

@@ -53,7 +53,7 @@ export default function McpAiWorkflowsPage() {
         {
           label: "Developer API & Docs",
           href: "/developers/",
-          description: "Review REST APIs, webhook events, and MCP integration details.",
+          description: "Review MCP connector details, live integrations, and the developer roadmap.",
         },
         {
           label: "Security & Tenant Isolation",

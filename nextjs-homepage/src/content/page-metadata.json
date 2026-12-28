@@ -76,8 +76,8 @@
     "description": "Start your workday with clarity. View active projects, overdue deliverables, monthly revenue run-rate, team time logs, and recent client activity."
   },
   "integrations": {
-    "title": "Agency Software Integrations & Webhooks | EidonCore",
-    "description": "Integrate seamlessly with Stripe, Slack, Zapier, Webhooks, Google Workspace, and GitHub. Sync notifications, automate billing, and streamline workflows."
+    "title": "Agency Software Integrations: Stripe, Slack & MCP | EidonCore",
+    "description": "Integrate with Stripe, Slack, Gmail, QuickBooks Online, Xero, and AI assistants over MCP. Sync notifications, automate billing, and streamline workflows."
   },
   "tickets": {
     "title": "Client Support Tickets & SLA Management | EidonCore",

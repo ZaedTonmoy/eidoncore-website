@@ -90,7 +90,7 @@ const TOUR_STEPS = [
       "Visual Trigger → Condition → Action rule builder",
       "Automated Slack alerts for team milestones",
       "Branded welcome emails for new clients",
-      "Outbound signed webhooks for custom software",
+      "Payment reminder drafts you approve before they send",
     ],
   },
   {
