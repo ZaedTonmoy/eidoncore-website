@@ -5,8 +5,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SectionBadge from "@/components/SectionBadge";
 import JsonLd from "@/components/JsonLd";
-import KeyTakeaways from "@/components/KeyTakeaways";
 import { getArticleSchema } from "@/lib/schema";
+import { renderDocsMarkdown } from "@/lib/docs-markdown";
 import docsDataRaw from "@/data/docs.json";
 import {
   PlayCircle,
@@ -50,7 +50,8 @@ export interface DocArticle {
   category: string;
   icon: string;
   order: number;
-  content: string;
+  /** The docs pages this guide is made of, in reading order. */
+  pages: { path: string; title: string; content: string }[];
 }
 
 const docsData = docsDataRaw as DocArticle[];
@@ -108,181 +109,42 @@ function renderDocIcon(iconName: string, size = 16, className = "") {
   }
 }
 
-// Markdown parser
-function esc(s: string) {
-  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-}
-
-function inlineMd(s: string) {
-  return esc(s)
-    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-    .replace(/\*(.+?)\*/g, "<em>$1</em>")
-    .replace(/`(.+?)`/g, "<code>$1</code>")
-    .replace(/\[(.+?)\]\((.+?)\)/g, function (_, text, href) {
-      if (href.startsWith("./") || href.endsWith(".md") || href.includes(".md#")) {
-        const clean = href.replace("./", "").replace(".md", "");
-        const [slug, subHash] = clean.split("#");
-        return `<a href="#${slug || ""}${subHash ? "-" + subHash : ""}" class="docs-internal-link" data-slug="${slug}">${text}</a>`;
-      }
-      return `<a href="${href}" target="_blank" rel="noopener" class="docs-external-link">${text}</a>`;
-    });
-}
-
-function parseTable(rows: string[]) {
-  if (rows.length < 2) return "";
-  const parse = (r: string) => r.split("|").map((c) => c.trim()).filter((c) => c !== "");
-  const headers = parse(rows[0]);
-  const startIdx = rows.length > 1 && /^[\s|:-]+$/.test(rows[1]) ? 2 : 1;
-  let t = '<div class="docs-table-wrapper"><table><thead><tr>';
-  headers.forEach((h) => (t += "<th>" + inlineMd(h) + "</th>"));
-  t += "</tr></thead><tbody>";
-  for (let r = startIdx; r < rows.length; r++) {
-    const cells = parse(rows[r]);
-    if (cells.length === 0) continue;
-    t += "<tr>";
-    cells.forEach((c) => (t += "<td>" + inlineMd(c) + "</td>"));
-    t += "</tr>";
+// A guide's text and its sidebar sections. Guides made of several docs pages show each page
+// as a section, with that page's own headings one level down.
+function renderArticle(article: DocArticle) {
+  if (article.pages.length === 1) {
+    const { path, content } = article.pages[0];
+    const { html, headings } = renderDocsMarkdown(content, path);
+    return { html, sections: headings.filter((h) => h.level === 2) };
   }
-  t += "</tbody></table></div>";
-  return t;
+  return {
+    html: article.pages
+      .map((p) => `<h2 id="${p.path}">${p.title.replace(/&/g, "&amp;")}</h2>${renderDocsMarkdown(p.content, p.path, 1).html}`)
+      .join(""),
+    sections: article.pages.map((p) => ({ id: p.path, text: p.title })),
+  };
 }
 
-function renderMarkdownToHtml(src: string): string {
-  let html = "";
-  const lines = src.split("\n");
-  let i = 0;
-  while (i < lines.length) {
-    const line = lines[i];
+const searchText = new Map(
+  docsData.map((d) => [
+    d.slug,
+    [d.title, ...d.pages.flatMap((p) => [p.title, p.content.replace(/<\/?[A-Z][A-Za-z]*|\w[\w-]*="|">/g, " ")])]
+      .join(" ")
+      .toLowerCase(),
+  ])
+);
 
-    // Code block
-    if (line.startsWith("```")) {
-      const lang = line.slice(3).trim();
-      let code = "";
-      i++;
-      while (i < lines.length && !lines[i].startsWith("```")) {
-        code += esc(lines[i]) + "\n";
-        i++;
-      }
-      i++;
-      const codeClean = code.trimEnd();
-      html += `<div class="docs-code-block"><div class="docs-code-header"><span class="docs-code-lang">${lang || "code"}</span><button class="docs-copy-btn" data-code="${encodeURIComponent(codeClean)}">Copy</button></div><pre><code>${codeClean}</code></pre></div>\n`;
-      continue;
+// The guide an address such as #settings, #settings/billing or #settings/billing/changing-plan
+// belongs to: the longest guide or page name it starts with. "-" is how older links joined a section.
+function articleForHash(hash: string) {
+  let best: { article: DocArticle; name: string } | null = null;
+  for (const article of docsData) {
+    for (const name of [article.slug, ...article.pages.map((p) => p.path)]) {
+      const matches = hash === name || hash.startsWith(`${name}/`) || hash.startsWith(`${name}-`);
+      if (matches && name.length > (best?.name.length ?? 0)) best = { article, name };
     }
-
-    // Table
-    if (line.includes("|") && line.trim().startsWith("|")) {
-      const rows: string[] = [];
-      while (i < lines.length && lines[i].includes("|") && lines[i].trim().startsWith("|")) {
-        rows.push(lines[i]);
-        i++;
-      }
-      html += parseTable(rows);
-      continue;
-    }
-
-    // Headings
-    const hm = line.match(/^(#{2,4})\s+(.+)/);
-    if (hm) {
-      const lvl = hm[1].length;
-      const id = hm[2].toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
-      html += `<h${lvl} id="${id}">${inlineMd(hm[2])}</h${lvl}>\n`;
-      i++;
-      continue;
-    }
-
-    // Horizontal rule
-    if (/^---+$/.test(line.trim())) {
-      html += "<hr>\n";
-      i++;
-      continue;
-    }
-
-    // Blockquote
-    if (line.startsWith(">")) {
-      let bq = "";
-      while (i < lines.length && lines[i].startsWith(">")) {
-        bq += lines[i].replace(/^>\s?/, "") + "\n";
-        i++;
-      }
-      html += "<blockquote>" + renderMarkdownToHtml(bq.trim()) + "</blockquote>\n";
-      continue;
-    }
-
-    // Ordered list
-    if (/^\d+\.\s/.test(line)) {
-      html += "<ol>\n";
-      while (i < lines.length && /^\d+\.\s/.test(lines[i])) {
-        let li = lines[i].replace(/^\d+\.\s+/, "");
-        i++;
-        while (
-          i < lines.length &&
-          /^\s{2,}/.test(lines[i]) &&
-          !/^\d+\.\s/.test(lines[i].trim()) &&
-          !lines[i].trim().startsWith("- ")
-        ) {
-          li += " " + lines[i].trim();
-          i++;
-        }
-        html += "<li>" + inlineMd(li) + "</li>\n";
-      }
-      html += "</ol>\n";
-      continue;
-    }
-
-    // Unordered list
-    if (/^[-*]\s/.test(line)) {
-      html += "<ul>\n";
-      while (i < lines.length && /^[-*]\s/.test(lines[i])) {
-        let li = lines[i].replace(/^[-*]\s+/, "");
-        i++;
-        while (i < lines.length && /^\s{2,}/.test(lines[i]) && !/^[-*]\s/.test(lines[i].trim())) {
-          li += " " + lines[i].trim();
-          i++;
-        }
-        html += "<li>" + inlineMd(li) + "</li>\n";
-      }
-      html += "</ul>\n";
-      continue;
-    }
-
-    // Blank line
-    if (!line.trim()) {
-      i++;
-      continue;
-    }
-
-    // Paragraph
-    let para = line;
-    i++;
-    while (
-      i < lines.length &&
-      lines[i].trim() &&
-      !lines[i].startsWith("#") &&
-      !lines[i].startsWith(">") &&
-      !lines[i].startsWith("```") &&
-      !lines[i].startsWith("- ") &&
-      !lines[i].startsWith("* ") &&
-      !/^\d+\.\s/.test(lines[i]) &&
-      !(lines[i].includes("|") && lines[i].trim().startsWith("|")) &&
-      !/^---+$/.test(lines[i].trim())
-    ) {
-      para += " " + lines[i];
-      i++;
-    }
-    html += "<p>" + inlineMd(para) + "</p>\n";
   }
-  return html;
-}
-
-function extractHeadings(content: string) {
-  return content
-    .split("\n")
-    .filter((l) => l.startsWith("## ") && !l.startsWith("### "))
-    .map((l) => {
-      const text = l.replace(/^##\s+/, "").trim();
-      const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
-      return { text, id };
-    });
+  return best?.article ?? null;
 }
 
 const CATEGORIES = [
@@ -298,12 +160,16 @@ export default function DocsPage() {
   const [mobileDrawerOpen, setMobileDrawerOpen] = useState<boolean>(false);
   const articleContainerRef = useRef<HTMLDivElement>(null);
 
-  // Sync with window.location.hash on mount and hashchange
+  const [target, setTarget] = useState<{ hash: string } | null>(null);
+
+  // The address decides which guide and section is open
   useEffect(() => {
     function handleHash() {
-      const hash = window.location.hash.replace("#", "").split("-")[0];
-      if (hash && docsData.some((d) => d.slug === hash)) {
-        setActiveSlug(hash);
+      const hash = decodeURIComponent(window.location.hash.slice(1));
+      const article = articleForHash(hash);
+      if (article) {
+        setActiveSlug(article.slug);
+        setTarget({ hash });
       }
     }
 
@@ -311,6 +177,14 @@ export default function DocsPage() {
     window.addEventListener("hashchange", handleHash);
     return () => window.removeEventListener("hashchange", handleHash);
   }, []);
+
+  // Scroll once the guide is on the page
+  useEffect(() => {
+    if (!target) return;
+    const el = document.getElementById(target.hash);
+    for (let box = el?.closest("details"); box; box = box.parentElement?.closest("details")) box.open = true;
+    (el ?? articleContainerRef.current)?.scrollIntoView({ block: "start" });
+  }, [target]);
 
   const activeArticle = useMemo(() => {
     return docsData.find((d) => d.slug === activeSlug) || docsData[0];
@@ -323,13 +197,7 @@ export default function DocsPage() {
   const prevArticle = activeIndex > 0 ? docsData[activeIndex - 1] : null;
   const nextArticle = activeIndex < docsData.length - 1 ? docsData[activeIndex + 1] : null;
 
-  const headings = useMemo(() => {
-    return extractHeadings(activeArticle.content);
-  }, [activeArticle]);
-
-  const renderedHtml = useMemo(() => {
-    return renderMarkdownToHtml(activeArticle.content);
-  }, [activeArticle]);
+  const { html: renderedHtml, sections } = useMemo(() => renderArticle(activeArticle), [activeArticle]);
 
   // Filtered categories & items
   const filteredGroups = useMemo(() => {
@@ -338,13 +206,7 @@ export default function DocsPage() {
 
     CATEGORIES.forEach((cat) => {
       const inCat = docsData.filter((d) => d.category === cat);
-      const matches = q
-        ? inCat.filter(
-            (d) =>
-              d.title.toLowerCase().includes(q) ||
-              d.content.toLowerCase().includes(q)
-          )
-        : inCat;
+      const matches = q ? inCat.filter((d) => searchText.get(d.slug)?.includes(q)) : inCat;
 
       if (matches.length > 0) {
         groups.push({ category: cat, articles: matches });
@@ -354,21 +216,17 @@ export default function DocsPage() {
     return groups;
   }, [search]);
 
-  // Handle article selection
-  const handleSelectArticle = (slug: string) => {
-    setActiveSlug(slug);
-    window.location.hash = slug;
+  // Open a guide, or a section of one, by its address
+  const open = (hash: string) => {
     setMobileDrawerOpen(false);
-    if (articleContainerRef.current) {
-      articleContainerRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
+    if (window.location.hash === `#${hash}`) setTarget({ hash });
+    else window.location.hash = hash;
   };
 
-  // Intercept click on internal links and copy buttons inside the rendered article
+  // Copy buttons inside the rendered article
   const handleArticleClick = (e: React.MouseEvent<HTMLDivElement>) => {
     const target = e.target as HTMLElement;
 
-    // 1. Copy button
     const copyBtn = target.closest(".docs-copy-btn") as HTMLButtonElement | null;
     if (copyBtn) {
       e.preventDefault();
@@ -383,27 +241,7 @@ export default function DocsPage() {
           copyBtn.style.color = "";
         }, 2000);
       }
-      return;
     }
-
-    // 2. Internal link
-    const internalLink = target.closest(".docs-internal-link") as HTMLAnchorElement | null;
-    if (internalLink) {
-      const slug = internalLink.getAttribute("data-slug");
-      if (slug && docsData.some((d) => d.slug === slug)) {
-        e.preventDefault();
-        handleSelectArticle(slug);
-      }
-    }
-  };
-
-  // Scroll to heading within the current article
-  const scrollToHeading = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-    setMobileDrawerOpen(false);
   };
 
   const totalMatches = useMemo(() => {
@@ -417,9 +255,9 @@ export default function DocsPage() {
           type: ["TechArticle", "Article"],
           title: activeArticle ? `${activeArticle.title} - EidonCore Documentation` : "EidonCore Documentation",
           description: "Comprehensive guides and technical documentation for the EidonCore agency operating system.",
-          path: `/docs/${activeArticle ? `?article=${activeArticle.slug}` : ""}`,
+          path: "/docs/",
           datePublished: "2026-01-15",
-          dateModified: "2026-09-01",
+          dateModified: "2026-12-28",
         })}
       />
       <Navbar />
@@ -504,7 +342,7 @@ export default function DocsPage() {
                           return (
                             <div key={art.slug} className="flex flex-col">
                               <button
-                                onClick={() => handleSelectArticle(art.slug)}
+                                onClick={() => open(art.slug)}
                                 className={`w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium text-left transition-all ${
                                   isActive
                                     ? "bg-white text-[#3F72AF] shadow-2xs font-semibold border border-[#E2E8F0]"
@@ -521,18 +359,18 @@ export default function DocsPage() {
                                   {renderDocIcon(art.icon, 13)}
                                 </span>
                                 <span className="flex-1 truncate">{art.title}</span>
-                                {isActive && headings.length > 0 && (
+                                {isActive && sections.length > 1 && (
                                   <ChevronDown size={12} className="text-[#3F72AF] shrink-0" />
                                 )}
                               </button>
 
                               {/* Accordion Table of Contents when Active */}
-                              {isActive && headings.length > 0 && (
+                              {isActive && sections.length > 1 && (
                                 <div className="ml-7 pl-2.5 my-1 border-l border-[#3F72AF]/30 space-y-1">
-                                  {headings.map((h) => (
+                                  {sections.map((h) => (
                                     <button
                                       key={h.id}
-                                      onClick={() => scrollToHeading(h.id)}
+                                      onClick={() => open(h.id)}
                                       className="block w-full text-left text-[11px] text-[#64748B] hover:text-[#3F72AF] truncate py-0.5 transition-colors"
                                     >
                                       {h.text}
@@ -564,7 +402,7 @@ export default function DocsPage() {
             {/* ── Right Content Pane ── */}
             <article
               ref={articleContainerRef}
-              className="lg:col-span-8 xl:col-span-9 bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-10 lg:p-12 shadow-xs min-w-0"
+              className="scroll-mt-[calc(var(--site-header-height,64px)+4rem)] lg:scroll-mt-[calc(var(--site-header-height,64px)+1rem)] lg:col-span-8 xl:col-span-9 bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-10 lg:p-12 shadow-xs min-w-0"
             >
               {/* Breadcrumbs & Category Badge */}
               <div className="flex flex-wrap items-center justify-between gap-3 mb-6 pb-6 border-b border-[#F1F5F9]">
@@ -601,15 +439,6 @@ export default function DocsPage() {
               </div>
 
               {/* Article Content Rendered Markdown */}
-              <KeyTakeaways
-                compact
-                className="mb-8"
-                items={[
-                  `Guide ${activeIndex + 1} of ${docsData.length} in the ${activeArticle.category} section of EidonCore Documentation.`,
-                  `Step-by-step setup and usage guide for ${activeArticle.title}.`,
-                  "Maintained by the EidonCore Documentation Team.",
-                ]}
-              />
               <div
                 onClick={handleArticleClick}
                 dangerouslySetInnerHTML={{ __html: renderedHtml }}
@@ -620,7 +449,7 @@ export default function DocsPage() {
               <div className="mt-12 pt-8 border-t border-[#E2E8F0] grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {prevArticle ? (
                   <button
-                    onClick={() => handleSelectArticle(prevArticle.slug)}
+                    onClick={() => open(prevArticle.slug)}
                     className="flex flex-col items-start p-4 rounded-xl border border-[#E2E8F0] hover:border-[#3F72AF]/40 hover:bg-[#F8FAFC] transition-all text-left group"
                   >
                     <span className="flex items-center gap-1 text-[11px] font-mono text-[#64748B] group-hover:text-[#3F72AF] transition-colors">
@@ -637,7 +466,7 @@ export default function DocsPage() {
 
                 {nextArticle ? (
                   <button
-                    onClick={() => handleSelectArticle(nextArticle.slug)}
+                    onClick={() => open(nextArticle.slug)}
                     className="flex flex-col items-end p-4 rounded-xl border border-[#E2E8F0] hover:border-[#3F72AF]/40 hover:bg-[#F8FAFC] transition-all text-right group sm:col-start-2"
                   >
                     <span className="flex items-center gap-1 text-[11px] font-mono text-[#64748B] group-hover:text-[#3F72AF] transition-colors">
@@ -750,7 +579,7 @@ export default function DocsPage() {
                         return (
                           <button
                             key={art.slug}
-                            onClick={() => handleSelectArticle(art.slug)}
+                            onClick={() => open(art.slug)}
                             className={`w-full flex items-center gap-2.5 px-2.5 py-2 rounded-lg text-xs text-left transition-all ${
                               isActive
                                 ? "bg-white text-[#3F72AF] shadow-2xs font-semibold border border-[#E2E8F0]"

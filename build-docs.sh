@@ -20,7 +20,7 @@ fi
 echo "Building docs.json from $DOCS_SRC ..."
 
 python3 - "$DOCS_SRC" "$OUT" <<'PYEOF'
-import sys, os, json, re
+import sys, os, json, re, posixpath, unicodedata
 
 docs_src = sys.argv[1]
 out_path = sys.argv[2]
@@ -84,30 +84,48 @@ ORDER = {
     'expenses': 7.5, 'ai-copilot': 15.5, 'email-integration': 15.6, 'mobile': 15.7,
 }
 
-# Documentation.ai JSX component tags to strip for website rendering
-JSX_COMPONENTS = [
-    'Steps', 'Step', 'Tabs', 'Tab', 'Card', 'Columns',
-    'Callout', 'Expandable', 'ExpandableGroup', 'Update',
-    'CodeGroup', 'Request', 'Response',
-    'ParamField', 'ResponseField',
-    'Image', 'Video', 'Iframe',
-]
+def slug_of(heading):
+    """Heading id, by the same rule as the hosted docs (and headingSlug in docs-markdown.ts)."""
+    text = re.sub(r'`|\*\*', '', heading)
+    text = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', text).lower()
+    text = unicodedata.normalize('NFKD', text)
+    text = ''.join(c for c in text if c.isalnum() or c.isspace() or c in '_-')
+    return re.sub(r'[\s_-]+', '-', text.strip()).strip('-')
 
-def strip_jsx_tags(text):
-    """Remove Documentation.ai JSX component tags, keeping inner text content."""
+problems = []
+
+def resolve_link(target, page):
+    """Turn a link to another docs page into "#<page path>/<section>", the ids the /docs page uses."""
+    if re.match(r'(https?:|mailto:|tel:)', target):
+        return target
+    path, _, section = target.partition('#')
+    if path.startswith('/'):
+        path = path[1:]
+    elif path:
+        path = posixpath.normpath(posixpath.join(posixpath.dirname(page), path))
+    else:
+        path = page
+    path = re.sub(r'\.md$', '', path).rstrip('/')
+    if path == 'changelog':
+        return '/changelog/'
+    if path in ('', 'index'):
+        path = 'getting-started'
+        section = ''
+    if path not in PAGES:
+        print(f'Warning: {page}: no page for the link {target}')
+    elif section and section not in PAGES[path]:
+        print(f'Warning: {page}: no section for the link {target}')
+    return f'#{path}/{section}' if section else f'#{path}'
+
+def clean(text, page):
+    """Drop what the /docs page can't show and point links at its own sections."""
     # MDX comments ({/* ... */}, e.g. VERIFY notes for reviewers) are hidden on
     # Documentation.ai, so hide them here too.
     text = re.sub(r'\{/\*.*?\*/\}', '', text, flags=re.S)
-    for comp in JSX_COMPONENTS:
-        # Remove self-closing tags: <Component ... />
-        text = re.sub(rf'<{comp}\s+[^>]*/>', '', text)
-        # Remove opening tags with attributes: <Component attr="val">
-        text = re.sub(rf'<{comp}(?:\s+[^>]*)?>',  '', text)
-        # Remove closing tags: </Component>
-        text = re.sub(rf'</{comp}>', '', text)
-    # Clean up excessive blank lines left behind
-    text = re.sub(r'\n{3,}', '\n\n', text)
-    return text.strip()
+    # Diagrams need a drawing library the website doesn't load.
+    text = re.sub(r'```mermaid\n.*?```\n?', '', text, flags=re.S)
+    text = re.sub(r'(\]\(|href=")([^)"\s]+)', lambda m: m[1] + resolve_link(m[2], page), text)
+    return re.sub(r'\n{3,}', '\n\n', text).strip()
 
 def parse_md_file(filepath):
     """Parse a markdown file, returning (title, body_content)."""
@@ -141,16 +159,48 @@ def parse_md_file(filepath):
     return title, content
 
 
+# Every page and its section ids, to check links against.
+PAGES = {}
+for root, dirs, files in os.walk(docs_src):
+    dirs[:] = [d for d in dirs if not d.startswith('.') and d in CATEGORIES]
+    for f in files:
+        if f.endswith('.md'):
+            path = os.path.relpath(os.path.join(root, f), docs_src)[:-3].replace(os.sep, '/')
+            body = re.sub(r'```.*?```', '', parse_md_file(os.path.join(root, f))[1], flags=re.S)
+            PAGES[path] = {slug_of(h) for h in re.findall(r'^#{1,6} +(.+)$', body, flags=re.M)}
+
+def page_of(filepath):
+    """One docs page: its path in the docs, its title and its text."""
+    path = os.path.relpath(filepath, docs_src)[:-3].replace(os.sep, '/')
+    title, content = parse_md_file(filepath)
+    title = title or path.split('/')[-1].replace('-', ' ').title()
+    return {'path': path, 'title': title, 'content': clean(content, path)}
+
+def add_article(slug, title, pages):
+    if slug not in CATEGORIES:
+        problems.append(f'{slug}: add it to CATEGORIES, ICONS and ORDER in build-docs.sh, or it never shows')
+        return
+    articles.append({
+        'slug': slug,
+        'title': title,
+        'category': CATEGORIES[slug],
+        'icon': ICONS.get(slug, 'book'),
+        'order': ORDER.get(slug, 99),
+        'pages': pages,
+    })
+
 articles = []
 processed_slugs = set()
 
-# First pass: process subdirectories (e.g., services/) — merge all .md files into one article
+# First pass: process subdirectories (e.g., services/) — all .md files become one article
 for entry in sorted(os.listdir(docs_src)):
     entry_path = os.path.join(docs_src, entry)
     if not os.path.isdir(entry_path) or entry.startswith('.'):
         continue
     slug = entry
     if slug not in CATEGORIES:
+        if any(f.endswith('.md') for f in os.listdir(entry_path)):
+            add_article(slug, slug, [])
         continue
 
     # Collect .md files, putting overview.md first then rest alphabetically
@@ -162,17 +212,8 @@ for entry in sorted(os.listdir(docs_src)):
     for sa_file, sa_slug in standalone_map.items():
         sa_path = os.path.join(entry_path, sa_file)
         if os.path.exists(sa_path):
-            sa_title, sa_content = parse_md_file(sa_path)
-            if not sa_title:
-                sa_title = sa_slug.replace('-', ' ').title()
-            articles.append({
-                'slug': sa_slug,
-                'title': sa_title,
-                'category': CATEGORIES.get(sa_slug, CATEGORIES.get(slug, 'General')),
-                'icon': ICONS.get(sa_slug, 'book'),
-                'order': ORDER.get(sa_slug, 99),
-                'content': strip_jsx_tags(sa_content),
-            })
+            page = page_of(sa_path)
+            add_article(sa_slug, page['title'], [page])
             processed_slugs.add(sa_slug)
     
     if not all_md:
@@ -186,23 +227,7 @@ for entry in sorted(os.listdir(docs_src)):
     # Use the directory title map, then fall back to slug
     article_title = DIR_TITLES.get(slug, slug.replace('-', ' ').title())
 
-    # Merge content from all sub-files
-    parts = []
-    for md_file in md_files:
-        _, content = parse_md_file(os.path.join(entry_path, md_file))
-        if content:
-            parts.append(content)
-
-    merged_content = strip_jsx_tags('\n\n---\n\n'.join(parts))
-
-    articles.append({
-        'slug': slug,
-        'title': article_title,
-        'category': CATEGORIES.get(slug, 'General'),
-        'icon': ICONS.get(slug, 'book'),
-        'order': ORDER.get(slug, 99),
-        'content': merged_content,
-    })
+    add_article(slug, article_title, [page_of(os.path.join(entry_path, f)) for f in md_files])
     processed_slugs.add(slug)
 
 # Second pass: process top-level .md files (skip if slug already handled by a subdirectory)
@@ -212,21 +237,11 @@ for fname in sorted(os.listdir(docs_src)):
     slug = fname[:-3]
     if slug in processed_slugs:
         continue
-    filepath = os.path.join(docs_src, fname)
-    title, content = parse_md_file(filepath)
-    if not title:
-        title = slug.replace('-', ' ').title()
+    page = page_of(os.path.join(docs_src, fname))
+    add_article(slug, page['title'], [page])
 
-    content = strip_jsx_tags(content)
-
-    articles.append({
-        'slug': slug,
-        'title': title,
-        'category': CATEGORIES.get(slug, 'General'),
-        'icon': ICONS.get(slug, 'book'),
-        'order': ORDER.get(slug, 99),
-        'content': content,
-    })
+if problems:
+    sys.exit('Docs not built:\n  ' + '\n  '.join(problems))
 
 articles.sort(key=lambda a: a['order'])
 
