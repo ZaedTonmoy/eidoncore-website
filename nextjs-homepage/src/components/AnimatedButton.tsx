@@ -13,6 +13,8 @@ type AnimatedButtonProps = {
   /** @deprecated kept for backwards compatibility; the element is chosen from `href` */
   as?: string;
   type?: "button" | "submit";
+  /** Opens an external `href` in a new tab */
+  newTab?: boolean;
 };
 
 export default function AnimatedButton({
@@ -22,6 +24,7 @@ export default function AnimatedButton({
   className = "",
   variant = "primary",
   type = "button",
+  newTab = false,
 }: AnimatedButtonProps) {
   const isSecondary = variant === "secondary" || variant === "outline";
 
@@ -105,7 +108,7 @@ export default function AnimatedButton({
     // External destinations (app / sign-up) use a plain anchor; internal ones use client routing
     if (/^(https?:|mailto:|tel:)/.test(href)) {
       return (
-        <a href={href} className={baseClasses}>
+        <a href={href} className={baseClasses} {...(newTab ? { target: "_blank", rel: "noopener" } : {})}>
           {content}
         </a>
       );

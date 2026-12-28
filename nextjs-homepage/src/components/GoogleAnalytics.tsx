@@ -32,6 +32,7 @@ function RouteChangeTracker() {
       const href = anchor.getAttribute("href") || "";
       let ctaType: string | null = null;
       if (href.includes("register.eidoncore.com")) ctaType = "signup";
+      else if (href.includes("sandbox.eidoncore.com")) ctaType = "sandbox";
       else if (href.startsWith("/demo")) ctaType = "demo";
       else if (href.startsWith("/contact")) ctaType = "contact";
 
