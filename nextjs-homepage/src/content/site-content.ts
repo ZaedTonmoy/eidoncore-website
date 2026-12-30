@@ -244,6 +244,12 @@ export const siteContent = {
       name: "EidonCore",
       tagline: "The AI-powered platform to manage and scale your client agency.",
     },
+    social: [
+      { label: "LinkedIn", href: "https://www.linkedin.com/company/eidoncore/" },
+      { label: "YouTube", href: "https://www.youtube.com/@EidonCore" },
+      { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61596937930141" },
+      { label: "Instagram", href: "https://www.instagram.com/eidoncorehq/" },
+    ],
     columns: [
       {
         title: "Product",

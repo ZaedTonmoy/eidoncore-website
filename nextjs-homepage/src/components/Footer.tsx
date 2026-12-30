@@ -3,11 +3,18 @@
 import React from "react";
 import Link from "next/link";
 import { siteContent } from "@/content/site-content";
-import { ShieldCheck } from "lucide-react";
+import { Facebook, Instagram, Linkedin, ShieldCheck, Youtube, type LucideIcon } from "lucide-react";
 import EidoncoreLogo from "./EidoncoreLogo";
 
+const SOCIAL_ICONS: Record<string, LucideIcon> = {
+  LinkedIn: Linkedin,
+  YouTube: Youtube,
+  Facebook: Facebook,
+  Instagram: Instagram,
+};
+
 export default function Footer() {
-  const { logo, columns, legal } = siteContent.footer;
+  const { logo, social, columns, legal } = siteContent.footer;
 
   return (
     <footer className="bg-[#F8FAFC] border-t border-[#E2E8F0] pt-16 sm:pt-20 pb-10 text-[13px]">
@@ -42,6 +49,26 @@ export default function Footer() {
                 </span>
               ))}
             </div>
+
+            {/* Social links */}
+            <ul className="flex flex-wrap items-center gap-2 mt-3">
+              {social.map((item) => {
+                const Icon = SOCIAL_ICONS[item.label];
+                return (
+                  <li key={item.label}>
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`EidonCore on ${item.label} (opens in a new tab)`}
+                      className="inline-flex items-center justify-center w-9 h-9 bg-white border border-[#E2E8F0] rounded-md text-[#475569] hover:text-[#0F172A] hover:border-[#CBD5E1] transition-colors shadow-2xs"
+                    >
+                      <Icon size={16} aria-hidden="true" />
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
 
           {/* 4 Link columns */}
